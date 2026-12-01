@@ -1,0 +1,4 @@
+FROM alexgshaw/bn-fit-modify:20251031@sha256:5aeb11ca6e802b83816c9a31f055ac9d028309a853509400c2e3139ac2d8380d
+RUN curl -fsSL https://cloud.r-project.org/src/contrib/Archive/bnlearn/bnlearn_4.9.tar.gz -o /tmp/bnlearn.tar.gz \
+    && R CMD INSTALL /tmp/bnlearn.tar.gz \
+    && rm /tmp/bnlearn.tar.gz

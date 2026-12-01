@@ -1,0 +1,2 @@
+FROM alexgshaw/raman-fitting@sha256:401fa95d5d491f44a473eda9d2c52930f9565cc889c796eabcb6e20fec26852e
+RUN pip install --no-cache-dir scipy==1.16.0 numpy==2.3.1
