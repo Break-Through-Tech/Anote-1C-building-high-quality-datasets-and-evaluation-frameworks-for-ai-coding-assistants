@@ -4,16 +4,16 @@ Does structured prompting improve completion accuracy and rubric adherence on re
 
 ## Team Members
 
-| Name | Contribution |
-| --- | --- |
-| Veda Manchana | Benchmark execution, evaluation and research handoff |
-| Mahnur Hossain | Anote 1C team member |
-| Jonathan Ross | Anote 1C team member |
-| Fiorella Rodriguez | Anote 1C team member |
-| Princess Ahunamba | Dataset and EDA contributions |
-| Bisesh Rana | Anote 1C team member |
+| Name | GitHub | Documented contributions |
+| --- | --- | --- |
+| Veda Manchana | [@veda-manchana](https://github.com/veda-manchana) | Audited missing values and shared the initial EDA summary statistics. Implemented and ran the final benchmarks, verified evaluation and scoring, analyzed the paired results, and prepared the research handoff. |
+| Mahnur Hossain | — | Co-produced the initial EDA summary statistics and feature exploration. |
+| Jonathan Ross | — | Co-developed the early feature transformations and outlined the evaluation metrics, validation strategy, and baselines. |
+| Fiorella Rodriguez | — | Investigated outliers, standardized categorical variables and normalized numeric features, and compared accuracy and F1 in the early modeling work. |
+| Princess Ahunamba | [@prynncess](https://github.com/prynncess) | Published the three benchmark dataset exports and co-developed the early feature transformations, validation strategy, and baselines. |
+| Bisesh Rana | — | Reworked the benchmark dataset by removing the automation subset and realigning the columns. |
 
-Names follow the team's milestone presentation. Individual roles and GitHub handles are listed only when verified. The team should confirm additional attribution before public release.
+The September milestone records initial benchmark collection and schema review as completed team work. The presentation verifies the roster, and September and October milestone status rows and Git history support the individual credits above. The early notebook also preserves the team’s box-plot visualizations. Individual ownership of those visuals, unlisted GitHub handles, and completion of November assignments still need team confirmation. [Notebook inventory and attribution notes](notebooks/README.md)
 
 ## Project Highlights
 
@@ -43,6 +43,12 @@ The original AI Studio challenge called for a reproducible framework for evaluat
 - `tools/` contains the execution harnesses, offline statistics, and reviewer agreement tools.
 - `tests/` contains provider-free fixtures and validation tests.
 - `research/results/final/` is the current delivery snapshot. Earlier result snapshots remain available as historical records.
+
+### Notebook inventory
+
+- [Benchmark preparation runner](notebooks/benchmark_runner.ipynb) installs the pinned research dependencies, retrieves the benchmark snapshots, audits them, and produces a local pilot schedule.
+- [Historical collaborative Colab notebook](notebooks/historical-collaborative-eda.ipynb) preserves the dataset preparation, missing-value audit, feature engineering, EDA and visualization, and early modeling and evaluation workflow. Its proxy baselines and early evaluation differ from the final paired experiments.
+- [Historical benchmark MCP notebook](notebooks/historical-benchmark-mcp.ipynb) preserves the early AA-Briefcase-Lite acquisition example. Both historical copies omit stored outputs and depend on their original environment or upstream files. See the [inventory notes](notebooks/README.md) before running any cells.
 
 ## Data Exploration
 
