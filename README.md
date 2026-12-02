@@ -88,4 +88,4 @@ Repository licensing is pending team and Challenge Advisor approval. Upstream be
 
 ## Acknowledgements
 
-This work was completed in the Break Through Tech AI Studio Fall 2026 program with Anote. Thank you to Challenge Advisor Natan Vidra and AI Studio coaches Bhavya Gopal, named in the project overview, and Haziel Andrade, documented in the team coaching record.
+This work was completed in the Break Through Tech AI Studio Fall 2026 program with Anote. Thank you to Challenge Advisor Natan Vidra and AI Studio coaches Haziel Andrade and Bhavya Gopal, named in the project overview, and documented in the team coaching record.
