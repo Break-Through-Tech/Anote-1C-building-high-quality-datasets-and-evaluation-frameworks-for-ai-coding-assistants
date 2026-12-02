@@ -8,6 +8,7 @@ import subprocess
 import tempfile
 import tomllib
 from uuid import uuid4
+from xml.etree import ElementTree
 
 from .retrieve import TERMINAL_REV
 from .sandbox import IMAGE, docker, local_image_id
@@ -59,11 +60,11 @@ OPTIONS = (
 
 
 @contextmanager
-def workspace(image):
+def workspace(image, *, lifetime=360):
     name = "anote-offline-" + uuid4().hex
     docker("run", "-d", "--name", name, *OPTIONS, "--mount",
            "type=volume,destination=/app", "--workdir", "/app",
-           "--entrypoint", "/bin/sh", image, "-c", "exec sleep 360")
+           "--entrypoint", "/bin/sh", image, "-c", "exec sleep ${1}", "workspace", str(lifetime))
     try:
         docker("exec", "--user", "0", name, "chmod", "1777", "/app")
         yield name
@@ -71,16 +72,16 @@ def workspace(image):
         docker("rm", "-fv", name)
 
 
-def observe(name, command):
+def observe(name, command, *, seconds=12):
     if not isinstance(command, str) or not command.strip() or len(command.encode()) > 4096:
         raise ValueError("Expected one nonempty command of at most 4096 bytes")
     try:
         result = docker(
             "exec", "--user", "65534:65534", "--env", "HOME=/tmp", name, "sh", "-c",
             'export LC_ALL=C; ulimit -f 32768; out=$(mktemp); err=$(mktemp); '
-            'timeout -k 1s 12s sh -c "$1" >"$out" 2>"$err"; status=$?; '
+            'timeout -k 1s "$2" sh -c "$1" >"$out" 2>"$err"; status=$?; '
             'head -c 4096 "$out"; head -c 4096 "$err" >&2; rm -f "$out" "$err"; exit "$status"',
-            "command", command, timeout=18,
+            "command", command, str(seconds), timeout=seconds + 6,
         )
     except subprocess.CalledProcessError as exc:
         result = exc
@@ -101,7 +102,34 @@ def interact(name, prompt, next_action, turn_limit=MAX_TURNS):
     raise ValueError("Turn limit reached before explicit submission")
 
 
-def verify(task, artifact, data, public_context=None, extra_outputs=None):
+def save_test_report(destination, stdout, marker, exit_code):
+    _, separator, xml = stdout.rpartition(marker)
+    report = {"status": "report_unavailable", "pytest_exit_code": exit_code,
+              "checks": [], "counts": None, "passed_fraction": None}
+    if separator and xml.strip():
+        (destination / "verifier-junit.xml").write_bytes(xml)
+        try:
+            cases = ElementTree.fromstring(xml).iter("testcase")
+            counts = dict.fromkeys(("passed", "failed", "skipped", "errored"), 0)
+            for case in cases:
+                outcome = next((value for tag, value in (("error", "errored"),
+                               ("failure", "failed"), ("skipped", "skipped"))
+                                if case.find(tag) is not None), "passed")
+                name = case.attrib["name"]
+                module = case.get("classname")
+                identity = f"{module}::{name}" if module else name
+                report["checks"].append({"id": identity, "outcome": outcome})
+                counts[outcome] += 1
+            executed = counts["passed"] + counts["failed"]
+            report.update(status="recorded", counts=counts,
+                          passed_fraction=counts["passed"] / executed if executed else None)
+        except (ElementTree.ParseError, KeyError):
+            report["checks"].clear()
+    (destination / "verifier-checks.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf8")
+    return report
+
+
+def verify(task, artifact, data, public_context=None, extra_outputs=None, *, report_dir=None):
     with tempfile.TemporaryDirectory() as directory:
         tests = task / "tests" / "test_outputs.py"
         mounts = ["--mount", f"type=bind,source={tests},target=/tests/test_outputs.py,readonly"]
@@ -132,19 +160,31 @@ def verify(task, artifact, data, public_context=None, extra_outputs=None):
                 candidate.write_bytes(content)
                 mounts += ["--mount", f"type=bind,source={candidate},target=/app/{filename},readonly"]
         name = "anote-offline-verify-" + uuid4().hex
+        command = ["python", "-B", "-m", "pytest", "-p", "no:cacheprovider", "-q", "/tests/test_outputs.py"]
+        if report_dir is not None:
+            marker = "\nREPORT-" + uuid4().hex + "\n"
+            command = ["sh", "-c",
+                       '"$@" --junitxml=/tmp/verifier.xml; status=$?; '
+                       'printf "%s" "$REPORT_MARKER"; cat /tmp/verifier.xml; exit "$status"',
+                       "verifier", *command]
+            mounts += ["--env", f"REPORT_MARKER={marker}"]
         try:
-            docker("run", "--rm", "--name", name, *OPTIONS, *mounts, "--user", "65534:65534",
-                   "--workdir", "/app", local_image_id(VERIFIER_IMAGES.get(task.name, IMAGE)),
-                   "python", "-B", "-m", "pytest",
-                   "-p", "no:cacheprovider", "-q", "/tests/test_outputs.py",
-                   timeout=120 if task.name == "schemelike-metacircular-eval" else 35)
+            result = docker("run", "--rm", "--name", name, *OPTIONS, *mounts, "--user", "65534:65534",
+                            "--workdir", "/app", local_image_id(VERIFIER_IMAGES.get(task.name, IMAGE)),
+                            *command, timeout=120 if task.name == "schemelike-metacircular-eval" else 35)
         except subprocess.TimeoutExpired:
             docker("rm", "-f", name)
             raise
         except subprocess.CalledProcessError as exc:
-            if exc.returncode != 1 or b"failed" not in exc.stdout:
+            stdout = exc.stdout
+            if report_dir is not None:
+                save_test_report(report_dir, stdout, marker.encode(), exc.returncode)
+                stdout = stdout.partition(marker.encode())[0]
+            if exc.returncode != 1 or b"failed" not in stdout:
                 raise
             return False
+        if report_dir is not None:
+            save_test_report(report_dir, result.stdout, marker.encode(), 0)
         return True
 
 

@@ -1,0 +1,13 @@
+# Evaluation framework
+
+[Architecture diagram](figures/architecture.png)
+
+1. **Load pinned materials.** `research/retrieve.py` pins sources and `research/tasks.py` constructs generation and evaluator records. The Easy batch launcher validates the official prompt, inputs, rubric and image against reviewed snapshots.
+2. **Construct prompts.** `research/prompts.py` contains the frozen role, structured and neutral wrappers. `tools/free_workplace_controls.py` and `tools/terminal_sol_controls.py` verify exact model token counts. The original task remains unchanged. Keep system instructions and tool access fixed within each pair.
+3. **Execute.** Earlier paid studies generated scripts. `tools/free_workplace.py` supports input inspection, persistent incremental writes, command output, and feedback on missing files. `tools/free_terminal_pilot.py` handles the historical Gemini terminal route. `tools/terminal_sol_pair.py` runs the Sol Responses API terminal loop with bounded history and isolated shell feedback. `research/terminal_offline.py` creates the local Docker sandbox and runs pinned official verification.
+4. **Evaluate separately.** JobBench native completion checks file set and validity. End-to-end scores use every original criterion and retain applicable missing-artifact zeros. Unweighted score averages decisions. Weighted score first averages criteria within each rubric item, then weights the item means. AA evaluation includes criterion and pairwise evidence where available. Terminal official success requires explicit submission and an official pass. Check adherence divides passed by passed plus failed, reporting skips and errors separately. Unevaluated candidates have no check denominator.
+5. **Record and govern.** `research/ledger.py` reserves integer microdollars before transport and settles requests from returned usage. A lost response retains the hold. The free route accounts for provider attempts and bounded retries and preserves recoverable segments. Run time is active wall time and may include evaluation depending on protocol. Account separately for token-count and inference calls. `tools/free_workplace_batch.py` requires whole blocks to fit verified quota. Sol controls require conservative complete-block budget admission.
+
+Evaluator-only tests, reference answers and rubrics are isolated from generation inputs. The shareable package uses sanitized decision IDs and figures. An authorized local review can follow request hashes and artifact hashes back to the underlying evidence.
+
+See the [final findings](01_Final_Findings.md) for completed cohort coverage.

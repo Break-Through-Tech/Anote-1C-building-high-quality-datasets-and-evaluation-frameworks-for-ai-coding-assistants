@@ -1,0 +1,77 @@
+{
+  "split": "easy",
+  "revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+  "status": "input- and rubric-cleared planning roster; launcher registration not approved",
+  "settings": {
+    "model": "gemini-3.5-flash-lite",
+    "thinking": "minimal",
+    "actions": 40,
+    "output_cap": 8000,
+    "conditions": [
+      "raw",
+      "structured"
+    ]
+  },
+  "tasks": [
+    {
+      "task_id": "secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2",
+      "files": {
+        "202021OriginalAmendedCalendarSummary-Website.xlsx": "bada9bcf30edd7c7f2c683fea888bfd9d0e46b6797fd5e2fcabc78826e41a596",
+        "ChronicAbsenteeism_20-21.xlsx": "0cfaf8b2c4a6998c498eab28cac8325684e3c04255fe3e5a28b386bc5a898d67",
+        "DistrictStudentParticipationReport_January.xlsx": "a9f47bbd3ac37f6618151d31f6e8ca69fa9c5edf61f91318b405ae6852ce1d83"
+      },
+      "prompt_sha256": "48e9816b893eb3846e184e5b97f930626d7f6d820539a99bc2ac41d089d664b2",
+      "rubric_sha256": "fa54a1e4a5c4ee3e5f08e2ebf2a9974b60e0a34215568f088cfd4b5482e32c20",
+      "deliverables": [
+        "District_Intake_Table.csv",
+        "Attendance_Coordinator_Email.md"
+      ]
+    },
+    {
+      "task_id": "mechanical_engineers__task3",
+      "files": {
+        "AC_OAT105F_SP76F72F68F.csv": "2448820579cba7ef7522a3331e6faefa37c105c581a68ca5e2585e05a5f66f0e",
+        "AC_OAT95F_SP76F72F68F.csv": "31bae379f0fd647c98305f84fedd3e6aa25af94a9b5674e75852b7ce1d14466d",
+        "NREL_71696_SPL_HIL_Lab_Resources.pdf": "b4fa5db04d3cfb676d1148bd582fb81391df2161e83f8c19500358089a223d39",
+        "NREL_82562_HVAC_HIL_Validation.pdf": "8cc2c9ff9a6f5911ef873bf5f43e90635ba6bd33316b37d48bc20f28414df0bf"
+      },
+      "prompt_sha256": "be4c121e2b98903b1789994fd7cee08c5201ecff8564d66075d722ad35ae0928",
+      "rubric_sha256": "d995cc5a00df337b4b3cbcdfd29ad547ed7e3f33e9ad9b8e10240067c248c25b",
+      "deliverables": [
+        "HVAC_Test_Assessment_Memo.md",
+        "Pre_115F_Action_List.md"
+      ]
+    },
+    {
+      "task_id": "online_merchants__task2",
+      "files": {
+        "certified-room-air-cleaners-2026-04-22.csv": "f66949d6e599daa6d49eefc0e907ca16d5f7171e620532cf5ccb91900ddb75f3",
+        "ctyfactbook2024_0.xlsx": "51870266a91c1fb2c0a60532cce729ba152bb1cdb6fa3ee6eca77a9ab7771d0f",
+        "guide_to_air_cleaners_in_the_home_2nd_edition.pdf": "413ff78ecf5e2d77e997cc96ba19c4bdf411df78c8ce974937922a4dfb408f8e"
+      },
+      "prompt_sha256": "0b819922615ebe1982f7983f28e36d8855315339774d39919c56f286fa455d76",
+      "rubric_sha256": "925c2f85342dd74745e886a3cd45e8847d1577f87568328e256d73ee55386748",
+      "deliverables": [
+        "Air_Cleaner_Assortment_Recommendation.md",
+        "Air_Cleaner_Storefront_Copy.md",
+        "Air_Cleaner_Customer_Service_Email.md"
+      ]
+    },
+    {
+      "task_id": "online_merchants__task3",
+      "files": {
+        "August_2024_Cooling_Degree_Days_by_State.txt": "1c2e62f71a2af0dfad1e50a8101a5408c5abf3f98afdc2d08e58e1d33c62ef8c",
+        "Ceiling_Fans_At_A_Glance.pdf": "643b40b85030a49080104c3d62172ca4958ba0fc4824fb0b97450a7f4789fe61",
+        "ENERGY_STAR_Certified_Ceiling_Fans.csv": "97b517ab5de288ecdda61bda60cf411533c22506fe9bdda62d6df4f3f2e35b29",
+        "NST-EST2024-POP.xlsx": "94ba1a2f010dfdb0351de3aee72ddc0e36006ae5855c3e5ff1c80c1d7c3e8d5f"
+      },
+      "prompt_sha256": "a487be73ded734bed7656e3827e27675b37f237f46ee8b17f9b734621b17d1a9",
+      "rubric_sha256": "79ba56a853149e8c5923724912cfe2c1a2c1811e81770a6fc0b28e1a80d8ea4a",
+      "deliverables": [
+        "Ceiling_Fan_Assortment_Recommendation.md",
+        "Ceiling_Fan_Storefront_Copy.md",
+        "Ceiling_Fan_Customer_Service_Email.md"
+      ]
+    }
+  ]
+}

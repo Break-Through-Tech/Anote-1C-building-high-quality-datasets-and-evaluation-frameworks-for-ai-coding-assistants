@@ -1,0 +1,16 @@
+task,label,occupation,weighted_difference,unweighted_difference,raw_actions,structured_actions,raw_shell_errors,structured_shell_errors
+computer_user_support_specialists__task1,Iowa spreadsheet support,computer_user_support_specialists,0.07111111111111124,0.07407407407407407,11,7,2,0
+online_merchants__task1,EV merchandising,online_merchants,0.04166666666666663,0.0357142857142857,8,7,0,0
+mechanical_engineers__task2,HVAC engineering,mechanical_engineers,-0.0854700854700855,-0.05714285714285716,16,13,3,4
+personal_financial_advisors__task1,Retirement-income review,personal_financial_advisors,-0.07619047619047625,-0.08333333333333337,7,4,1,0
+statisticians__task2,BRFSS statistics,statisticians,0.05633802816901412,0.09999999999999998,31,31,1,6
+reporters_and_correspondents__task1,Airport-noise reporting,reporters_and_correspondents,0.0,0.0,14,9,3,1
+civil_engineers__task1,Municipal bid review,civil_engineers,0.024305555555555552,0.028571428571428567,12,19,3,3
+statisticians__task1,EPA emissions analysis,statisticians,-0.32863849765258213,-0.38888888888888895,26,40,2,13
+secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,District attendance intake,secretaries_and_administrative_assistants_except_legal_medical_and_executive,0.13698630136986295,0.13157894736842102,23,18,0,1
+mechanical_engineers__task3,Hot-weather HVAC readiness,mechanical_engineers,-0.07657657657657646,-0.06451612903225812,15,13,0,0
+online_merchants__task2,Air-cleaner merchandising,online_merchants,0.11483622350674383,0.10447761194029848,15,21,2,1
+online_merchants__task3,Ceiling-fan merchandising,online_merchants,0.00803212851405627,0.0,15,14,0,1
+data_entry_keyers__task2,Utility-bill entry QA,data_entry_keyers,-0.04963369963369957,-0.03947368421052633,16,8,1,0
+customer_service_representatives__task2,Residential gas billing,customer_service_representatives,0.03521126760563387,0.03703703703703709,7,8,0,0
+mechanical_engineers__task1,Heat-pump controls decision,mechanical_engineers,-0.0641891891891892,-0.04999999999999999,11,19,0,0

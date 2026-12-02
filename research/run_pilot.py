@@ -9,7 +9,8 @@ import re
 import shutil
 import sqlite3
 import tempfile
-from time import monotonic
+from time import monotonic, sleep
+from uuid import uuid4
 from urllib.request import urlopen
 
 from .api import GENERATOR, JUDGE, request, usage_cost, verify_model_access
@@ -30,9 +31,17 @@ JOB_ITEM_FILES = {item: JOB_FILES[2] if item in (6, 7) else JOB_FILES[0] for ite
 
 
 def atomic_json(path, record):
-    candidate = path.with_suffix(".tmp")
-    candidate.write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    candidate.replace(path)
+    candidate = path.with_name(f".{path.name}.{uuid4().hex}.tmp")
+    with candidate.open("x", encoding="utf-8") as stream:
+        stream.write(json.dumps(record, ensure_ascii=False, indent=2) + "\n")
+    for attempt in range(6):
+        try:
+            candidate.replace(path)
+            return
+        except PermissionError as exc:
+            if attempt == 5 or getattr(exc, "winerror", None) not in (5, 32, 33):
+                raise
+            sleep(.05 * 2**attempt)
 
 
 def file_hash(path):

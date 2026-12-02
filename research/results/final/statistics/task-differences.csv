@@ -1,0 +1,627 @@
+cohort,task,metric,treatment,comparator,difference
+Easy 15 raw-versus-structured,civil_engineers__task1,completion,structured,raw,0
+Easy 15 raw-versus-structured,computer_user_support_specialists__task1,completion,structured,raw,0
+Easy 15 raw-versus-structured,customer_service_representatives__task2,completion,structured,raw,0
+Easy 15 raw-versus-structured,data_entry_keyers__task2,completion,structured,raw,0
+Easy 15 raw-versus-structured,mechanical_engineers__task1,completion,structured,raw,0
+Easy 15 raw-versus-structured,mechanical_engineers__task2,completion,structured,raw,0
+Easy 15 raw-versus-structured,mechanical_engineers__task3,completion,structured,raw,0
+Easy 15 raw-versus-structured,online_merchants__task1,completion,structured,raw,0
+Easy 15 raw-versus-structured,online_merchants__task2,completion,structured,raw,0
+Easy 15 raw-versus-structured,online_merchants__task3,completion,structured,raw,0
+Easy 15 raw-versus-structured,personal_financial_advisors__task1,completion,structured,raw,0
+Easy 15 raw-versus-structured,reporters_and_correspondents__task1,completion,structured,raw,0
+Easy 15 raw-versus-structured,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,completion,structured,raw,0
+Easy 15 raw-versus-structured,statisticians__task1,completion,structured,raw,-1
+Easy 15 raw-versus-structured,statisticians__task2,completion,structured,raw,0
+Easy 15 raw-versus-structured,civil_engineers__task1,weighted,structured,raw,0.024305555555555552
+Easy 15 raw-versus-structured,computer_user_support_specialists__task1,weighted,structured,raw,0.07111111111111124
+Easy 15 raw-versus-structured,customer_service_representatives__task2,weighted,structured,raw,0.03521126760563387
+Easy 15 raw-versus-structured,data_entry_keyers__task2,weighted,structured,raw,-0.04963369963369957
+Easy 15 raw-versus-structured,mechanical_engineers__task1,weighted,structured,raw,-0.0641891891891892
+Easy 15 raw-versus-structured,mechanical_engineers__task2,weighted,structured,raw,-0.0854700854700855
+Easy 15 raw-versus-structured,mechanical_engineers__task3,weighted,structured,raw,-0.07657657657657646
+Easy 15 raw-versus-structured,online_merchants__task1,weighted,structured,raw,0.04166666666666663
+Easy 15 raw-versus-structured,online_merchants__task2,weighted,structured,raw,0.11483622350674383
+Easy 15 raw-versus-structured,online_merchants__task3,weighted,structured,raw,0.00803212851405627
+Easy 15 raw-versus-structured,personal_financial_advisors__task1,weighted,structured,raw,-0.07619047619047625
+Easy 15 raw-versus-structured,reporters_and_correspondents__task1,weighted,structured,raw,0.0
+Easy 15 raw-versus-structured,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,weighted,structured,raw,0.13698630136986295
+Easy 15 raw-versus-structured,statisticians__task1,weighted,structured,raw,-0.32863849765258213
+Easy 15 raw-versus-structured,statisticians__task2,weighted,structured,raw,0.05633802816901412
+Easy 15 raw-versus-structured,civil_engineers__task1,unweighted,structured,raw,0.028571428571428567
+Easy 15 raw-versus-structured,computer_user_support_specialists__task1,unweighted,structured,raw,0.07407407407407407
+Easy 15 raw-versus-structured,customer_service_representatives__task2,unweighted,structured,raw,0.03703703703703709
+Easy 15 raw-versus-structured,data_entry_keyers__task2,unweighted,structured,raw,-0.03947368421052633
+Easy 15 raw-versus-structured,mechanical_engineers__task1,unweighted,structured,raw,-0.04999999999999999
+Easy 15 raw-versus-structured,mechanical_engineers__task2,unweighted,structured,raw,-0.05714285714285716
+Easy 15 raw-versus-structured,mechanical_engineers__task3,unweighted,structured,raw,-0.06451612903225812
+Easy 15 raw-versus-structured,online_merchants__task1,unweighted,structured,raw,0.0357142857142857
+Easy 15 raw-versus-structured,online_merchants__task2,unweighted,structured,raw,0.10447761194029848
+Easy 15 raw-versus-structured,online_merchants__task3,unweighted,structured,raw,0.0
+Easy 15 raw-versus-structured,personal_financial_advisors__task1,unweighted,structured,raw,-0.08333333333333337
+Easy 15 raw-versus-structured,reporters_and_correspondents__task1,unweighted,structured,raw,0.0
+Easy 15 raw-versus-structured,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,unweighted,structured,raw,0.13157894736842102
+Easy 15 raw-versus-structured,statisticians__task1,unweighted,structured,raw,-0.38888888888888895
+Easy 15 raw-versus-structured,statisticians__task2,unweighted,structured,raw,0.09999999999999998
+Easy 15 raw-versus-structured,civil_engineers__task1,request_attempts,structured,raw,7.0
+Easy 15 raw-versus-structured,computer_user_support_specialists__task1,request_attempts,structured,raw,-4.0
+Easy 15 raw-versus-structured,customer_service_representatives__task2,request_attempts,structured,raw,1.0
+Easy 15 raw-versus-structured,data_entry_keyers__task2,request_attempts,structured,raw,-8.0
+Easy 15 raw-versus-structured,mechanical_engineers__task1,request_attempts,structured,raw,8.0
+Easy 15 raw-versus-structured,mechanical_engineers__task2,request_attempts,structured,raw,-3.0
+Easy 15 raw-versus-structured,mechanical_engineers__task3,request_attempts,structured,raw,-2.0
+Easy 15 raw-versus-structured,online_merchants__task1,request_attempts,structured,raw,-1.0
+Easy 15 raw-versus-structured,online_merchants__task2,request_attempts,structured,raw,6.0
+Easy 15 raw-versus-structured,online_merchants__task3,request_attempts,structured,raw,-1.0
+Easy 15 raw-versus-structured,personal_financial_advisors__task1,request_attempts,structured,raw,-3.0
+Easy 15 raw-versus-structured,reporters_and_correspondents__task1,request_attempts,structured,raw,-5.0
+Easy 15 raw-versus-structured,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,request_attempts,structured,raw,-5.0
+Easy 15 raw-versus-structured,statisticians__task1,request_attempts,structured,raw,14.0
+Easy 15 raw-versus-structured,statisticians__task2,request_attempts,structured,raw,-1.0
+Easy 15 raw-versus-structured,civil_engineers__task1,input_tokens,structured,raw,71335.0
+Easy 15 raw-versus-structured,computer_user_support_specialists__task1,input_tokens,structured,raw,-6447.0
+Easy 15 raw-versus-structured,customer_service_representatives__task2,input_tokens,structured,raw,-1511.0
+Easy 15 raw-versus-structured,data_entry_keyers__task2,input_tokens,structured,raw,-73871.0
+Easy 15 raw-versus-structured,mechanical_engineers__task1,input_tokens,structured,raw,82376.0
+Easy 15 raw-versus-structured,mechanical_engineers__task2,input_tokens,structured,raw,-35907.0
+Easy 15 raw-versus-structured,mechanical_engineers__task3,input_tokens,structured,raw,-26600.0
+Easy 15 raw-versus-structured,online_merchants__task1,input_tokens,structured,raw,-2073.0
+Easy 15 raw-versus-structured,online_merchants__task2,input_tokens,structured,raw,17929.0
+Easy 15 raw-versus-structured,online_merchants__task3,input_tokens,structured,raw,14108.0
+Easy 15 raw-versus-structured,personal_financial_advisors__task1,input_tokens,structured,raw,-12141.0
+Easy 15 raw-versus-structured,reporters_and_correspondents__task1,input_tokens,structured,raw,-11158.0
+Easy 15 raw-versus-structured,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,input_tokens,structured,raw,-29750.0
+Easy 15 raw-versus-structured,statisticians__task1,input_tokens,structured,raw,200475.0
+Easy 15 raw-versus-structured,statisticians__task2,input_tokens,structured,raw,51498.0
+Easy 15 raw-versus-structured,civil_engineers__task1,output_tokens,structured,raw,105.0
+Easy 15 raw-versus-structured,computer_user_support_specialists__task1,output_tokens,structured,raw,120.0
+Easy 15 raw-versus-structured,customer_service_representatives__task2,output_tokens,structured,raw,88.0
+Easy 15 raw-versus-structured,data_entry_keyers__task2,output_tokens,structured,raw,-1630.0
+Easy 15 raw-versus-structured,mechanical_engineers__task1,output_tokens,structured,raw,1858.0
+Easy 15 raw-versus-structured,mechanical_engineers__task2,output_tokens,structured,raw,-436.0
+Easy 15 raw-versus-structured,mechanical_engineers__task3,output_tokens,structured,raw,-1644.0
+Easy 15 raw-versus-structured,online_merchants__task1,output_tokens,structured,raw,164.0
+Easy 15 raw-versus-structured,online_merchants__task2,output_tokens,structured,raw,582.0
+Easy 15 raw-versus-structured,online_merchants__task3,output_tokens,structured,raw,657.0
+Easy 15 raw-versus-structured,personal_financial_advisors__task1,output_tokens,structured,raw,-682.0
+Easy 15 raw-versus-structured,reporters_and_correspondents__task1,output_tokens,structured,raw,-798.0
+Easy 15 raw-versus-structured,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,output_tokens,structured,raw,-375.0
+Easy 15 raw-versus-structured,statisticians__task1,output_tokens,structured,raw,2644.0
+Easy 15 raw-versus-structured,statisticians__task2,output_tokens,structured,raw,-2899.0
+Easy 15 raw-versus-structured,civil_engineers__task1,active_seconds,structured,raw,66.821797
+Easy 15 raw-versus-structured,computer_user_support_specialists__task1,active_seconds,structured,raw,-8.573523999999999
+Easy 15 raw-versus-structured,customer_service_representatives__task2,active_seconds,structured,raw,-5.796982999999997
+Easy 15 raw-versus-structured,data_entry_keyers__task2,active_seconds,structured,raw,-45.624351999999995
+Easy 15 raw-versus-structured,mechanical_engineers__task1,active_seconds,structured,raw,79.59459
+Easy 15 raw-versus-structured,mechanical_engineers__task2,active_seconds,structured,raw,-28.759259999999998
+Easy 15 raw-versus-structured,mechanical_engineers__task3,active_seconds,structured,raw,-22.271906
+Easy 15 raw-versus-structured,online_merchants__task1,active_seconds,structured,raw,-28.923399999999997
+Easy 15 raw-versus-structured,online_merchants__task2,active_seconds,structured,raw,58.307407999999995
+Easy 15 raw-versus-structured,online_merchants__task3,active_seconds,structured,raw,2.8732979999999912
+Easy 15 raw-versus-structured,personal_financial_advisors__task1,active_seconds,structured,raw,-6.115373000000002
+Easy 15 raw-versus-structured,reporters_and_correspondents__task1,active_seconds,structured,raw,-29.867733
+Easy 15 raw-versus-structured,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,active_seconds,structured,raw,-19.693641999999997
+Easy 15 raw-versus-structured,statisticians__task1,active_seconds,structured,raw,195.84578700000003
+Easy 15 raw-versus-structured,statisticians__task2,active_seconds,structured,raw,30.179137000000026
+Easy native-complete sensitivity,civil_engineers__task1,weighted,structured,raw,0.024305555555555552
+Easy native-complete sensitivity,computer_user_support_specialists__task1,weighted,structured,raw,0.07111111111111124
+Easy native-complete sensitivity,customer_service_representatives__task2,weighted,structured,raw,0.03521126760563387
+Easy native-complete sensitivity,data_entry_keyers__task2,weighted,structured,raw,-0.04963369963369957
+Easy native-complete sensitivity,mechanical_engineers__task1,weighted,structured,raw,-0.0641891891891892
+Easy native-complete sensitivity,mechanical_engineers__task2,weighted,structured,raw,-0.0854700854700855
+Easy native-complete sensitivity,mechanical_engineers__task3,weighted,structured,raw,-0.07657657657657646
+Easy native-complete sensitivity,online_merchants__task1,weighted,structured,raw,0.04166666666666663
+Easy native-complete sensitivity,online_merchants__task2,weighted,structured,raw,0.11483622350674383
+Easy native-complete sensitivity,online_merchants__task3,weighted,structured,raw,0.00803212851405627
+Easy native-complete sensitivity,personal_financial_advisors__task1,weighted,structured,raw,-0.07619047619047625
+Easy native-complete sensitivity,reporters_and_correspondents__task1,weighted,structured,raw,0.0
+Easy native-complete sensitivity,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,weighted,structured,raw,0.13698630136986295
+Easy native-complete sensitivity,statisticians__task2,weighted,structured,raw,0.05633802816901412
+Easy native-complete sensitivity,civil_engineers__task1,unweighted,structured,raw,0.028571428571428567
+Easy native-complete sensitivity,computer_user_support_specialists__task1,unweighted,structured,raw,0.07407407407407407
+Easy native-complete sensitivity,customer_service_representatives__task2,unweighted,structured,raw,0.03703703703703709
+Easy native-complete sensitivity,data_entry_keyers__task2,unweighted,structured,raw,-0.03947368421052633
+Easy native-complete sensitivity,mechanical_engineers__task1,unweighted,structured,raw,-0.04999999999999999
+Easy native-complete sensitivity,mechanical_engineers__task2,unweighted,structured,raw,-0.05714285714285716
+Easy native-complete sensitivity,mechanical_engineers__task3,unweighted,structured,raw,-0.06451612903225812
+Easy native-complete sensitivity,online_merchants__task1,unweighted,structured,raw,0.0357142857142857
+Easy native-complete sensitivity,online_merchants__task2,unweighted,structured,raw,0.10447761194029848
+Easy native-complete sensitivity,online_merchants__task3,unweighted,structured,raw,0.0
+Easy native-complete sensitivity,personal_financial_advisors__task1,unweighted,structured,raw,-0.08333333333333337
+Easy native-complete sensitivity,reporters_and_correspondents__task1,unweighted,structured,raw,0.0
+Easy native-complete sensitivity,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,unweighted,structured,raw,0.13157894736842102
+Easy native-complete sensitivity,statisticians__task2,unweighted,structured,raw,0.09999999999999998
+Gemini Main,civil_engineers__task1,completion,structured,raw,0
+Gemini Main,management_analysts__task3,completion,structured,raw,0
+Gemini Main,statisticians__task1,completion,structured,raw,0
+Gemini Main,civil_engineers__task1,weighted,structured,raw,0.0
+Gemini Main,management_analysts__task3,weighted,structured,raw,0.0
+Gemini Main,statisticians__task1,weighted,structured,raw,0.0
+Gemini Main,civil_engineers__task1,unweighted,structured,raw,0.0
+Gemini Main,management_analysts__task3,unweighted,structured,raw,0.0
+Gemini Main,statisticians__task1,unweighted,structured,raw,0.0
+Gemini Main,civil_engineers__task1,request_attempts,structured,raw,1.0
+Gemini Main,management_analysts__task3,request_attempts,structured,raw,1.0
+Gemini Main,statisticians__task1,request_attempts,structured,raw,-2.0
+Gemini Main,civil_engineers__task1,input_tokens,structured,raw,22368.0
+Gemini Main,management_analysts__task3,input_tokens,structured,raw,5829.0
+Gemini Main,statisticians__task1,input_tokens,structured,raw,-53104.0
+Gemini Main,civil_engineers__task1,output_tokens,structured,raw,-6233.0
+Gemini Main,management_analysts__task3,output_tokens,structured,raw,753.0
+Gemini Main,statisticians__task1,output_tokens,structured,raw,-1968.0
+Gemini Main,civil_engineers__task1,active_seconds,structured,raw,19.380098999999973
+Gemini Main,management_analysts__task3,active_seconds,structured,raw,9.84602799999999
+Gemini Main,statisticians__task1,active_seconds,structured,raw,-76.51246700000002
+Gemini Workplace feasibility,technical_writers__task1,completion,structured,raw,0
+Gemini Workplace feasibility,technical_writers__task1,weighted,structured,raw,0.0757575757575758
+Gemini Workplace feasibility,technical_writers__task1,unweighted,structured,raw,0.07500000000000007
+Gemini Workplace feasibility,technical_writers__task1,request_attempts,structured,raw,2.0
+Gemini Workplace feasibility,technical_writers__task1,input_tokens,structured,raw,2842.0
+Gemini Workplace feasibility,technical_writers__task1,output_tokens,structured,raw,170.0
+Gemini Workplace feasibility,technical_writers__task1,active_seconds,structured,raw,10.369784000000003
+Easy 15 four-condition staged,civil_engineers__task1,completion,structured,raw,0
+Easy 15 four-condition staged,computer_user_support_specialists__task1,completion,structured,raw,0
+Easy 15 four-condition staged,customer_service_representatives__task2,completion,structured,raw,0
+Easy 15 four-condition staged,data_entry_keyers__task2,completion,structured,raw,0
+Easy 15 four-condition staged,mechanical_engineers__task1,completion,structured,raw,0
+Easy 15 four-condition staged,mechanical_engineers__task2,completion,structured,raw,0
+Easy 15 four-condition staged,mechanical_engineers__task3,completion,structured,raw,0
+Easy 15 four-condition staged,online_merchants__task1,completion,structured,raw,0
+Easy 15 four-condition staged,online_merchants__task2,completion,structured,raw,0
+Easy 15 four-condition staged,online_merchants__task3,completion,structured,raw,0
+Easy 15 four-condition staged,personal_financial_advisors__task1,completion,structured,raw,0
+Easy 15 four-condition staged,reporters_and_correspondents__task1,completion,structured,raw,0
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,completion,structured,raw,0
+Easy 15 four-condition staged,statisticians__task1,completion,structured,raw,-1
+Easy 15 four-condition staged,statisticians__task2,completion,structured,raw,0
+Easy 15 four-condition staged,civil_engineers__task1,weighted,structured,raw,0.024305555555555552
+Easy 15 four-condition staged,computer_user_support_specialists__task1,weighted,structured,raw,0.07111111111111124
+Easy 15 four-condition staged,customer_service_representatives__task2,weighted,structured,raw,0.03521126760563387
+Easy 15 four-condition staged,data_entry_keyers__task2,weighted,structured,raw,-0.04963369963369957
+Easy 15 four-condition staged,mechanical_engineers__task1,weighted,structured,raw,-0.0641891891891892
+Easy 15 four-condition staged,mechanical_engineers__task2,weighted,structured,raw,-0.0854700854700855
+Easy 15 four-condition staged,mechanical_engineers__task3,weighted,structured,raw,-0.07657657657657646
+Easy 15 four-condition staged,online_merchants__task1,weighted,structured,raw,0.04166666666666663
+Easy 15 four-condition staged,online_merchants__task2,weighted,structured,raw,0.11483622350674383
+Easy 15 four-condition staged,online_merchants__task3,weighted,structured,raw,0.00803212851405627
+Easy 15 four-condition staged,personal_financial_advisors__task1,weighted,structured,raw,-0.07619047619047625
+Easy 15 four-condition staged,reporters_and_correspondents__task1,weighted,structured,raw,0.0
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,weighted,structured,raw,0.13698630136986295
+Easy 15 four-condition staged,statisticians__task1,weighted,structured,raw,-0.32863849765258213
+Easy 15 four-condition staged,statisticians__task2,weighted,structured,raw,0.05633802816901412
+Easy 15 four-condition staged,civil_engineers__task1,unweighted,structured,raw,0.028571428571428567
+Easy 15 four-condition staged,computer_user_support_specialists__task1,unweighted,structured,raw,0.07407407407407407
+Easy 15 four-condition staged,customer_service_representatives__task2,unweighted,structured,raw,0.03703703703703709
+Easy 15 four-condition staged,data_entry_keyers__task2,unweighted,structured,raw,-0.03947368421052633
+Easy 15 four-condition staged,mechanical_engineers__task1,unweighted,structured,raw,-0.04999999999999999
+Easy 15 four-condition staged,mechanical_engineers__task2,unweighted,structured,raw,-0.05714285714285716
+Easy 15 four-condition staged,mechanical_engineers__task3,unweighted,structured,raw,-0.06451612903225812
+Easy 15 four-condition staged,online_merchants__task1,unweighted,structured,raw,0.0357142857142857
+Easy 15 four-condition staged,online_merchants__task2,unweighted,structured,raw,0.10447761194029848
+Easy 15 four-condition staged,online_merchants__task3,unweighted,structured,raw,0.0
+Easy 15 four-condition staged,personal_financial_advisors__task1,unweighted,structured,raw,-0.08333333333333337
+Easy 15 four-condition staged,reporters_and_correspondents__task1,unweighted,structured,raw,0.0
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,unweighted,structured,raw,0.13157894736842102
+Easy 15 four-condition staged,statisticians__task1,unweighted,structured,raw,-0.38888888888888895
+Easy 15 four-condition staged,statisticians__task2,unweighted,structured,raw,0.09999999999999998
+Easy 15 four-condition staged,civil_engineers__task1,request_attempts,structured,raw,7.0
+Easy 15 four-condition staged,computer_user_support_specialists__task1,request_attempts,structured,raw,-4.0
+Easy 15 four-condition staged,customer_service_representatives__task2,request_attempts,structured,raw,1.0
+Easy 15 four-condition staged,data_entry_keyers__task2,request_attempts,structured,raw,-8.0
+Easy 15 four-condition staged,mechanical_engineers__task1,request_attempts,structured,raw,8.0
+Easy 15 four-condition staged,mechanical_engineers__task2,request_attempts,structured,raw,-3.0
+Easy 15 four-condition staged,mechanical_engineers__task3,request_attempts,structured,raw,-2.0
+Easy 15 four-condition staged,online_merchants__task1,request_attempts,structured,raw,-1.0
+Easy 15 four-condition staged,online_merchants__task2,request_attempts,structured,raw,6.0
+Easy 15 four-condition staged,online_merchants__task3,request_attempts,structured,raw,-1.0
+Easy 15 four-condition staged,personal_financial_advisors__task1,request_attempts,structured,raw,-3.0
+Easy 15 four-condition staged,reporters_and_correspondents__task1,request_attempts,structured,raw,-5.0
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,request_attempts,structured,raw,-5.0
+Easy 15 four-condition staged,statisticians__task1,request_attempts,structured,raw,14.0
+Easy 15 four-condition staged,statisticians__task2,request_attempts,structured,raw,-1.0
+Easy 15 four-condition staged,civil_engineers__task1,input_tokens,structured,raw,71335.0
+Easy 15 four-condition staged,computer_user_support_specialists__task1,input_tokens,structured,raw,-6447.0
+Easy 15 four-condition staged,customer_service_representatives__task2,input_tokens,structured,raw,-1511.0
+Easy 15 four-condition staged,data_entry_keyers__task2,input_tokens,structured,raw,-73871.0
+Easy 15 four-condition staged,mechanical_engineers__task1,input_tokens,structured,raw,82376.0
+Easy 15 four-condition staged,mechanical_engineers__task2,input_tokens,structured,raw,-35907.0
+Easy 15 four-condition staged,mechanical_engineers__task3,input_tokens,structured,raw,-26600.0
+Easy 15 four-condition staged,online_merchants__task1,input_tokens,structured,raw,-2073.0
+Easy 15 four-condition staged,online_merchants__task2,input_tokens,structured,raw,17929.0
+Easy 15 four-condition staged,online_merchants__task3,input_tokens,structured,raw,14108.0
+Easy 15 four-condition staged,personal_financial_advisors__task1,input_tokens,structured,raw,-12141.0
+Easy 15 four-condition staged,reporters_and_correspondents__task1,input_tokens,structured,raw,-11158.0
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,input_tokens,structured,raw,-29750.0
+Easy 15 four-condition staged,statisticians__task1,input_tokens,structured,raw,200475.0
+Easy 15 four-condition staged,statisticians__task2,input_tokens,structured,raw,51498.0
+Easy 15 four-condition staged,civil_engineers__task1,output_tokens,structured,raw,105.0
+Easy 15 four-condition staged,computer_user_support_specialists__task1,output_tokens,structured,raw,120.0
+Easy 15 four-condition staged,customer_service_representatives__task2,output_tokens,structured,raw,88.0
+Easy 15 four-condition staged,data_entry_keyers__task2,output_tokens,structured,raw,-1630.0
+Easy 15 four-condition staged,mechanical_engineers__task1,output_tokens,structured,raw,1858.0
+Easy 15 four-condition staged,mechanical_engineers__task2,output_tokens,structured,raw,-436.0
+Easy 15 four-condition staged,mechanical_engineers__task3,output_tokens,structured,raw,-1644.0
+Easy 15 four-condition staged,online_merchants__task1,output_tokens,structured,raw,164.0
+Easy 15 four-condition staged,online_merchants__task2,output_tokens,structured,raw,582.0
+Easy 15 four-condition staged,online_merchants__task3,output_tokens,structured,raw,657.0
+Easy 15 four-condition staged,personal_financial_advisors__task1,output_tokens,structured,raw,-682.0
+Easy 15 four-condition staged,reporters_and_correspondents__task1,output_tokens,structured,raw,-798.0
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,output_tokens,structured,raw,-375.0
+Easy 15 four-condition staged,statisticians__task1,output_tokens,structured,raw,2644.0
+Easy 15 four-condition staged,statisticians__task2,output_tokens,structured,raw,-2899.0
+Easy 15 four-condition staged,civil_engineers__task1,active_seconds,structured,raw,66.821797
+Easy 15 four-condition staged,computer_user_support_specialists__task1,active_seconds,structured,raw,-8.573523999999999
+Easy 15 four-condition staged,customer_service_representatives__task2,active_seconds,structured,raw,-5.796982999999997
+Easy 15 four-condition staged,data_entry_keyers__task2,active_seconds,structured,raw,-45.624351999999995
+Easy 15 four-condition staged,mechanical_engineers__task1,active_seconds,structured,raw,79.59459
+Easy 15 four-condition staged,mechanical_engineers__task2,active_seconds,structured,raw,-28.759259999999998
+Easy 15 four-condition staged,mechanical_engineers__task3,active_seconds,structured,raw,-22.271906
+Easy 15 four-condition staged,online_merchants__task1,active_seconds,structured,raw,-28.923399999999997
+Easy 15 four-condition staged,online_merchants__task2,active_seconds,structured,raw,58.307407999999995
+Easy 15 four-condition staged,online_merchants__task3,active_seconds,structured,raw,2.8732979999999912
+Easy 15 four-condition staged,personal_financial_advisors__task1,active_seconds,structured,raw,-6.115373000000002
+Easy 15 four-condition staged,reporters_and_correspondents__task1,active_seconds,structured,raw,-29.867733
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,active_seconds,structured,raw,-19.693641999999997
+Easy 15 four-condition staged,statisticians__task1,active_seconds,structured,raw,195.84578700000003
+Easy 15 four-condition staged,statisticians__task2,active_seconds,structured,raw,30.179137000000026
+Easy 15 four-condition staged,civil_engineers__task1,completion,structured,persona,0
+Easy 15 four-condition staged,computer_user_support_specialists__task1,completion,structured,persona,0
+Easy 15 four-condition staged,customer_service_representatives__task2,completion,structured,persona,0
+Easy 15 four-condition staged,data_entry_keyers__task2,completion,structured,persona,0
+Easy 15 four-condition staged,mechanical_engineers__task1,completion,structured,persona,0
+Easy 15 four-condition staged,mechanical_engineers__task2,completion,structured,persona,0
+Easy 15 four-condition staged,mechanical_engineers__task3,completion,structured,persona,0
+Easy 15 four-condition staged,online_merchants__task1,completion,structured,persona,0
+Easy 15 four-condition staged,online_merchants__task2,completion,structured,persona,0
+Easy 15 four-condition staged,online_merchants__task3,completion,structured,persona,0
+Easy 15 four-condition staged,personal_financial_advisors__task1,completion,structured,persona,0
+Easy 15 four-condition staged,reporters_and_correspondents__task1,completion,structured,persona,0
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,completion,structured,persona,1
+Easy 15 four-condition staged,statisticians__task1,completion,structured,persona,0
+Easy 15 four-condition staged,statisticians__task2,completion,structured,persona,1
+Easy 15 four-condition staged,civil_engineers__task1,weighted,structured,persona,-0.025000000000444444
+Easy 15 four-condition staged,computer_user_support_specialists__task1,weighted,structured,persona,0.07555555555600002
+Easy 15 four-condition staged,customer_service_representatives__task2,weighted,structured,persona,0.10798122065752586
+Easy 15 four-condition staged,data_entry_keyers__task2,weighted,structured,persona,-0.19807692307692293
+Easy 15 four-condition staged,mechanical_engineers__task1,weighted,structured,persona,-0.11148648648621623
+Easy 15 four-condition staged,mechanical_engineers__task2,weighted,structured,persona,0.3942307692309487
+Easy 15 four-condition staged,mechanical_engineers__task3,weighted,structured,persona,0.11824324324364865
+Easy 15 four-condition staged,online_merchants__task1,weighted,structured,persona,0.06770833333333326
+Easy 15 four-condition staged,online_merchants__task2,weighted,structured,persona,0.18497109826589597
+Easy 15 four-condition staged,online_merchants__task3,weighted,structured,persona,-0.010040160642421692
+Easy 15 four-condition staged,personal_financial_advisors__task1,weighted,structured,persona,-0.03333333333333344
+Easy 15 four-condition staged,reporters_and_correspondents__task1,weighted,structured,persona,-0.03125
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,weighted,structured,persona,0.4801369863013698
+Easy 15 four-condition staged,statisticians__task1,weighted,structured,persona,-0.11971830985944129
+Easy 15 four-condition staged,statisticians__task2,weighted,structured,persona,0.15140845070422537
+Easy 15 four-condition staged,civil_engineers__task1,unweighted,structured,persona,-0.028571428571857155
+Easy 15 four-condition staged,computer_user_support_specialists__task1,unweighted,structured,persona,0.07407407407381472
+Easy 15 four-condition staged,customer_service_representatives__task2,unweighted,structured,persona,0.11111111111062966
+Easy 15 four-condition staged,data_entry_keyers__task2,unweighted,structured,persona,-0.19736842105263153
+Easy 15 four-condition staged,mechanical_engineers__task1,unweighted,structured,persona,-0.09999999999999998
+Easy 15 four-condition staged,mechanical_engineers__task2,unweighted,structured,persona,0.39999999999999997
+Easy 15 four-condition staged,mechanical_engineers__task3,unweighted,structured,persona,0.12903225806470964
+Easy 15 four-condition staged,online_merchants__task1,unweighted,structured,persona,0.0357142857142857
+Easy 15 four-condition staged,online_merchants__task2,unweighted,structured,persona,0.17910447761194026
+Easy 15 four-condition staged,online_merchants__task3,unweighted,structured,persona,-0.015151515151545447
+Easy 15 four-condition staged,personal_financial_advisors__task1,unweighted,structured,persona,-0.04166666666666674
+Easy 15 four-condition staged,reporters_and_correspondents__task1,unweighted,structured,persona,-0.03703703703703709
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,unweighted,structured,persona,0.47368421052631576
+Easy 15 four-condition staged,statisticians__task1,unweighted,structured,persona,-0.11111111111077782
+Easy 15 four-condition staged,statisticians__task2,unweighted,structured,persona,0.20000000000000007
+Easy 15 four-condition staged,civil_engineers__task1,request_attempts,structured,persona,12.0
+Easy 15 four-condition staged,computer_user_support_specialists__task1,request_attempts,structured,persona,-6.0
+Easy 15 four-condition staged,customer_service_representatives__task2,request_attempts,structured,persona,1.0
+Easy 15 four-condition staged,data_entry_keyers__task2,request_attempts,structured,persona,-2.0
+Easy 15 four-condition staged,mechanical_engineers__task1,request_attempts,structured,persona,5.0
+Easy 15 four-condition staged,mechanical_engineers__task2,request_attempts,structured,persona,-11.0
+Easy 15 four-condition staged,mechanical_engineers__task3,request_attempts,structured,persona,-1.0
+Easy 15 four-condition staged,online_merchants__task1,request_attempts,structured,persona,-2.0
+Easy 15 four-condition staged,online_merchants__task2,request_attempts,structured,persona,9.0
+Easy 15 four-condition staged,online_merchants__task3,request_attempts,structured,persona,-19.0
+Easy 15 four-condition staged,personal_financial_advisors__task1,request_attempts,structured,persona,-2.0
+Easy 15 four-condition staged,reporters_and_correspondents__task1,request_attempts,structured,persona,1.0
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,request_attempts,structured,persona,-22.0
+Easy 15 four-condition staged,statisticians__task1,request_attempts,structured,persona,0.0
+Easy 15 four-condition staged,statisticians__task2,request_attempts,structured,persona,-9.0
+Easy 15 four-condition staged,civil_engineers__task1,input_tokens,structured,persona,101369.0
+Easy 15 four-condition staged,computer_user_support_specialists__task1,input_tokens,structured,persona,-9016.0
+Easy 15 four-condition staged,customer_service_representatives__task2,input_tokens,structured,persona,9483.0
+Easy 15 four-condition staged,data_entry_keyers__task2,input_tokens,structured,persona,-4867.0
+Easy 15 four-condition staged,mechanical_engineers__task1,input_tokens,structured,persona,63986.0
+Easy 15 four-condition staged,mechanical_engineers__task2,input_tokens,structured,persona,-176380.0
+Easy 15 four-condition staged,mechanical_engineers__task3,input_tokens,structured,persona,1833.0
+Easy 15 four-condition staged,online_merchants__task1,input_tokens,structured,persona,-5588.0
+Easy 15 four-condition staged,online_merchants__task2,input_tokens,structured,persona,32187.0
+Easy 15 four-condition staged,online_merchants__task3,input_tokens,structured,persona,-141447.0
+Easy 15 four-condition staged,personal_financial_advisors__task1,input_tokens,structured,persona,-10665.0
+Easy 15 four-condition staged,reporters_and_correspondents__task1,input_tokens,structured,persona,3088.0
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,input_tokens,structured,persona,-217357.0
+Easy 15 four-condition staged,statisticians__task1,input_tokens,structured,persona,57183.0
+Easy 15 four-condition staged,statisticians__task2,input_tokens,structured,persona,37042.0
+Easy 15 four-condition staged,civil_engineers__task1,output_tokens,structured,persona,492.0
+Easy 15 four-condition staged,computer_user_support_specialists__task1,output_tokens,structured,persona,-761.0
+Easy 15 four-condition staged,customer_service_representatives__task2,output_tokens,structured,persona,289.0
+Easy 15 four-condition staged,data_entry_keyers__task2,output_tokens,structured,persona,-773.0
+Easy 15 four-condition staged,mechanical_engineers__task1,output_tokens,structured,persona,1002.0
+Easy 15 four-condition staged,mechanical_engineers__task2,output_tokens,structured,persona,630.0
+Easy 15 four-condition staged,mechanical_engineers__task3,output_tokens,structured,persona,18.0
+Easy 15 four-condition staged,online_merchants__task1,output_tokens,structured,persona,153.0
+Easy 15 four-condition staged,online_merchants__task2,output_tokens,structured,persona,516.0
+Easy 15 four-condition staged,online_merchants__task3,output_tokens,structured,persona,-4697.0
+Easy 15 four-condition staged,personal_financial_advisors__task1,output_tokens,structured,persona,-747.0
+Easy 15 four-condition staged,reporters_and_correspondents__task1,output_tokens,structured,persona,-170.0
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,output_tokens,structured,persona,-6956.0
+Easy 15 four-condition staged,statisticians__task1,output_tokens,structured,persona,-1807.0
+Easy 15 four-condition staged,statisticians__task2,output_tokens,structured,persona,4072.0
+Easy 15 four-condition staged,civil_engineers__task1,active_seconds,structured,persona,104.03231580000437
+Easy 15 four-condition staged,computer_user_support_specialists__task1,active_seconds,structured,persona,-54.504608200007986
+Easy 15 four-condition staged,customer_service_representatives__task2,active_seconds,structured,persona,-9.835059099994695
+Easy 15 four-condition staged,data_entry_keyers__task2,active_seconds,structured,persona,6.255605000000003
+Easy 15 four-condition staged,mechanical_engineers__task1,active_seconds,structured,persona,64.31878320001236
+Easy 15 four-condition staged,mechanical_engineers__task2,active_seconds,structured,persona,-148.20720209999513
+Easy 15 four-condition staged,mechanical_engineers__task3,active_seconds,structured,persona,-0.6937315000077575
+Easy 15 four-condition staged,online_merchants__task1,active_seconds,structured,persona,-17.567003099995606
+Easy 15 four-condition staged,online_merchants__task2,active_seconds,structured,persona,82.081207
+Easy 15 four-condition staged,online_merchants__task3,active_seconds,structured,persona,-160.39270879999708
+Easy 15 four-condition staged,personal_financial_advisors__task1,active_seconds,structured,persona,-1.4645260000000029
+Easy 15 four-condition staged,reporters_and_correspondents__task1,active_seconds,structured,persona,8.024363999999998
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,active_seconds,structured,persona,-272.43839999999796
+Easy 15 four-condition staged,statisticians__task1,active_seconds,structured,persona,50.366837646545434
+Easy 15 four-condition staged,statisticians__task2,active_seconds,structured,persona,32.31210800000002
+Easy 15 four-condition staged,civil_engineers__task1,completion,structured,length_matched,0
+Easy 15 four-condition staged,computer_user_support_specialists__task1,completion,structured,length_matched,0
+Easy 15 four-condition staged,customer_service_representatives__task2,completion,structured,length_matched,0
+Easy 15 four-condition staged,data_entry_keyers__task2,completion,structured,length_matched,0
+Easy 15 four-condition staged,mechanical_engineers__task1,completion,structured,length_matched,0
+Easy 15 four-condition staged,mechanical_engineers__task2,completion,structured,length_matched,0
+Easy 15 four-condition staged,mechanical_engineers__task3,completion,structured,length_matched,0
+Easy 15 four-condition staged,online_merchants__task1,completion,structured,length_matched,0
+Easy 15 four-condition staged,online_merchants__task2,completion,structured,length_matched,0
+Easy 15 four-condition staged,online_merchants__task3,completion,structured,length_matched,0
+Easy 15 four-condition staged,personal_financial_advisors__task1,completion,structured,length_matched,0
+Easy 15 four-condition staged,reporters_and_correspondents__task1,completion,structured,length_matched,0
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,completion,structured,length_matched,1
+Easy 15 four-condition staged,statisticians__task1,completion,structured,length_matched,0
+Easy 15 four-condition staged,statisticians__task2,completion,structured,length_matched,0
+Easy 15 four-condition staged,civil_engineers__task1,weighted,structured,length_matched,-0.025000000000444444
+Easy 15 four-condition staged,computer_user_support_specialists__task1,weighted,structured,length_matched,0.20888888888900004
+Easy 15 four-condition staged,customer_service_representatives__task2,weighted,structured,length_matched,0.10798122065752586
+Easy 15 four-condition staged,data_entry_keyers__task2,weighted,structured,length_matched,-0.0923076923076922
+Easy 15 four-condition staged,mechanical_engineers__task1,weighted,structured,length_matched,-0.23648648648621617
+Easy 15 four-condition staged,mechanical_engineers__task2,weighted,structured,length_matched,-0.08119658119705131
+Easy 15 four-condition staged,mechanical_engineers__task3,weighted,structured,length_matched,0.06418918918964867
+Easy 15 four-condition staged,online_merchants__task1,weighted,structured,length_matched,-0.11458333333366677
+Easy 15 four-condition staged,online_merchants__task2,weighted,structured,length_matched,0.0753371868978806
+Easy 15 four-condition staged,online_merchants__task3,weighted,structured,length_matched,-0.042168674698421726
+Easy 15 four-condition staged,personal_financial_advisors__task1,weighted,structured,length_matched,-0.080952380952381
+Easy 15 four-condition staged,reporters_and_correspondents__task1,weighted,structured,length_matched,0.17708333333333326
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,weighted,structured,length_matched,0.4801369863013698
+Easy 15 four-condition staged,statisticians__task1,weighted,structured,length_matched,0.05633802816855871
+Easy 15 four-condition staged,statisticians__task2,weighted,structured,length_matched,-0.08098591549295775
+Easy 15 four-condition staged,civil_engineers__task1,unweighted,structured,length_matched,-0.028571428571857155
+Easy 15 four-condition staged,computer_user_support_specialists__task1,unweighted,structured,length_matched,0.22222222222181476
+Easy 15 four-condition staged,customer_service_representatives__task2,unweighted,structured,length_matched,0.11111111111062966
+Easy 15 four-condition staged,data_entry_keyers__task2,unweighted,structured,length_matched,-0.09210526315789469
+Easy 15 four-condition staged,mechanical_engineers__task1,unweighted,structured,length_matched,-0.25
+Easy 15 four-condition staged,mechanical_engineers__task2,unweighted,structured,length_matched,-0.05714285714300005
+Easy 15 four-condition staged,mechanical_engineers__task3,unweighted,structured,length_matched,0.06451612903270965
+Easy 15 four-condition staged,online_merchants__task1,unweighted,structured,length_matched,-0.10714285714271432
+Easy 15 four-condition staged,online_merchants__task2,unweighted,structured,length_matched,0.05970149253731338
+Easy 15 four-condition staged,online_merchants__task3,unweighted,structured,length_matched,-0.04545454545454547
+Easy 15 four-condition staged,personal_financial_advisors__task1,unweighted,structured,length_matched,-0.08333333333333337
+Easy 15 four-condition staged,reporters_and_correspondents__task1,unweighted,structured,length_matched,0.14814814814814814
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,unweighted,structured,length_matched,0.47368421052631576
+Easy 15 four-condition staged,statisticians__task1,unweighted,structured,length_matched,0.05555555555522221
+Easy 15 four-condition staged,statisticians__task2,unweighted,structured,length_matched,-0.07499999999999996
+Easy 15 four-condition staged,civil_engineers__task1,request_attempts,structured,length_matched,12.0
+Easy 15 four-condition staged,computer_user_support_specialists__task1,request_attempts,structured,length_matched,-3.0
+Easy 15 four-condition staged,customer_service_representatives__task2,request_attempts,structured,length_matched,-3.0
+Easy 15 four-condition staged,data_entry_keyers__task2,request_attempts,structured,length_matched,-6.0
+Easy 15 four-condition staged,mechanical_engineers__task1,request_attempts,structured,length_matched,7.0
+Easy 15 four-condition staged,mechanical_engineers__task2,request_attempts,structured,length_matched,-11.0
+Easy 15 four-condition staged,mechanical_engineers__task3,request_attempts,structured,length_matched,3.0
+Easy 15 four-condition staged,online_merchants__task1,request_attempts,structured,length_matched,-3.0
+Easy 15 four-condition staged,online_merchants__task2,request_attempts,structured,length_matched,10.0
+Easy 15 four-condition staged,online_merchants__task3,request_attempts,structured,length_matched,2.0
+Easy 15 four-condition staged,personal_financial_advisors__task1,request_attempts,structured,length_matched,-3.0
+Easy 15 four-condition staged,reporters_and_correspondents__task1,request_attempts,structured,length_matched,-10.0
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,request_attempts,structured,length_matched,-22.0
+Easy 15 four-condition staged,statisticians__task1,request_attempts,structured,length_matched,-1.0
+Easy 15 four-condition staged,statisticians__task2,request_attempts,structured,length_matched,14.0
+Easy 15 four-condition staged,civil_engineers__task1,input_tokens,structured,length_matched,96786.0
+Easy 15 four-condition staged,computer_user_support_specialists__task1,input_tokens,structured,length_matched,-1839.0
+Easy 15 four-condition staged,customer_service_representatives__task2,input_tokens,structured,length_matched,-19657.0
+Easy 15 four-condition staged,data_entry_keyers__task2,input_tokens,structured,length_matched,-39134.0
+Easy 15 four-condition staged,mechanical_engineers__task1,input_tokens,structured,length_matched,76889.0
+Easy 15 four-condition staged,mechanical_engineers__task2,input_tokens,structured,length_matched,-82192.0
+Easy 15 four-condition staged,mechanical_engineers__task3,input_tokens,structured,length_matched,10005.0
+Easy 15 four-condition staged,online_merchants__task1,input_tokens,structured,length_matched,-7720.0
+Easy 15 four-condition staged,online_merchants__task2,input_tokens,structured,length_matched,26184.0
+Easy 15 four-condition staged,online_merchants__task3,input_tokens,structured,length_matched,12321.0
+Easy 15 four-condition staged,personal_financial_advisors__task1,input_tokens,structured,length_matched,-13077.0
+Easy 15 four-condition staged,reporters_and_correspondents__task1,input_tokens,structured,length_matched,-64664.0
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,input_tokens,structured,length_matched,-320665.0
+Easy 15 four-condition staged,statisticians__task1,input_tokens,structured,length_matched,45284.0
+Easy 15 four-condition staged,statisticians__task2,input_tokens,structured,length_matched,260296.0
+Easy 15 four-condition staged,civil_engineers__task1,output_tokens,structured,length_matched,641.0
+Easy 15 four-condition staged,computer_user_support_specialists__task1,output_tokens,structured,length_matched,-206.0
+Easy 15 four-condition staged,customer_service_representatives__task2,output_tokens,structured,length_matched,184.0
+Easy 15 four-condition staged,data_entry_keyers__task2,output_tokens,structured,length_matched,-724.0
+Easy 15 four-condition staged,mechanical_engineers__task1,output_tokens,structured,length_matched,-148.0
+Easy 15 four-condition staged,mechanical_engineers__task2,output_tokens,structured,length_matched,-2130.0
+Easy 15 four-condition staged,mechanical_engineers__task3,output_tokens,structured,length_matched,-1099.0
+Easy 15 four-condition staged,online_merchants__task1,output_tokens,structured,length_matched,-411.0
+Easy 15 four-condition staged,online_merchants__task2,output_tokens,structured,length_matched,435.0
+Easy 15 four-condition staged,online_merchants__task3,output_tokens,structured,length_matched,-348.0
+Easy 15 four-condition staged,personal_financial_advisors__task1,output_tokens,structured,length_matched,-646.0
+Easy 15 four-condition staged,reporters_and_correspondents__task1,output_tokens,structured,length_matched,-1837.0
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,output_tokens,structured,length_matched,-4611.0
+Easy 15 four-condition staged,statisticians__task1,output_tokens,structured,length_matched,14911.0
+Easy 15 four-condition staged,statisticians__task2,output_tokens,structured,length_matched,5240.0
+Easy 15 four-condition staged,civil_engineers__task1,active_seconds,structured,length_matched,96.06946150000448
+Easy 15 four-condition staged,computer_user_support_specialists__task1,active_seconds,structured,length_matched,-5.792191600008572
+Easy 15 four-condition staged,customer_service_representatives__task2,active_seconds,structured,length_matched,-11.095322199999217
+Easy 15 four-condition staged,data_entry_keyers__task2,active_seconds,structured,length_matched,-16.604364999999994
+Easy 15 four-condition staged,mechanical_engineers__task1,active_seconds,structured,length_matched,75.24548569999864
+Easy 15 four-condition staged,mechanical_engineers__task2,active_seconds,structured,length_matched,-75.99216230000114
+Easy 15 four-condition staged,mechanical_engineers__task3,active_seconds,structured,length_matched,12.434437499995497
+Easy 15 four-condition staged,online_merchants__task1,active_seconds,structured,length_matched,-14.21264720000018
+Easy 15 four-condition staged,online_merchants__task2,active_seconds,structured,length_matched,74.875279
+Easy 15 four-condition staged,online_merchants__task3,active_seconds,structured,length_matched,18.865544000008654
+Easy 15 four-condition staged,personal_financial_advisors__task1,active_seconds,structured,length_matched,-7.362114000000002
+Easy 15 four-condition staged,reporters_and_correspondents__task1,active_seconds,structured,length_matched,-76.817913
+Easy 15 four-condition staged,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,active_seconds,structured,length_matched,-374.72934579999014
+Easy 15 four-condition staged,statisticians__task1,active_seconds,structured,length_matched,28.778777599999273
+Easy 15 four-condition staged,statisticians__task2,active_seconds,structured,length_matched,259.448796
+Sol 10 raw-versus-structured,bn-fit-modify,completion,structured,raw,0
+Sol 10 raw-versus-structured,cancel-async-tasks,completion,structured,raw,0
+Sol 10 raw-versus-structured,chess-best-move,completion,structured,raw,1
+Sol 10 raw-versus-structured,cobol-modernization,completion,structured,raw,-1
+Sol 10 raw-versus-structured,constraints-scheduling,completion,structured,raw,0
+Sol 10 raw-versus-structured,gcode-to-text,completion,structured,raw,1
+Sol 10 raw-versus-structured,multi-source-data-merger,completion,structured,raw,0
+Sol 10 raw-versus-structured,raman-fitting,completion,structured,raw,0
+Sol 10 raw-versus-structured,schemelike-metacircular-eval,completion,structured,raw,0
+Sol 10 raw-versus-structured,sparql-university,completion,structured,raw,-1
+Sol 10 raw-versus-structured,bn-fit-modify,submission,structured,raw,0
+Sol 10 raw-versus-structured,cancel-async-tasks,submission,structured,raw,0
+Sol 10 raw-versus-structured,chess-best-move,submission,structured,raw,1
+Sol 10 raw-versus-structured,cobol-modernization,submission,structured,raw,-1
+Sol 10 raw-versus-structured,constraints-scheduling,submission,structured,raw,0
+Sol 10 raw-versus-structured,gcode-to-text,submission,structured,raw,0
+Sol 10 raw-versus-structured,multi-source-data-merger,submission,structured,raw,0
+Sol 10 raw-versus-structured,raman-fitting,submission,structured,raw,0
+Sol 10 raw-versus-structured,schemelike-metacircular-eval,submission,structured,raw,0
+Sol 10 raw-versus-structured,sparql-university,submission,structured,raw,-1
+Sol 10 raw-versus-structured,bn-fit-modify,actions,structured,raw,1
+Sol 10 raw-versus-structured,cancel-async-tasks,actions,structured,raw,-2
+Sol 10 raw-versus-structured,chess-best-move,actions,structured,raw,-6
+Sol 10 raw-versus-structured,cobol-modernization,actions,structured,raw,0
+Sol 10 raw-versus-structured,constraints-scheduling,actions,structured,raw,1
+Sol 10 raw-versus-structured,gcode-to-text,actions,structured,raw,-2
+Sol 10 raw-versus-structured,multi-source-data-merger,actions,structured,raw,0
+Sol 10 raw-versus-structured,raman-fitting,actions,structured,raw,-3
+Sol 10 raw-versus-structured,schemelike-metacircular-eval,actions,structured,raw,0
+Sol 10 raw-versus-structured,sparql-university,actions,structured,raw,3
+Sol 10 four-condition staged,bn-fit-modify,completion,structured,raw,0
+Sol 10 four-condition staged,cancel-async-tasks,completion,structured,raw,0
+Sol 10 four-condition staged,chess-best-move,completion,structured,raw,1
+Sol 10 four-condition staged,cobol-modernization,completion,structured,raw,-1
+Sol 10 four-condition staged,constraints-scheduling,completion,structured,raw,0
+Sol 10 four-condition staged,gcode-to-text,completion,structured,raw,1
+Sol 10 four-condition staged,multi-source-data-merger,completion,structured,raw,0
+Sol 10 four-condition staged,raman-fitting,completion,structured,raw,0
+Sol 10 four-condition staged,schemelike-metacircular-eval,completion,structured,raw,0
+Sol 10 four-condition staged,sparql-university,completion,structured,raw,-1
+Sol 10 four-condition staged,bn-fit-modify,submission,structured,raw,0
+Sol 10 four-condition staged,cancel-async-tasks,submission,structured,raw,0
+Sol 10 four-condition staged,chess-best-move,submission,structured,raw,1
+Sol 10 four-condition staged,cobol-modernization,submission,structured,raw,-1
+Sol 10 four-condition staged,constraints-scheduling,submission,structured,raw,0
+Sol 10 four-condition staged,gcode-to-text,submission,structured,raw,0
+Sol 10 four-condition staged,multi-source-data-merger,submission,structured,raw,0
+Sol 10 four-condition staged,raman-fitting,submission,structured,raw,0
+Sol 10 four-condition staged,schemelike-metacircular-eval,submission,structured,raw,0
+Sol 10 four-condition staged,sparql-university,submission,structured,raw,-1
+Sol 10 four-condition staged,bn-fit-modify,actions,structured,raw,1
+Sol 10 four-condition staged,cancel-async-tasks,actions,structured,raw,-2
+Sol 10 four-condition staged,chess-best-move,actions,structured,raw,-6
+Sol 10 four-condition staged,cobol-modernization,actions,structured,raw,0
+Sol 10 four-condition staged,constraints-scheduling,actions,structured,raw,1
+Sol 10 four-condition staged,gcode-to-text,actions,structured,raw,-2
+Sol 10 four-condition staged,multi-source-data-merger,actions,structured,raw,0
+Sol 10 four-condition staged,raman-fitting,actions,structured,raw,-3
+Sol 10 four-condition staged,schemelike-metacircular-eval,actions,structured,raw,0
+Sol 10 four-condition staged,sparql-university,actions,structured,raw,3
+Sol 10 four-condition staged,bn-fit-modify,completion,structured,persona,0
+Sol 10 four-condition staged,cancel-async-tasks,completion,structured,persona,0
+Sol 10 four-condition staged,chess-best-move,completion,structured,persona,0
+Sol 10 four-condition staged,cobol-modernization,completion,structured,persona,-1
+Sol 10 four-condition staged,constraints-scheduling,completion,structured,persona,0
+Sol 10 four-condition staged,gcode-to-text,completion,structured,persona,0
+Sol 10 four-condition staged,multi-source-data-merger,completion,structured,persona,0
+Sol 10 four-condition staged,raman-fitting,completion,structured,persona,0
+Sol 10 four-condition staged,schemelike-metacircular-eval,completion,structured,persona,0
+Sol 10 four-condition staged,sparql-university,completion,structured,persona,-1
+Sol 10 four-condition staged,bn-fit-modify,submission,structured,persona,0
+Sol 10 four-condition staged,cancel-async-tasks,submission,structured,persona,0
+Sol 10 four-condition staged,chess-best-move,submission,structured,persona,0
+Sol 10 four-condition staged,cobol-modernization,submission,structured,persona,-1
+Sol 10 four-condition staged,constraints-scheduling,submission,structured,persona,0
+Sol 10 four-condition staged,gcode-to-text,submission,structured,persona,0
+Sol 10 four-condition staged,multi-source-data-merger,submission,structured,persona,0
+Sol 10 four-condition staged,raman-fitting,submission,structured,persona,0
+Sol 10 four-condition staged,schemelike-metacircular-eval,submission,structured,persona,0
+Sol 10 four-condition staged,sparql-university,submission,structured,persona,-1
+Sol 10 four-condition staged,bn-fit-modify,actions,structured,persona,2
+Sol 10 four-condition staged,cancel-async-tasks,actions,structured,persona,0
+Sol 10 four-condition staged,chess-best-move,actions,structured,persona,9
+Sol 10 four-condition staged,cobol-modernization,actions,structured,persona,0
+Sol 10 four-condition staged,constraints-scheduling,actions,structured,persona,1
+Sol 10 four-condition staged,gcode-to-text,actions,structured,persona,-2
+Sol 10 four-condition staged,multi-source-data-merger,actions,structured,persona,0
+Sol 10 four-condition staged,raman-fitting,actions,structured,persona,2
+Sol 10 four-condition staged,schemelike-metacircular-eval,actions,structured,persona,0
+Sol 10 four-condition staged,sparql-university,actions,structured,persona,16
+Sol 10 four-condition staged,bn-fit-modify,completion,structured,length_matched,0
+Sol 10 four-condition staged,cancel-async-tasks,completion,structured,length_matched,0
+Sol 10 four-condition staged,chess-best-move,completion,structured,length_matched,0
+Sol 10 four-condition staged,cobol-modernization,completion,structured,length_matched,0
+Sol 10 four-condition staged,constraints-scheduling,completion,structured,length_matched,0
+Sol 10 four-condition staged,gcode-to-text,completion,structured,length_matched,1
+Sol 10 four-condition staged,multi-source-data-merger,completion,structured,length_matched,0
+Sol 10 four-condition staged,raman-fitting,completion,structured,length_matched,0
+Sol 10 four-condition staged,schemelike-metacircular-eval,completion,structured,length_matched,0
+Sol 10 four-condition staged,sparql-university,completion,structured,length_matched,-1
+Sol 10 four-condition staged,bn-fit-modify,submission,structured,length_matched,0
+Sol 10 four-condition staged,cancel-async-tasks,submission,structured,length_matched,0
+Sol 10 four-condition staged,chess-best-move,submission,structured,length_matched,0
+Sol 10 four-condition staged,cobol-modernization,submission,structured,length_matched,0
+Sol 10 four-condition staged,constraints-scheduling,submission,structured,length_matched,0
+Sol 10 four-condition staged,gcode-to-text,submission,structured,length_matched,1
+Sol 10 four-condition staged,multi-source-data-merger,submission,structured,length_matched,0
+Sol 10 four-condition staged,raman-fitting,submission,structured,length_matched,0
+Sol 10 four-condition staged,schemelike-metacircular-eval,submission,structured,length_matched,0
+Sol 10 four-condition staged,sparql-university,submission,structured,length_matched,-1
+Sol 10 four-condition staged,bn-fit-modify,actions,structured,length_matched,3
+Sol 10 four-condition staged,cancel-async-tasks,actions,structured,length_matched,-3
+Sol 10 four-condition staged,chess-best-move,actions,structured,length_matched,8
+Sol 10 four-condition staged,cobol-modernization,actions,structured,length_matched,0
+Sol 10 four-condition staged,constraints-scheduling,actions,structured,length_matched,-3
+Sol 10 four-condition staged,gcode-to-text,actions,structured,length_matched,-13
+Sol 10 four-condition staged,multi-source-data-merger,actions,structured,length_matched,-1
+Sol 10 four-condition staged,raman-fitting,actions,structured,length_matched,-1
+Sol 10 four-condition staged,schemelike-metacircular-eval,actions,structured,length_matched,0
+Sol 10 four-condition staged,sparql-university,actions,structured,length_matched,3
+Sol five enhanced exploratory,cancel-async-tasks,completion,enhanced,enhanced_length_matched,0
+Sol five enhanced exploratory,constraints-scheduling,completion,enhanced,enhanced_length_matched,0
+Sol five enhanced exploratory,gcode-to-text,completion,enhanced,enhanced_length_matched,0
+Sol five enhanced exploratory,raman-fitting,completion,enhanced,enhanced_length_matched,0
+Sol five enhanced exploratory,sparql-university,completion,enhanced,enhanced_length_matched,0
+Sol five enhanced exploratory,cancel-async-tasks,submission,enhanced,enhanced_length_matched,0
+Sol five enhanced exploratory,constraints-scheduling,submission,enhanced,enhanced_length_matched,0
+Sol five enhanced exploratory,gcode-to-text,submission,enhanced,enhanced_length_matched,0
+Sol five enhanced exploratory,raman-fitting,submission,enhanced,enhanced_length_matched,0
+Sol five enhanced exploratory,sparql-university,submission,enhanced,enhanced_length_matched,0
+Sol five enhanced exploratory,cancel-async-tasks,actions,enhanced,enhanced_length_matched,-2
+Sol five enhanced exploratory,constraints-scheduling,actions,enhanced,enhanced_length_matched,-5
+Sol five enhanced exploratory,gcode-to-text,actions,enhanced,enhanced_length_matched,0
+Sol five enhanced exploratory,raman-fitting,actions,enhanced,enhanced_length_matched,-2
+Sol five enhanced exploratory,sparql-university,actions,enhanced,enhanced_length_matched,0
+Sol five enhanced exploratory,cancel-async-tasks,completion,enhanced,structured,0
+Sol five enhanced exploratory,constraints-scheduling,completion,enhanced,structured,0
+Sol five enhanced exploratory,gcode-to-text,completion,enhanced,structured,0
+Sol five enhanced exploratory,raman-fitting,completion,enhanced,structured,0
+Sol five enhanced exploratory,sparql-university,completion,enhanced,structured,0
+Sol five enhanced exploratory,cancel-async-tasks,submission,enhanced,structured,0
+Sol five enhanced exploratory,constraints-scheduling,submission,enhanced,structured,0
+Sol five enhanced exploratory,gcode-to-text,submission,enhanced,structured,-1
+Sol five enhanced exploratory,raman-fitting,submission,enhanced,structured,0
+Sol five enhanced exploratory,sparql-university,submission,enhanced,structured,0
+Sol five enhanced exploratory,cancel-async-tasks,actions,enhanced,structured,-1
+Sol five enhanced exploratory,constraints-scheduling,actions,enhanced,structured,-1
+Sol five enhanced exploratory,gcode-to-text,actions,enhanced,structured,12
+Sol five enhanced exploratory,raman-fitting,actions,enhanced,structured,-1
+Sol five enhanced exploratory,sparql-university,actions,enhanced,structured,0

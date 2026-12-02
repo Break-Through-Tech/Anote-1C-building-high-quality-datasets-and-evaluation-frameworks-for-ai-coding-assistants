@@ -1,53 +1,85 @@
-# Anote 1C prompt engineering evaluation
+# Anote 1C | Evaluating Prompt Structure on Professional Tasks
 
-Does structured prompt engineering improve the completion accuracy and rubric adherence of an LLM on real-world professional tasks across diverse occupations?
+Does structured prompting improve completion accuracy and rubric adherence on realistic professional tasks? This Break Through Tech AI Studio project evaluated that question for Anote across JobBench Easy and TerminalBench. Historical JobBench Main, AA-Briefcase-Lite and feasibility experiments are reported separately.
 
-This Break Through Tech AI Studio study compares raw zero-shot, simple persona, length-matched filler, and structured prompts on the same tasks. The study uses Terminal-Bench 2.0, JobBench main, and AA-Briefcase-Lite. The pinned distributions contain 158 actual tasks. AA-Briefcase-Lite contributes 63 checks across four of those tasks. Historical CSVs are in `data/`.
+## Team Members
 
-## Repository structure
+| Name | Contribution |
+| --- | --- |
+| Veda Manchana | Benchmark execution, evaluation and research handoff |
+| Mahnur Hossain | Anote 1C team member |
+| Jonathan Ross | Anote 1C team member |
+| Fiorella Rodriguez | Anote 1C team member |
+| Princess Ahunamba | Dataset and EDA contributions |
+| Bisesh Rana | Anote 1C team member |
 
-- `data/` contains the historical dataset exports already in the team repository.
-- `notebooks/` contains the benchmark preparation and exploratory workflow.
-- `research/` contains pinned retrieval, task qualification, runners, evaluation, registered analysis and study documentation.
-- `tools/` contains the isolated amended JobBench validation workflow and offline prototypes.
-- `tests/` contains unit and provider-free Docker fixture tests.
-- [Shareable evidence](research/results/README.md) indexes sanitized checkpoint results and separates paid observations from offline validation.
+Names follow the team's milestone presentation. Individual roles and GitHub handles are listed only when verified. The team should confirm additional attribution before public release.
 
-## Reproduce the local audit and pilot schedule
+## Project Highlights
 
-Use Python with Git and curl on the system path. Run from the checkout root.
+- Completed 60 JobBench Easy trials on 15 tasks, 40 core TerminalBench trials on ten tasks, and 15 exploratory TerminalBench trials on five tasks.
+- Separated native artifact completion, substantive rubric adherence, official verifier success, and resource use.
+- Published sanitized, task-paired evidence, 2,388 Easy criterion decisions, an offline analysis path, and presentation figures. [Final research handoff](research/results/final/00_READ_ME_FIRST.md)
+
+## Setup and Installation
+
+From the checkout root, use Python 3.14 on Windows PowerShell, the environment tested for delivery. Install the pinned research dependencies. The published analyses operate on saved CSVs and require no API key or Docker. Git and curl are needed only for benchmark acquisition, and a Linux-container Docker engine and reviewed pinned images are needed for local sandbox fixtures.
 
 ```powershell
 python -m pip install -r research/requirements.txt
-python -m research.retrieve
-python -m research.audit
-python -m research.pilot
-python -m pytest -q
+python -m pytest -q -rs
+$h = 'research/results/final'
+python -m tools.analyze_jobbench_terminal_results --terminal-patterns "$h/results/terminal-analysis-input.csv" --additional-trials "$h/results/final-control-trials.csv" --additional-decisions "$h/results/final-control-decisions.csv" --output .experiment-runs/reproduced-final
 ```
 
-The downloader writes ignored data to `.benchmark-cache/`. The pilot planner prints a 12-run schedule, frozen prompt hashes, and a bounded cost estimate without contacting a model provider. Docker-backed fixtures also require a running Linux Docker engine, pinned local inputs, qualified manifests, the reviewed images and a cached tokenizer. See the [team handoff](research/TEAM_HANDOFF.md) for workspace transfer and reproduction details. Use [the benchmark runner](notebooks/benchmark_runner.ipynb) from the repository root for notebook-based preparation.
+Use a new output directory on each reproduction. The plot correction script uses Windows System.Drawing. Run it against a writable copy of the handoff. The [reproducibility and delivery notes](research/FINAL_DELIVERY.md) describe source acquisition, images, figure generation, providers, and restrictions.
 
-With those assets available, the amended wrapper can be checked locally:
+## Project Overview
 
-```powershell
-$env:ANOTE_TEST_DOCKER = '1'
-python -m pytest -q tests/test_amended_validation.py
-```
+The original AI Studio challenge called for a reproducible framework for evaluating coding assistants. The delivered study uses a pinned terminal verifier and an adapted sandbox, plus a workplace artifact track. It evaluates prompt designs with fixed models, one run per task-condition, and staged controls. It provides evidence for Anote's benchmark design. It does not demonstrate an improvement to Anote's production assistant.
 
-The tests inject fixture responses and use the real sandbox. The paid launchers are separate and require explicit approval and a local project key. See the [validation protocol](research/AMENDED_VALIDATION.md) for the bounded command and stop rules.
+- `data/` and `notebooks/` preserve the team's original dataset and exploratory work.
+- `research/` contains qualification, scoring, prompts, provenance and analysis.
+- `tools/` contains the execution harnesses, offline statistics, and reviewer agreement tools.
+- `tests/` contains provider-free fixtures and validation tests.
+- `research/results/final/` is the current delivery snapshot. Earlier result snapshots remain available as historical records.
 
-## Evaluation status
+## Data Exploration
 
-Terminal-Bench uses its task-provided executable tests. JobBench checks deliverable integrity and reports blinded rubric adherence separately. AA-Briefcase-Lite uses deliverable verification plus binary and head-to-head checks. Analysis is paired at task level and reported per benchmark. The analysis CLI accepts verified JSONL trial records and filters pilot records separately from the main study.
+TerminalBench 2.0 provides terminal tasks, pinned execution environments, and official tests. JobBench provides occupational instructions, source files, and item-weighted rubrics. AA-Briefcase-Lite provides workplace artifacts and binary or pairwise checks. Benchmark distribution sizes differ from realized sample sizes. The main workplace cohort is the screened Easy split, across ten occupations. Easy and Main are distinct even when task IDs overlap. Qualification checked source access, data eligibility, artifact tooling and rubric availability. See the [dataset audit](DATASET_AUDIT.md), [retrieval pins](research/retrieve.py), and [final methodology](research/results/final/02_Research_Methodology.md).
 
-The 12-trial paid pilot finished at $0.388176. Three trials met the completion criteria. See the [paid pilot results](research/PILOT_RESULTS.md) for condition-level outcomes, failure evidence, and the main-study recommendation. The AA judge evaluates binary adherence separately from blinded, counterbalanced pairwise preferences. The pilot runner enforces its budget with a SQLite ledger. Further paid execution requires separate spending approval.
+## Model Development
 
-See [progress](PROGRESS.md), [pilot costs and workbook validity](research/PILOT_COST.md), [dataset audit](DATASET_AUDIT.md), and the [December 1 advisor briefing](research/ADVISOR_BRIEF.md).
+The study ran inference with fixed models and no fine-tuning. JobBench Easy used Gemini 3.5 Flash Lite at minimal thinking with 40 actions and an 8,000-output-token cap. TerminalBench used GPT-6.2 Sol at low reasoning, with 24 or 32 actions and pinned task timeouts, a 12,000-input bound, and 3,000 output tokens per request. Raw, persona, generic structured and neutral length-matched prompts preserve the original benchmark instruction. A separate exploratory TerminalBench wave tested enhanced guidance and its exact neutral length match. JobBench separates native validation and weighted rubric review. TerminalBench uses isolated official tests and retains individual test outcomes when recorded.
 
-## Main-study launch and handoff
+## Results & Key Findings
 
-The first three frozen blocks produced five passes, six failures and one infrastructure-related missing outcome. Structured and length-matched tied on completion in the two tasks with both outcomes. A separate three-action amended JobBench block produced zero valid artifacts in four conditions. The ten-action follow-up passed offline fixture tests and awaits separate spending approval. These small, benchmark-specific observations do not establish a general prompt effect. The selected task pool, single generator, one repetition per condition, bounded evidence and adapted harness limit comparisons and generalization. The [team handoff](research/TEAM_HANDOFF.md) records the roster, ledger, recovery policy and launch history.
+| Cohort | Raw | Persona | Length-matched | Generic structured |
+| --- | ---: | ---: | ---: | ---: |
+| JobBench Easy native completion | 15/15 | 12/15 | 13/15 | 14/15 |
+| JobBench Easy mean weighted rubric | 60.76% | 52.47% | 56.70% | 59.48% |
+| TerminalBench core official success | 6/10 | 8/10 | 6/10 | 6/10 |
 
-The [paper](research/DRAFT_PAPER.md), [slide copy](research/DRAFT_SLIDES.md), and [blog](research/DRAFT_BLOG.md) drafts use verified feasibility evidence. Main results and independent human judgments are pending.
+All three TerminalBench exploratory conditions passed the same two of five tasks. The Easy paired weighted estimate for generic structured versus raw was −1.28 percentage points, with a 95% task-bootstrap interval from −7.14 to +3.73. Comparing against persona and length-matched did not establish a general advantage. Runtime and token use varied by task. See the [full findings and limitations](research/results/final/01_Final_Findings.md) and [resource and failure analysis](research/results/final/07_Resources_and_Recommendations.md).
 
-See the [registered main-study analysis](research/MAIN_ANALYSIS_REGISTRATION.md) and [verified findings for teammates](research/VERIFIED_FINDINGS.md).
+The final EPA persona inference finished and collected a valid CSV and a malformed PDF. The preserved trial failed native completion and received partial rubric credit. The evaluator now handles malformed native files without losing saved results. The precise wall clock was unavailable; the reported 323.3 seconds is approximate. [Recovery and budget](research/results/final/08_Recovery_and_Budget.md)
+
+## Next Steps
+
+Independent human grading validation remains outstanding. The existing blinded packets and agreement tool are ready for an authorized review. Staged controls and one repetition per task-condition limit causal claims and repeatability estimates. Test task-specific checks, compact verified state, and repeated-read detection prospectively with frozen tasks and independent evaluation. [Grading limitations](research/results/final/05_Grading_and_Limitations.md)
+
+## License
+
+Repository licensing is pending team and Challenge Advisor approval. Upstream benchmark terms and third-party source-file restrictions apply independently. Downloaded source materials and private run evidence remain local.
+
+## References
+
+- [TerminalBench 2.0](https://github.com/harbor-framework/terminal-bench-2) and [Harbor](https://github.com/harbor-framework/harbor)
+- [JobBench dataset](https://huggingface.co/datasets/JobBench/job-bench) and [benchmark paper](https://arxiv.org/abs/2605.26329)
+- [AA-Briefcase-Lite](https://huggingface.co/datasets/ArtificialAnalysis/AA-Briefcase-Lite)
+- [OpenAI Responses API](https://developers.openai.com/api/reference/resources/responses) and [Gemini API documentation](https://ai.google.dev/gemini-api/docs)
+- [Pinned Python dependencies](research/requirements.txt)
+
+## Acknowledgements
+
+This work was completed in the Break Through Tech AI Studio Fall 2026 program with Anote. Thank you to Challenge Advisor Natan Vidra and AI Studio coaches Bhavya Gopal, named in the project overview, and Haziel Andrade, documented in the team coaching record.

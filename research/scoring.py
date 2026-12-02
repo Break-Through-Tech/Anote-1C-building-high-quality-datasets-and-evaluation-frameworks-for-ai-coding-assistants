@@ -21,7 +21,11 @@ def inspect_file(path):
                 return False
     if suffix == ".xlsx":
         from openpyxl import load_workbook
-        workbook = load_workbook(path, read_only=True)
+        from openpyxl.utils.exceptions import InvalidFileException
+        try:
+            workbook = load_workbook(path, read_only=True)
+        except (InvalidFileException, SyntaxError):
+            return False
         try:
             return bool(workbook.sheetnames)
         finally:
@@ -36,7 +40,11 @@ def inspect_file(path):
             return root.tag.endswith("}" + expected) and archive.testzip() is None
     if suffix == ".pdf":
         from pypdf import PdfReader
-        return len(PdfReader(path).pages) > 0
+        from pypdf.errors import PdfReadError
+        try:
+            return len(PdfReader(path).pages) > 0
+        except PdfReadError:
+            return False
     if suffix == ".mp4":
         try:
             result = subprocess.run(
@@ -52,12 +60,16 @@ def inspect_file(path):
                 and bool(content.get("streams")))
     if suffix == ".csv":
         with path.open(encoding="utf-8-sig", newline="") as stream:
-            return any(any(row) for row in csv.reader(stream, strict=True))
+            nonempty = False
+            for row in csv.reader(stream, strict=True):
+                nonempty = nonempty or any(row)
+            return nonempty
     if suffix == ".ipynb":
         notebook = json.loads(path.read_text(encoding="utf-8-sig"))
         return (isinstance(notebook, dict) and notebook.get("nbformat") == 4
+                and isinstance(notebook.get("cells"), list)
                 and any(isinstance(cell, dict) and cell.get("cell_type") == "code" and cell.get("source")
-                        for cell in notebook.get("cells", [])))
+                        for cell in notebook["cells"]))
     if suffix == ".sql":
         content = path.read_text(encoding="utf-8-sig")
         query = re.match(r"\s*(?:(?:--[^\n]*\n|/\*.*?\*/)\s*)*(?:SELECT|WITH)\b",
@@ -95,7 +107,7 @@ def verify(output_dir, required, *, alternatives=()):
                 results[filename] = "pass" if inspect_file(path) else "invalid_format"
             except FileNotFoundError:
                 raise
-            except (OSError, ValueError, KeyError, BadZipFile, ElementTree.ParseError):
+            except (OSError, ValueError, KeyError, BadZipFile, ElementTree.ParseError, csv.Error):
                 results[filename] = "invalid_format"
     if alternatives:
         if len(set(alternatives)) < 2 or not set(alternatives) <= set(required):

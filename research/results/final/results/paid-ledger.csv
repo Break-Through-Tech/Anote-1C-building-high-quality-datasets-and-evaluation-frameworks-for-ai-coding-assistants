@@ -1,0 +1,17 @@
+run,requests,input_tokens,output_tokens,reasoning_tokens,settled_microdollars,held_microdollars
+pilot,25,83196,52905,0,388176,0
+calibration,37,150141,68194,0,607713,0
+reasoning-diagnostic,19,43140,71557,51314,380578,62001
+main-sequential,45,122747,157940,0,2383520,199121
+amended-validation,12,9595,2063,0,45678,0
+terminal-sol-constraints-pair,11,22007,979,0,63330,0
+terminal-sol-raman-async-pairs,29,50475,2910,371,150421,0
+terminal-sol-merger-cobol-scheme-pairs,134,291510,10872,48,827393,0
+terminal-sol-final-four-pairs,126,272273,11441,281,781924,0
+Sol controls / cancel-async-tasks,11,11130,1004,53,35227,0
+Sol controls / chess-best-move,4,1391,137,0,4152,60000
+Sol controls / cobol-modernization,64,152223,7586,18,451877,0
+Sol controls / constraints-scheduling,14,30846,1357,0,89014,0
+Sol controls / multi-source-data-merger,7,10700,1416,0,39799,0
+Sol controls / raman-fitting,15,30348,1532,173,88586,0
+Sol controls / schemelike-metacircular-eval,64,123548,2359,0,327943,0

@@ -1,0 +1,17 @@
+cohort,condition,tasks,trials,completed,failed,missing,mean_weighted,mean_unweighted,submitted,verifier_passed,verifier_failed,requests,input_tokens,output_tokens,reasoning_tokens,active_seconds,settled_microdollars,held_microdollars
+Workplace feasibility,raw,1,1,1,0,0,0.75,0.725,,,,12,52209,6042,,51.516909,,
+Workplace feasibility,structured,1,1,1,0,0,0.8257575757575758,0.8,,,,14,55051,6212,,61.886693,,
+Main,raw,3,3,2,1,0,0.0,0.0,,,,98,840476,40218,,976.1310550000001,,
+Main,structured,3,3,2,1,0,0.0,0.0,,,,98,815569,32770,,928.844715,,
+Easy,raw,15,15,15,0,0,0.6075643463055661,0.6056265800876365,,,,228,1111802,81525,,1442.965863,,
+Easy,structured,15,15,14,1,0,0.5947502634913019,0.5941664795608151,,,,231,1350065,79279,,1680.961707,,
+Sol primary,raw,10,10,6,4,0,,,8,30,3,154,324934,14714,510,444.99,944618,0
+Sol primary,structured,10,10,6,4,0,,,7,28,2,146,311331,11488,190,370.619,878450,0
+Easy matched controls,raw,5,5,5,0,0,0.7752130830037286,0.7559878967734427,,,,84,527356,30416,,618.058915,,
+Easy matched controls,persona,5,5,4,1,0,0.769539239662072,0.7517155450816095,,,,76,442828,22091,,497.729244,,
+Easy matched controls,length_matched,5,5,5,0,0,0.7846481918784084,0.7808398068138838,,,,68,330008,22521,,391.398319,,
+Easy matched controls,structured,5,5,5,0,0,0.784283098174045,0.7723220156527305,,,,73,499613,24989,,624.938002,,
+Sol matched controls,raw,6,6,4,2,0,,,5,17,1,89,190307,8748,274,276.334,555036,0
+Sol matched controls,persona,6,6,4,2,0,,,5,16,2,82,166242,6053,176,236.329,468125,0
+Sol matched controls,length_matched,6,6,3,3,0,,,4,16,2,93,192553,9201,68,328.748,564321,0
+Sol matched controls,structured,6,6,3,3,0,,,4,16,2,85,173685,6013,145,223.295,486108,0
