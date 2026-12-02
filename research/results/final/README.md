@@ -1,19 +1,17 @@
-# Final research handoff
+# Final research results
 
 The Anote 1C study asks whether structured prompting improves completion and rubric adherence on realistic professional tasks. The final study contains **60 JobBench Easy trials**, **40 core TerminalBench trials**, and **15 enhanced exploratory TerminalBench trials**. JobBench Main, AA-Briefcase-Lite, and the pilot and feasibility runs remain separate.
 
-- [Final findings](findings.md) and [statistical tables](statistics/) provide the results for the paper, blog, and presentation.
+- [Final findings](findings.md) summarize completion, rubric adherence, and paired comparisons.
 - [Methodology and evaluation framework](methodology.md) explains task selection, experimental conditions, rubrics, and verifier isolation.
 - [Failure analysis and limitations](limitations.md) distinguishes invalid artifacts, scoring limits, and outstanding independent human validation.
 - [Recommendations for Anote](recommendations.md) separates observed findings from proposed workflow changes.
 - [Reproducibility, resources, and budget](reproducibility.md) gives the offline command, token and runtime analysis, and ledger reconciliation.
 - [Experiment history](experiment-history.md) and the [figure index](figures/README.md) give the chronology and presentation visuals.
 
-## PDF companions
+## Results and statistical tables
 
-In the Drive package, open the `PDFs/` folder. The companion filenames are `Start Here.pdf`, `Methodology and Evaluation.pdf`, `Final Findings and Statistics.pdf`, `Failure Analysis and Limitations.pdf`, `Recommendations for Anote.pdf`, `Reproducibility and Resources.pdf`, and `Experiment History.pdf`.
-
-## Authoritative tables
+Browse the [results CSVs](results/) and [statistical tables](statistics/), or open the indexed files below.
 
 | Evidence | File |
 | --- | --- |
@@ -25,4 +23,4 @@ In the Drive package, open the `PDFs/` folder. The companion filenames are `Star
 
 Native artifact completion, rubric adherence, submission status, and official verifier success are separate measures. The restricted originals, hidden evaluation inputs, reviewer packets, and credentials remain local.
 
-[GitHub repository](https://github.com/Break-Through-Tech/Anote-1C-building-high-quality-datasets-and-evaluation-frameworks-for-ai-coding-assistants) · [Delivery and public-release requirements](../../final-delivery.md) · [Historical archive](../../archive/README.md)
+[Project README](../../../README.md) · [Delivery and public-release requirements](../../final-delivery.md) · [Historical archive](../../archive/README.md)

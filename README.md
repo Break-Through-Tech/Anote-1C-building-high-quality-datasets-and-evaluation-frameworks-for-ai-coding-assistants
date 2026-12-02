@@ -19,7 +19,7 @@ All team members contribute to project discussions and the final presentation.
 
 - Completed 60 JobBench Easy trials on 15 tasks, 40 core TerminalBench trials on ten tasks, and 15 exploratory TerminalBench trials on five tasks.
 - Separated native artifact completion, substantive rubric adherence, official verifier success, and resource use.
-- Published sanitized, task-paired evidence, 2,388 Easy criterion decisions, an offline analysis path, and presentation figures. [Final research handoff](research/results/final/README.md)
+- Published sanitized, task-paired evidence, 2,388 Easy criterion decisions, an offline analysis path, and presentation figures. [Final research results](research/results/final/README.md)
 
 ## Setup and Installation
 
@@ -32,7 +32,7 @@ $h = 'research/results/final'
 python -m tools.analyze_jobbench_terminal_results --terminal-patterns "$h/results/terminal-analysis-input.csv" --additional-trials "$h/results/final-control-trials.csv" --additional-decisions "$h/results/final-control-decisions.csv" --output .experiment-runs/reproduced-final
 ```
 
-Use a new output directory on each reproduction. The plot correction script uses Windows System.Drawing. Run it against a writable copy of the handoff. The [reproducibility and delivery notes](research/final-delivery.md) describe source acquisition, images, figure generation, providers, and restrictions.
+Use a new output directory on each reproduction. The plot correction script uses Windows System.Drawing. Run it against a writable copy of the final results directory. The [reproducibility and delivery notes](research/final-delivery.md) describe source acquisition, images, figure generation, providers, and restrictions.
 
 ## Project Overview
 
@@ -46,9 +46,9 @@ The original AI Studio challenge called for a reproducible framework for evaluat
 
 ### Notebook inventory
 
-- [Benchmark preparation runner](notebooks/benchmark_runner.ipynb) installs the pinned research dependencies, retrieves the benchmark snapshots, audits them, and produces a local pilot schedule.
+- [Benchmark preparation runner](notebooks/benchmark-preparation.ipynb) installs the pinned research dependencies, retrieves the benchmark snapshots, audits them, and produces a local pilot schedule.
 - [Historical collaborative Colab notebook](notebooks/historical-collaborative-eda.ipynb) preserves the dataset preparation, missing-value audit, feature engineering, EDA and visualization, and early modeling and evaluation workflow. Its proxy baselines and early evaluation differ from the final paired experiments.
-- [Historical benchmark MCP notebook](notebooks/historical-benchmark-mcp.ipynb) preserves the early AA-Briefcase-Lite acquisition example. Both historical copies omit stored outputs and depend on their original environment or upstream files. See the [inventory notes](notebooks/README.md) before running any cells.
+- [Historical AA dataset acquisition notebook](notebooks/historical-aa-dataset-acquisition.ipynb) preserves the early AA-Briefcase-Lite acquisition example. Both historical copies omit stored outputs and depend on their original environment or upstream files. See the [inventory notes](notebooks/README.md) before running any cells.
 
 ## Data Exploration
 

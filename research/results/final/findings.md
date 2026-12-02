@@ -29,7 +29,7 @@ All 15 original length controls matched the generic structured first-request inp
 
 The final 20 controls contribute 726 binary criterion decisions. An offline assistant reviewed copies using neutral labels, with each task's two outputs viewable during review. The labels concealed the explicit condition mapping and the review did not use prior Easy scores as a target. This was not independent human grading. Previously known failure patterns can make some submissions recognizable despite neutral labels. Shared rationale notes can support multiple criteria and require artifact-level checking in any future adjudication.
 
-## TerminalBench | preserved official outcomes
+## TerminalBench — Task Completion Results
 
 | Cohort | Raw | Persona | Length-matched | Generic structured | Enhanced | Enhanced length-matched |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
