@@ -72,6 +72,14 @@ All three TerminalBench exploratory conditions passed the same two of five tasks
 
 The final EPA persona inference finished and collected a valid CSV and a malformed PDF. The preserved trial failed native completion and received partial rubric credit. The evaluator now handles malformed native files without losing saved results. The precise wall clock was unavailable; the reported 323.3 seconds is approximate. [Recovery and budget](research/results/final/reproducibility.md)
 
+![JobBench Easy bar chart comparing native completion and mean weighted rubric scores across raw, persona, length-matched, and generic structured prompts](research/results/final/figures/jobbench-four-condition.png)
+
+*JobBench Easy. Mean weighted rubric scores and native completion counts across 15 tasks per condition.*
+
+![TerminalBench bar chart showing official success counts for the four core and three exploratory prompting conditions](research/results/final/figures/terminalbench-success.png)
+
+*TerminalBench. Official success required both submission and a passing verifier. The core and exploratory cohorts had 10 and 5 tasks per condition, respectively.*
+
 ## Next Steps
 
 Independent human grading validation remains outstanding. The existing blinded packets and agreement tool are ready for an authorized review. Staged controls and one repetition per task-condition limit causal claims and repeatability estimates. Test task-specific checks, compact verified state, and repeated-read detection prospectively with frozen tasks and independent evaluation. [Grading limitations](research/results/final/limitations.md)
