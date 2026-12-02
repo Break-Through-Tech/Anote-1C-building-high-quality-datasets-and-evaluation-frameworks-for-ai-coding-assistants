@@ -1,0 +1,47 @@
+cohort,benchmark,task,condition,effort,requests,input_tokens,output_tokens,reasoning_tokens,settled_microdollars,held_microdollars
+pilot,job-bench,supply_chain_managers__task1,structured,none,2,4081,6124,0,30619,0
+pilot,job-bench,supply_chain_managers__task1,persona,none,2,3590,6242,0,30783,0
+pilot,aa-briefcase-lite,w1_t2,length_matched,none,2,6941,6894,0,36229,0
+pilot,terminal-bench-2,regex-log,raw,none,1,338,252,0,1388,0
+pilot,terminal-bench-2,regex-log,persona,none,1,344,341,0,1793,0
+pilot,job-bench,supply_chain_managers__task1,length_matched,none,2,3728,6441,0,31781,0
+pilot,terminal-bench-2,regex-log,structured,none,1,413,473,0,2439,0
+pilot,aa-briefcase-lite,w1_t2,structured,none,3,18416,6074,0,68910,0
+pilot,job-bench,supply_chain_managers__task1,raw,none,3,7708,6734,0,60486,0
+pilot,aa-briefcase-lite,w1_t2,raw,none,2,7504,5325,0,29592,0
+pilot,aa-briefcase-lite,w1_t2,persona,none,3,19512,6985,0,57698,0
+pilot,terminal-bench-2,regex-log,length_matched,none,1,413,445,0,2313,0
+calibration,job-bench,supply_chain_managers__task1,structured,none,3,8819,6801,0,61593,0
+calibration,job-bench,supply_chain_managers__task1,persona,none,3,7922,7648,0,63440,0
+calibration,aa-briefcase-lite,w1_t2,length_matched,none,3,16065,7819,0,54692,0
+calibration,terminal-bench-2,regex-log,raw,none,1,374,237,0,1347,0
+calibration,terminal-bench-2,regex-log,persona,none,2,3300,4447,0,22487,0
+calibration,job-bench,supply_chain_managers__task1,length_matched,none,4,15036,11360,0,86663,0
+calibration,terminal-bench-2,regex-log,structured,none,1,449,229,0,1368,0
+calibration,aa-briefcase-lite,w1_t2,structured,none,4,26550,9301,0,70402,0
+calibration,job-bench,supply_chain_managers__task1,raw,none,3,7661,7290,0,65010,0
+calibration,aa-briefcase-lite,w1_t2,raw,none,3,18157,6101,0,49925,0
+calibration,aa-briefcase-lite,w1_t2,persona,none,3,18543,5326,0,47748,0
+calibration,terminal-bench-2,regex-log,length_matched,none,1,449,241,0,1422,0
+main-sequential,terminal-bench-2,log-summary-date-ranges,length_matched,none,5,4271,1216,0,24500,0
+main-sequential,terminal-bench-2,log-summary-date-ranges,persona,none,6,5090,3335,0,55599,0
+main-sequential,terminal-bench-2,log-summary-date-ranges,structured,none,2,1246,632,0,11030,0
+main-sequential,terminal-bench-2,log-summary-date-ranges,raw,none,6,5058,3466,0,57377,0
+main-sequential,aa-briefcase-lite,w1_t3,length_matched,none,4,29951,14660,0,275422,0
+main-sequential,aa-briefcase-lite,w1_t3,persona,none,4,29683,13544,0,214884,0
+main-sequential,aa-briefcase-lite,w1_t3,structured,none,2,3014,2871,0,41235,199121
+main-sequential,aa-briefcase-lite,w1_t3,raw,none,4,29414,14882,0,233128,0
+main-sequential,job-bench,purchasing_agents_except_wholesale_retail_and_farm_products__task3,length_matched,none,3,3194,25991,0,369465,0
+main-sequential,job-bench,purchasing_agents_except_wholesale_retail_and_farm_products__task3,persona,none,3,5551,26455,0,377464,0
+main-sequential,job-bench,purchasing_agents_except_wholesale_retail_and_farm_products__task3,structured,none,3,3240,25904,0,368327,0
+main-sequential,job-bench,purchasing_agents_except_wholesale_retail_and_farm_products__task3,raw,none,3,3035,24984,0,355089,0
+reasoning-diagnostic,job-bench,supply_chain_managers__task1,raw,medium,3,6396,25555,24088,119796,0
+reasoning-diagnostic,terminal-bench-2,regex-log,raw,medium,4,2888,11147,10103,52329,0
+reasoning-diagnostic,job-bench,supply_chain_managers__task1,raw,none,2,685,695,0,3642,62001
+reasoning-diagnostic,aa-briefcase-lite,w1_t2,raw,none,2,6601,6673,0,34980,0
+reasoning-diagnostic,terminal-bench-2,regex-log,raw,none,4,2822,606,0,4845,0
+reasoning-diagnostic,aa-briefcase-lite,w1_t2,raw,medium,3,12258,26127,17123,124951,0
+amended-validation,job-bench,administrative assistance,length_matched,,3,2599,414,0,10345,0
+amended-validation,job-bench,administrative assistance,persona,,3,2314,409,0,9777,0
+amended-validation,job-bench,administrative assistance,structured,,3,2505,665,0,13695,0
+amended-validation,job-bench,administrative assistance,raw,,3,2177,575,0,11861,0

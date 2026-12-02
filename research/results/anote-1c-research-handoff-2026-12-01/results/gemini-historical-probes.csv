@@ -1,0 +1,9 @@
+model,benchmark,task_id,completion,infrastructure_error,phase
+gemini-4-hydrogen,job-bench,supply_chain_managers__task1,,True,gemini-probe
+gemini-3.5-flash-lite,job-bench,supply_chain_managers__task1,False,,gemini-probe
+gemini-4-hydrogen,aa-briefcase-lite,w1_t2,,True,gemini-probe
+gemini-3.5-flash-lite,aa-briefcase-lite,w1_t2,True,,gemini-probe
+gemini-4-hydrogen,terminal-bench-2,regex-log,,True,gemini-followup
+gemini-3.5-flash-lite,terminal-bench-2,regex-log,False,,gemini-followup
+gemini-4-hydrogen,job-bench,supply_chain_managers__task1,,True,gemini-followup
+gemini-4-hydrogen,aa-briefcase-lite,w1_t2,,True,gemini-followup
