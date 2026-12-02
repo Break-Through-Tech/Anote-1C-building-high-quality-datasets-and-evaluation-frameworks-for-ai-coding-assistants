@@ -1,3 +1,0 @@
-task_id,condition,completion,request_attempts,model_responses,shell_commands,shell_errors,model_input_tokens,model_output_tokens,active_runtime_seconds,raw_continuation_runtime_seconds,submission_status,candidate_artifact_verified,reasoning_tokens,api_cost_usd
-log-summary-date-ranges,raw,False,6,5,4,0,4781,1058,,4.398628,invalid_or_truncated_action,False,0,0.0
-log-summary-date-ranges,structured,False,7,6,6,1,6429,2705,43.079725,,turn_limit,False,0,0.0

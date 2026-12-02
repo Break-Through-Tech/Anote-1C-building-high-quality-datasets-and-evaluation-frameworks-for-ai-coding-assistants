@@ -19,7 +19,7 @@ All team members contribute to project discussions and the final presentation.
 
 - Completed 60 JobBench Easy trials on 15 tasks, 40 core TerminalBench trials on ten tasks, and 15 exploratory TerminalBench trials on five tasks.
 - Separated native artifact completion, substantive rubric adherence, official verifier success, and resource use.
-- Published sanitized, task-paired evidence, 2,388 Easy criterion decisions, an offline analysis path, and presentation figures. [Final research handoff](research/results/final/00_READ_ME_FIRST.md)
+- Published sanitized, task-paired evidence, 2,388 Easy criterion decisions, an offline analysis path, and presentation figures. [Final research handoff](research/results/final/README.md)
 
 ## Setup and Installation
 
@@ -32,7 +32,7 @@ $h = 'research/results/final'
 python -m tools.analyze_jobbench_terminal_results --terminal-patterns "$h/results/terminal-analysis-input.csv" --additional-trials "$h/results/final-control-trials.csv" --additional-decisions "$h/results/final-control-decisions.csv" --output .experiment-runs/reproduced-final
 ```
 
-Use a new output directory on each reproduction. The plot correction script uses Windows System.Drawing. Run it against a writable copy of the handoff. The [reproducibility and delivery notes](research/FINAL_DELIVERY.md) describe source acquisition, images, figure generation, providers, and restrictions.
+Use a new output directory on each reproduction. The plot correction script uses Windows System.Drawing. Run it against a writable copy of the handoff. The [reproducibility and delivery notes](research/final-delivery.md) describe source acquisition, images, figure generation, providers, and restrictions.
 
 ## Project Overview
 
@@ -52,7 +52,7 @@ The original AI Studio challenge called for a reproducible framework for evaluat
 
 ## Data Exploration
 
-TerminalBench 2.0 provides terminal tasks, pinned execution environments, and official tests. JobBench provides occupational instructions, source files, and item-weighted rubrics. AA-Briefcase-Lite provides workplace artifacts and binary or pairwise checks. Benchmark distribution sizes differ from realized sample sizes. The main workplace cohort is the screened Easy split, across ten occupations. Easy and Main are distinct even when task IDs overlap. Qualification checked source access, data eligibility, artifact tooling and rubric availability. See the [dataset audit](DATASET_AUDIT.md), [retrieval pins](research/retrieve.py), and [final methodology](research/results/final/02_Research_Methodology.md).
+TerminalBench 2.0 provides terminal tasks, pinned execution environments, and official tests. JobBench provides occupational instructions, source files, and item-weighted rubrics. AA-Briefcase-Lite provides workplace artifacts and binary or pairwise checks. Benchmark distribution sizes differ from realized sample sizes. The main workplace cohort is the screened Easy split, across ten occupations. Easy and Main are distinct even when task IDs overlap. Qualification checked source access, data eligibility, artifact tooling and rubric availability. See the [dataset audit](dataset-audit.md), [retrieval pins](research/retrieve.py), and [final methodology](research/results/final/methodology.md).
 
 ## Model Development
 
@@ -66,13 +66,13 @@ The study ran inference with fixed models and no fine-tuning. JobBench Easy used
 | JobBench Easy mean weighted rubric | 60.76% | 52.47% | 56.70% | 59.48% |
 | TerminalBench core official success | 6/10 | 8/10 | 6/10 | 6/10 |
 
-All three TerminalBench exploratory conditions passed the same two of five tasks. The Easy paired weighted estimate for generic structured versus raw was −1.28 percentage points, with a 95% task-bootstrap interval from −7.14 to +3.73. Comparing against persona and length-matched did not establish a general advantage. Runtime and token use varied by task. See the [full findings and limitations](research/results/final/01_Final_Findings.md) and [resource and failure analysis](research/results/final/07_Resources_and_Recommendations.md).
+All three TerminalBench exploratory conditions passed the same two of five tasks. The Easy paired weighted estimate for generic structured versus raw was −1.28 percentage points, with a 95% task-bootstrap interval from −7.14 to +3.73. Comparing against persona and length-matched did not establish a general advantage. Runtime and token use varied by task. See the [final findings](research/results/final/findings.md), [resource analysis](research/results/final/reproducibility.md), and [failure analysis](research/results/final/limitations.md).
 
-The final EPA persona inference finished and collected a valid CSV and a malformed PDF. The preserved trial failed native completion and received partial rubric credit. The evaluator now handles malformed native files without losing saved results. The precise wall clock was unavailable; the reported 323.3 seconds is approximate. [Recovery and budget](research/results/final/08_Recovery_and_Budget.md)
+The final EPA persona inference finished and collected a valid CSV and a malformed PDF. The preserved trial failed native completion and received partial rubric credit. The evaluator now handles malformed native files without losing saved results. The precise wall clock was unavailable; the reported 323.3 seconds is approximate. [Recovery and budget](research/results/final/reproducibility.md)
 
 ## Next Steps
 
-Independent human grading validation remains outstanding. The existing blinded packets and agreement tool are ready for an authorized review. Staged controls and one repetition per task-condition limit causal claims and repeatability estimates. Test task-specific checks, compact verified state, and repeated-read detection prospectively with frozen tasks and independent evaluation. [Grading limitations](research/results/final/05_Grading_and_Limitations.md)
+Independent human grading validation remains outstanding. The existing blinded packets and agreement tool are ready for an authorized review. Staged controls and one repetition per task-condition limit causal claims and repeatability estimates. Test task-specific checks, compact verified state, and repeated-read detection prospectively with frozen tasks and independent evaluation. [Grading limitations](research/results/final/limitations.md)
 
 ## License
 

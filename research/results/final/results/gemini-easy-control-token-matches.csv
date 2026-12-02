@@ -1,6 +1,0 @@
-task_id,structured_user_prompt_tokens,length_matched_user_prompt_tokens,structured_first_request_input_tokens,length_matched_first_request_input_tokens,recorded_token_count_calls
-personal_financial_advisors__task1,450,450,941,941,8
-statisticians__task2,448,448,887,887,8
-reporters_and_correspondents__task1,497,497,828,828,8
-data_entry_keyers__task2,624,624,965,965,8
-online_merchants__task2,493,493,848,848,8
