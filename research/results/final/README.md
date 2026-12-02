@@ -1,4 +1,4 @@
-﻿# Final research handoff
+# Final research handoff
 
 The Anote 1C study asks whether structured prompting improves completion and rubric adherence on realistic professional tasks. The final study contains **60 JobBench Easy trials**, **40 core TerminalBench trials**, and **15 enhanced exploratory TerminalBench trials**. JobBench Main, AA-Briefcase-Lite, and the pilot and feasibility runs remain separate.
 
@@ -8,6 +8,10 @@ The Anote 1C study asks whether structured prompting improves completion and rub
 - [Recommendations for Anote](recommendations.md) separates observed findings from proposed workflow changes.
 - [Reproducibility, resources, and budget](reproducibility.md) gives the offline command, token and runtime analysis, and ledger reconciliation.
 - [Experiment history](experiment-history.md) and the [figure index](figures/README.md) give the chronology and presentation visuals.
+
+## PDF companions
+
+In the Drive package, open the `PDFs/` folder. The companion filenames are `Start Here.pdf`, `Methodology and Evaluation.pdf`, `Final Findings and Statistics.pdf`, `Failure Analysis and Limitations.pdf`, `Recommendations for Anote.pdf`, `Reproducibility and Resources.pdf`, and `Experiment History.pdf`.
 
 ## Authoritative tables
 

@@ -2,7 +2,7 @@
 
 The final JobBench Easy dataset is keyed by task and condition. Historical Main cases with the same task ID are distinct. Check the final 60-trial table against the final criterion decisions and the archived scored controls. The unweighted score averages criteria. The weighted score averages criterion decisions within each item before applying item weights.
 
-Run from the project root. Set the package path to the extracted folder and choose a new output directory. This uses existing repository code and the committed or local baseline CSVs that the script reads. It does not use a provider.
+Run from the project root. Set the package path to the extracted folder and choose a new output directory. Offline reproduction requires the corresponding repository checkout, the analysis code, and the three baseline CSVs under `research/results/`. Use the [verified evidence commit fda0ad3](https://github.com/Break-Through-Tech/Anote-1C-building-high-quality-datasets-and-evaluation-frameworks-for-ai-coding-assistants/commit/fda0ad37ab35bdaabae41b404efb969b4ad2e820) as the evidence reference. Subsequent documentation and handoff corrections clarify the methods and improve navigation. They preserve the evidence, analysis implementation, scores, and statistical outputs. The command does not contact a model provider.
 
 ```powershell
 $handoff = 'research/results/final'
@@ -25,7 +25,7 @@ In Sol, persona used 236,276 input tokens and $0.680032 across ten tasks versus 
 
 Sol core successful and unsuccessful trials used median 7 versus 24 actions, 11,376 versus 52,794 input tokens, and $0.036674 versus $0.146829. Length and task difficulty are associated. The within-task contrasts show that failed chess and G-code used more total input but less per turn, and passing COBOL used more total input at the same action count. Easy control runs with native completion used a median of 11 actions, compared with 40 for failures. Four of five incomplete Easy controls ended at the action limit. The fifth is the recovered EPA persona submission on its final action, with an invalid PDF. The earlier incomplete BRFSS persona remains in the data.
 
-[Resource trials](results/resource-trials.csv) ? [Paired quality and efficiency](results/paired-resource-tradeoffs.csv) ? [Within-task outcomes](results/resource-within-task-outcomes.csv) ? [Execution patterns](results/execution-patterns.csv)
+[Resource trials](results/resource-trials.csv); [Paired quality and efficiency](results/paired-resource-tradeoffs.csv); [Within-task outcomes](results/resource-within-task-outcomes.csv); [Execution patterns](results/execution-patterns.csv)
 
 ## Recovery and budget
 

@@ -29,13 +29,46 @@ Gemini saved counts establish equality for both the user prompt and first reques
 
 See the [final findings](findings.md) for completed cohort coverage.
 
+## Implemented enhanced wrapper
+
+The exploratory enhanced condition sent the following exact prefix, then two newline characters, then the unchanged original task instruction. The prefix SHA-256 is `328e526122fb850aa9d0afd707eec3e3dcdb6525dd97817da9653e8a3f2d993e`, verified against all five saved manifests and first requests.
+
+```text
+Role: Work as an expert professional.
+
+Context: Use the original task and available materials as the authoritative sources. Identify the objective, required deliverables, relevant inputs and success criteria. Distinguish mandatory requirements from preferences and resolve consequential uncertainties through focused inspection.
+
+Constraints: Preserve input integrity and follow all stated requirements. Work within the available tools and action budget. Avoid unsupported assumptions, unnecessary repeated inspections and unrelated changes.
+
+Steps:
+
+1. Identify the mandatory requirements, dependencies and potential sources of error.
+2. Inspect the relevant inputs and choose an efficient approach appropriate to the task.
+3. Produce a working solution early enough to allow verification and correction.
+4. Validate the solution against the original requirements. Check correctness, completeness, consistency and relevant boundary cases or invariants.
+5. If a check fails, diagnose the cause using observed evidence, make a targeted correction and verify the affected behavior.
+6. Monitor remaining actions and prioritize completing, validating and submitting mandatory deliverables over optional improvements.
+
+Output format: Produce all requested deliverables using the specified names, formats and locations. Before submission, confirm that the required outputs exist and satisfy the original task requirements.
+```
+
+The enhanced neutral length-matched control used this construction. The first space inside the filler string is part of the implementation.
+
+```python
+FILLER = ' The following section is part of this message. This introductory text is included before the original passage.'
+words = (FILLER * 48).split()
+candidate = " ".join(words[:mid]) + "\n\n" + original
+```
+
+The search varied `mid` until the provider token count for the full first request matched the enhanced request. It held the developer message, tools and initial state fixed. The first responses confirmed equal reported input tokens for both conditions on all five tasks. The match applies to the first request. Later requests can differ as execution histories diverge.
+
 ## Evaluation framework
 
 [Architecture diagram](figures/architecture.png)
 
 1. **Load pinned materials.** `research/retrieve.py` pins sources and `research/tasks.py` constructs generation and evaluator records. The Easy batch launcher validates the official prompt, inputs, rubric and image against reviewed snapshots.
 2. **Construct prompts.** `research/prompts.py` contains the frozen role, structured and neutral wrappers. `tools/free_workplace_controls.py` and `tools/terminal_sol_controls.py` verify exact model token counts. The original task remains unchanged. Keep system instructions and tool access fixed within each pair.
-3. **Execute.** Earlier paid studies generated scripts. `tools/free_workplace.py` supports input inspection, persistent incremental writes, command output, and feedback on missing files. `tools/free_terminal_pilot.py` handles the historical Gemini terminal route. `tools/terminal_sol_pair.py` runs the Sol Responses API terminal loop with bounded history and isolated shell feedback. `research/terminal_offline.py` creates the local Docker sandbox and runs pinned official verification.
+3. **Execute.** Earlier paid studies generated scripts. `tools/free_workplace.py` supports input inspection, persistent incremental writes, command output, and feedback on missing files. `tools/free_terminal_pilot.py` handles the historical Gemini terminal route. `tools/terminal_sol_pair.py` runs the Sol Responses API terminal loop with isolated shell feedback. The local runner trims older tool history until the serialized UTF-8 request plus 512 bytes of headroom fits within 12,000 bytes. After generation, it checks provider-reported usage against ceilings of 12,000 input tokens and 3,000 output tokens. `research/terminal_offline.py` creates the local Docker sandbox and runs pinned official verification.
 4. **Evaluate separately.** JobBench native completion checks file set and validity. End-to-end scores use every original criterion and retain applicable missing-artifact zeros. Unweighted score averages decisions. Weighted score first averages criteria within each rubric item, then weights the item means. AA evaluation includes criterion and pairwise evidence where available. Terminal official success requires explicit submission and an official pass. Check adherence divides passed by passed plus failed, reporting skips and errors separately. Unevaluated candidates have no check denominator.
 5. **Record and govern.** `research/ledger.py` reserves integer microdollars before transport and settles requests from returned usage. A lost response retains the hold. The free route accounts for provider attempts and bounded retries and preserves recoverable segments. Run time is active wall time and may include evaluation depending on protocol. Account separately for token-count and inference calls. `tools/free_workplace_batch.py` requires whole blocks to fit verified quota. Sol controls require conservative complete-block budget admission.
 

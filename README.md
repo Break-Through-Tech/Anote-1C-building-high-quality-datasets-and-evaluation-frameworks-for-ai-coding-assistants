@@ -56,7 +56,7 @@ TerminalBench 2.0 provides terminal tasks, pinned execution environments, and of
 
 ## Model Development
 
-The study ran inference with fixed models and no fine-tuning. JobBench Easy used Gemini 3.5 Flash Lite at minimal thinking with 40 actions and an 8,000-output-token cap. TerminalBench used GPT-6.2 Sol at low reasoning, with 24 or 32 actions and pinned task timeouts, a 12,000-input bound, and 3,000 output tokens per request. Raw, persona, generic structured and neutral length-matched prompts preserve the original benchmark instruction. A separate exploratory TerminalBench wave tested enhanced guidance and its exact neutral length match. JobBench separates native validation and weighted rubric review. TerminalBench uses isolated official tests and retains individual test outcomes when recorded.
+The study ran inference with fixed models and no fine-tuning. JobBench Easy used Gemini 3.5 Flash Lite at minimal thinking with 40 actions and an 8,000-output-token cap. TerminalBench used GPT-6.2 Sol at low reasoning, with 24 or 32 actions, pinned task timeouts, and local history trimming based on a 12,000-byte serialization bound with 512 bytes of headroom. The runner subsequently checks provider usage against 12,000 input tokens and 3,000 output tokens per request. Raw, persona, generic structured and neutral length-matched prompts preserve the original benchmark instruction. A separate exploratory TerminalBench wave tested enhanced guidance and its exact neutral length match. JobBench separates native validation and weighted rubric review. TerminalBench uses isolated official tests and retains individual test outcomes when recorded.
 
 ## Results & Key Findings
 

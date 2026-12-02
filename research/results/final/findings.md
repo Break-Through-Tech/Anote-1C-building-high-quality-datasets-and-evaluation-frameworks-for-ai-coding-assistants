@@ -38,6 +38,8 @@ The final 20 controls contribute 726 binary criterion decisions. An offline assi
 
 Sol core submissions were 8/10 raw, 9/10 persona, 7/10 length-matched and 7/10 generic. Where evaluated, official check adherence was raw 30/33, persona 31/33, length-matched 29/31, and generic 28/30. Only the original raw/generic scheduling outcomes use inferred 3/3; the controls have recorded reports. Pooled checks weight suites by check count. Candidate-only evaluation remains separate from submission-plus-verifier success. The interrupted chess persona is separate from its resolved replacement and remains in the cost ledger.
 
+**Length-matched COBOL.** The core trial reached the action limit without submitting. Its saved candidate passed all 3/3 official checks. The length-matched condition therefore had 7/10 verifier-only task passes and 6/10 submission-plus-verifier successes. The latter remains the headline metric.
+
 In the exploratory wave all five official outcomes tied across the three arms. Fresh generic submitted on four tasks; enhanced and its matched length control each submitted on three. Check adherence among evaluated candidates was 11/14 generic and 11/12 for each enhanced arm. Identical generic first requests agreed on four of five repeats. Both G-code runs submitted, but the official result changed from pass to fail. Small samples and wave effects limit claims.
 
 ## Historical findings
