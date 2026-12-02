@@ -6,14 +6,14 @@ Does structured prompting improve completion accuracy and rubric adherence on re
 
 | Name | GitHub | Contribution areas |
 | --- | --- | --- |
-| Veda Manchana | [@veda-manchana](https://github.com/veda-manchana) | Data preprocessing, benchmarking, experimental evaluation, and results analysis |
-| Mahnur Hossain | — | Exploratory data analysis, feature exploration, and research paper |
-| Jonathan Ross | — | Feature engineering, evaluation methodology, and research paper |
-| Fiorella Rodriguez | — | Data preprocessing, model evaluation, and technical blog |
+| Veda Manchana | [@veda-manchana](https://github.com/veda-manchana) | Data preprocessing, benchmarking, evaluation, and results analysis |
+| Mahnur Hossain | [@cherrybomb110](https://github.com/cherrybomb110) | Exploratory data analysis, feature exploration, and research paper |
+| Jonathan Ross | [@JonRoss7](https://github.com/JonRoss7) | Feature engineering, evaluation methodology, and research paper |
+| Fiorella Rodriguez | [@Fiore1la](https://github.com/Fiore1la) | Data preprocessing, model evaluation, and technical blog |
 | Princess Ahunamba | [@prynncess](https://github.com/prynncess) | Dataset preparation, feature engineering, and evaluation methodology |
-| Bisesh Rana | — | Dataset preparation, data preprocessing, and research paper |
+| Bisesh Rana | [@biseshRana](https://github.com/biseshRana) | Dataset preparation, data preprocessing, and research paper |
 
-All team members contribute to project discussions, research development, and the final presentation. The table lists contribution areas, including ongoing deliverables. Teammates are welcome to review and supplement their entries.
+All team members contribute to project discussions and the final presentation.
 
 ## Project Highlights
 
