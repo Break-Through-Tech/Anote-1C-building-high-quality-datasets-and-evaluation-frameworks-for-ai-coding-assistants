@@ -2,6 +2,7 @@
 
 The Anote 1C study asks whether structured prompting improves completion and rubric adherence on realistic professional tasks. The final study contains **60 JobBench Easy trials**, **40 core TerminalBench trials**, and **15 enhanced exploratory TerminalBench trials**. JobBench Main, AA-Briefcase-Lite, and the pilot and feasibility runs remain separate.
 
+- [Curated benchmark input inventory](../../../data/README.md) lists the selected tasks, source pins, and input checksums.
 - [Final findings](findings.md) summarize completion, rubric adherence, and paired comparisons.
 - [Methodology and evaluation framework](methodology.md) explains task selection, experimental conditions, rubrics, and verifier isolation.
 - [Failure analysis and limitations](limitations.md) distinguishes invalid artifacts, scoring limits, and outstanding independent human validation.

@@ -52,7 +52,7 @@ The original AI Studio challenge called for a reproducible framework for evaluat
 
 ## Data Exploration
 
-TerminalBench 2.0 provides terminal tasks, pinned execution environments, and official tests. JobBench provides occupational instructions, source files, and item-weighted rubrics. AA-Briefcase-Lite provides workplace artifacts and binary or pairwise checks. Benchmark distribution sizes differ from realized sample sizes. The main workplace cohort is the screened Easy split, across ten occupations. Easy and Main are distinct even when task IDs overlap. Qualification checked source access, data eligibility, artifact tooling and rubric availability. See the [dataset audit](dataset-audit.md), [retrieval pins](research/retrieve.py), and [final methodology](research/results/final/methodology.md).
+TerminalBench 2.0 provides terminal tasks, pinned execution environments, and official tests. JobBench provides occupational instructions, source files, and item-weighted rubrics. AA-Briefcase-Lite provides workplace artifacts and binary or pairwise checks. Benchmark distribution sizes differ from realized sample sizes. The main workplace cohort is the screened Easy split, across ten occupations. Easy and Main are distinct even when task IDs overlap. Qualification checked source access, data eligibility, artifact tooling and rubric availability. See the [curated benchmark input inventory](data/README.md), [dataset audit](dataset-audit.md), and [final methodology](research/results/final/methodology.md).
 
 ## Model Development
 
@@ -88,4 +88,4 @@ Repository licensing is pending team and Challenge Advisor approval. Upstream be
 
 ## Acknowledgements
 
-This work was completed in the Break Through Tech AI Studio Fall 2026 program with Anote. Thank you to Challenge Advisor Natan Vidra and AI Studio coaches Haziel Andrade and Bhavya Gopal, named in the project overview, and documented in the team coaching record.
+This work was completed in the Break Through Tech AI Studio Fall 2026 program with Anote. We thank our Challenge Advisor, Natan Vidra, and our AI Studio Coaches, Haziel Andrade and Bhavya Gopal, for their guidance and support throughout the project.

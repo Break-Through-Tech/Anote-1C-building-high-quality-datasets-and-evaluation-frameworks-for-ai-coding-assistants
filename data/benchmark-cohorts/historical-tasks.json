@@ -1,0 +1,213 @@
+[
+  {
+    "benchmark": "AA-Briefcase-Lite",
+    "split": "release",
+    "task_id": "w1_t2",
+    "source_revision": "4dec557b47d43867a1648c0974db1d8208c8b677",
+    "cohorts": [
+      {
+        "cohort": "Original pilot",
+        "conditions": [
+          "raw",
+          "persona",
+          "length_matched",
+          "structured"
+        ]
+      }
+    ],
+    "instruction_utf8_sha256": {
+      "raw": "43eba0f7a902e66fd415d61447c20d37452f2ee0edb766f4e86ff29bfd121ecf",
+      "persona": "d43c805ea32fdc815e24e590507442acac7095cb3b8ad8aabf5deb8563767bb8",
+      "length_matched": "f78b918ae3e9ccbe680a12ae0374f74632df2b32bd52dfe2a78a12870b3ba2a3",
+      "structured": "74fffd772183743168580eb0a9851b47dbe28a66900d1899eea92e2809c035b0"
+    }
+  },
+  {
+    "benchmark": "AA-Briefcase-Lite",
+    "split": "release",
+    "task_id": "w1_t3",
+    "source_revision": "4dec557b47d43867a1648c0974db1d8208c8b677",
+    "cohorts": [
+      {
+        "cohort": "Original paid checkpoint",
+        "conditions": [
+          "raw",
+          "persona",
+          "length_matched",
+          "structured"
+        ]
+      }
+    ],
+    "instruction_utf8_sha256": "dfa43a286d3ed96e98c3a0c5f515b130fda80adc8594e4dacc78c8659b2125f2"
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "main",
+    "task_id": "civil_engineers__task1",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "cohorts": [
+      {
+        "cohort": "Gemini Main",
+        "conditions": [
+          "raw",
+          "structured"
+        ]
+      }
+    ],
+    "instruction_utf8_sha256": "16d8ba15d59f17ee1b0d26a9bc7543b49eca94d997f17644b81ee6b64bbf0fd3"
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "main",
+    "task_id": "management_analysts__task3",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "cohorts": [
+      {
+        "cohort": "Gemini Main",
+        "conditions": [
+          "raw",
+          "structured"
+        ]
+      }
+    ],
+    "instruction_utf8_sha256": "c41be8303653fa1fa03202ccd1203f65368c905110221863d561220a47f42131"
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "main",
+    "task_id": "purchasing_agents_except_wholesale_retail_and_farm_products__task3",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "cohorts": [
+      {
+        "cohort": "Original paid checkpoint",
+        "conditions": [
+          "raw",
+          "persona",
+          "length_matched",
+          "structured"
+        ]
+      }
+    ],
+    "instruction_utf8_sha256": "e536101ce3c6475d1991f6ddf76a193f10f496ee03e273eceb432d1f0f72db72"
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "main",
+    "task_id": "secretaries_and_administrative_assistants_except_legal_medical_and_executive__task1",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "cohorts": [
+      {
+        "cohort": "Amended paid validation",
+        "conditions": [
+          "raw",
+          "persona",
+          "length_matched",
+          "structured"
+        ]
+      }
+    ],
+    "instruction_utf8_sha256": "7cddf411f52be85317de331e9072820207d7b2eeaccd905b6e25faacb45f112a"
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "main",
+    "task_id": "statisticians__task1",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "cohorts": [
+      {
+        "cohort": "Gemini Main",
+        "conditions": [
+          "raw",
+          "structured"
+        ]
+      }
+    ],
+    "instruction_utf8_sha256": "5eaad940c4cb14b8e7c74a79eefa77b501e93c0f9bbebe133555117f7700e63e"
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "main",
+    "task_id": "supply_chain_managers__task1",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "cohorts": [
+      {
+        "cohort": "Original pilot",
+        "conditions": [
+          "raw",
+          "persona",
+          "length_matched",
+          "structured"
+        ]
+      }
+    ],
+    "instruction_utf8_sha256": {
+      "raw": "6d864fb2adee54f85ebd0cb67f4da2bf95ce2a1f989d0f522282d10f270d0f0c",
+      "persona": "b460dcf0320d28d5d6dce0cca1a16edd383909782dbcad9b6fb6589ec6e70444",
+      "length_matched": "20118d2a3b45e29445c442d85d15cd9f9a13263da4985644ee1c8cb4aa00b7e2",
+      "structured": "3bf34b110cd3cafcf083120e6ce360463b169bc024aa79ef66e291b0e81059a7"
+    }
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "main",
+    "task_id": "technical_writers__task1",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "cohorts": [
+      {
+        "cohort": "Gemini technical-writing feasibility",
+        "conditions": [
+          "raw",
+          "structured"
+        ]
+      }
+    ]
+  },
+  {
+    "benchmark": "TerminalBench",
+    "split": "2.0",
+    "task_id": "log-summary-date-ranges",
+    "source_revision": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "cohorts": [
+      {
+        "cohort": "Original paid checkpoint",
+        "conditions": [
+          "raw",
+          "persona",
+          "length_matched",
+          "structured"
+        ]
+      },
+      {
+        "cohort": "Gemini TerminalBench pilot",
+        "conditions": [
+          "raw",
+          "structured"
+        ]
+      }
+    ],
+    "instruction_utf8_sha256": "d43bec1c9c66bc96037c93e1192909bfdf53a2927e54d9f3c88e5ce2499c0e98"
+  },
+  {
+    "benchmark": "TerminalBench",
+    "split": "2.0",
+    "task_id": "regex-log",
+    "source_revision": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "cohorts": [
+      {
+        "cohort": "Original pilot",
+        "conditions": [
+          "raw",
+          "persona",
+          "length_matched",
+          "structured"
+        ]
+      }
+    ],
+    "instruction_utf8_sha256": {
+      "raw": "a6e093fe09910eb23a43d1207009994475fe734a12b30b47beca0d9352e3656d",
+      "persona": "ec1daf89b960011f46cac041f86f88524afce7b5fb23ca74e6a5f48097bf3e71",
+      "length_matched": "2a64d96879f6c8ab3c983d358c6f0bacc5ee293dfc25a78227e9ed4cf729947a",
+      "structured": "3e6127c9467ad83869b914749493afbceef737d6aed8d5050a0e81c7c8977771"
+    }
+  }
+]
