@@ -38,11 +38,13 @@ Use a new output directory on each reproduction. The plot correction script uses
 
 The original AI Studio challenge called for a reproducible framework for evaluating coding assistants. The delivered study uses a pinned terminal verifier and an adapted sandbox, plus a workplace artifact track. It evaluates prompt designs with fixed models, one run per task-condition, and staged controls. It provides evidence for Anote's benchmark design. It does not demonstrate an improvement to Anote's production assistant.
 
-- `data/` and `notebooks/` preserve the team's original dataset and exploratory work.
-- `research/` contains qualification, scoring, prompts, provenance and analysis.
-- `tools/` contains the execution harnesses, offline statistics, and reviewer agreement tools.
-- `tests/` contains provider-free fixtures and validation tests.
-- `research/results/final/` is the current delivery snapshot. Earlier result snapshots remain available as historical records.
+## Repository Structure
+
+- [`data/`](data/README.md) contains curated benchmark inventories and historical dataset exports.
+- [`notebooks/`](notebooks/README.md) contains benchmark preparation and exploratory notebooks.
+- [`research/`](research/) contains task qualification, evaluation, and experiment documentation. The [final results index](research/results/final/README.md) links to the methodology, statistics, and figures.
+- [`tools/`](tools/) contains experiment runners and offline analysis utilities.
+- [`tests/`](tests/) contains provider-free validation tests.
 
 ### Notebook inventory
 
