@@ -1,0 +1,6 @@
+FROM alexgshaw/sparql-university:20251031@sha256:92fa4304e51167f9fb4466144eba33ef9272a7df0ac1cab9fc3986bccd1ab708
+RUN apt-get update && apt-get install -y --no-install-recommends python3-venv \
+    && rm -rf /var/lib/apt/lists/* \
+    && python3 -m venv /opt/benchmark-python \
+    && /opt/benchmark-python/bin/pip install --no-cache-dir pytest==8.4.1 rdflib==7.1.4
+ENV PATH="/opt/benchmark-python/bin:${PATH}"

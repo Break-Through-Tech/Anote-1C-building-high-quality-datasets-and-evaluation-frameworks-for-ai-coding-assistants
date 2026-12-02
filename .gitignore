@@ -1,1 +1,45 @@
 
+# Local benchmark inputs, private material, and raw run evidence
+/.benchmark-cache/
+/.experiment-runs/
+/reference-docs/
+/research/EXPANSION_ROSTER_21.patch
+
+# Python, notebooks, dependencies, and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-of-*/
+pytest-*/
+.ipynb_checkpoints/
+.venv/
+venv/
+node_modules/
+.coverage
+htmlcov/
+
+# Local databases and transient sidecars
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.db-journal
+*.db-wal
+*.db-shm
+*.tmp
+
+# Credentials and machine-local configuration
+.env
+.env.*
+!.env.example
+/.aws/
+.netrc
+*.pem
+*.key
+credentials.json
+secrets.json

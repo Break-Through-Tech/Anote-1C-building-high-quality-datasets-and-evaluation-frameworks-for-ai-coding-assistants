@@ -1,0 +1,4 @@
+FROM alexgshaw/chess-best-move:20251031@sha256:bb447f94d9e2a8ed879f85c85a514b213b7418f9fe11fd7b2428a0b0e436e647
+RUN apt-get update && apt-get install -y --no-install-recommends stockfish \
+    && rm -rf /var/lib/apt/lists/*
+RUN pip3 install --no-cache-dir --break-system-packages numpy==2.3.2 python-chess==1.2.0

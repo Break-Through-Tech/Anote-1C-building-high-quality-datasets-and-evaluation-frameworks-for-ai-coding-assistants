@@ -1,0 +1,9 @@
+cohort,completion,trials,median_actions,median_input,median_input_per_turn,median_output,median_cost,action_limit
+Easy,True,29,14,46882,3666.1304347826085,2803,0,0
+Easy,False,1,40,345775,8644.375,26775,0,1
+Main,True,4,27.0,253342.5,8713.555027173912,12156.0,0.0,0
+Main,False,2,40.0,313068.0,7826.7,9442.0,0.0,2
+Sol core,True,26,7.0,11376.0,1877.0,816.5,36674.0,0
+Sol core,False,14,24.0,52793.5,2075.78125,1179.5,146829.0,9
+Sol exploratory,True,6,5.5,8325.5,1551.4666666666667,676.5,27101.0,0
+Sol exploratory,False,9,24,50580,2333.5833333333335,1026,141113,5

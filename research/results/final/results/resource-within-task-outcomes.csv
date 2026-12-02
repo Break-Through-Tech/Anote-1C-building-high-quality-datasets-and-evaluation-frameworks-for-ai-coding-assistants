@@ -1,0 +1,11 @@
+cohort,task,completion,trials,mean_turns,mean_input,mean_input_per_turn,mean_settled_microdollars
+Easy,statisticians__task1,True,1,26,145300,5588.461538461538,0
+Easy,statisticians__task1,False,1,40,345775,8644.375,0
+Sol core,chess-best-move,True,3,12.333333333333334,24255.333333333332,1929.737037037037,71992
+Sol core,chess-best-move,False,1,24,44883,1870.125,135847
+Sol core,cobol-modernization,True,2,32,78377.5,2449.296875,231397.5
+Sol core,cobol-modernization,False,2,32,75570,2361.5625,221630.5
+Sol core,gcode-to-text,True,2,12,29744,2511.0559440559437,87552
+Sol core,gcode-to-text,False,2,18.5,43036.5,2356.1089743589746,122643.5
+Sol core,sparql-university,True,3,16.666666666666668,39052.666666666664,2359.815476190476,107539.66666666667
+Sol core,sparql-university,False,1,24,51447,2143.625,137106

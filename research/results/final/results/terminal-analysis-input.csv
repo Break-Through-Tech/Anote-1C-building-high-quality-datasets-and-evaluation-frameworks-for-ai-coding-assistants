@@ -1,0 +1,57 @@
+cohort,task,condition,outcome,submitted,action_slots
+Sol original,constraints-scheduling,raw,True,True,5
+Sol original,constraints-scheduling,structured,True,True,6
+Sol original,raman-fitting,raw,False,True,11
+Sol original,raman-fitting,structured,False,True,8
+Sol original,cancel-async-tasks,raw,True,True,6
+Sol original,cancel-async-tasks,structured,True,True,4
+Sol original,schemelike-metacircular-eval,raw,False,False,32
+Sol original,schemelike-metacircular-eval,structured,False,False,32
+Sol original,multi-source-data-merger,raw,True,True,3
+Sol original,multi-source-data-merger,structured,True,True,3
+Sol original,cobol-modernization,raw,True,True,32
+Sol original,cobol-modernization,structured,False,False,32
+Sol original,sparql-university,raw,True,True,21
+Sol original,sparql-university,structured,False,False,24
+Sol original,gcode-to-text,raw,False,True,13
+Sol original,gcode-to-text,structured,True,True,11
+Sol original,chess-best-move,raw,False,False,24
+Sol original,chess-best-move,structured,True,True,18
+Sol original,bn-fit-modify,raw,True,True,7
+Sol original,bn-fit-modify,structured,True,True,8
+Sol exploratory,sparql-university,enhanced,False,False,24
+Sol exploratory,sparql-university,enhanced_length_matched,False,False,24
+Sol exploratory,sparql-university,structured,False,False,24
+Sol exploratory,raman-fitting,enhanced,False,True,7
+Sol exploratory,raman-fitting,enhanced_length_matched,False,True,9
+Sol exploratory,raman-fitting,structured,False,True,8
+Sol exploratory,gcode-to-text,enhanced,False,False,24
+Sol exploratory,gcode-to-text,enhanced_length_matched,False,False,24
+Sol exploratory,gcode-to-text,structured,False,True,12
+Sol exploratory,constraints-scheduling,enhanced,True,True,5
+Sol exploratory,constraints-scheduling,enhanced_length_matched,True,True,10
+Sol exploratory,constraints-scheduling,structured,True,True,6
+Sol exploratory,cancel-async-tasks,enhanced,True,True,4
+Sol exploratory,cancel-async-tasks,enhanced_length_matched,True,True,6
+Sol exploratory,cancel-async-tasks,structured,True,True,5
+Sol original controls,bn-fit-modify,length_matched,True,True,5
+Sol original controls,bn-fit-modify,persona,True,True,6
+Sol original controls,cancel-async-tasks,length_matched,True,True,7
+Sol original controls,cancel-async-tasks,persona,True,True,4
+Sol interrupted,chess-best-move,persona,,False,3
+Sol original controls,chess-best-move,length_matched,True,True,10
+Sol original controls,chess-best-move,persona,True,True,9
+Sol original controls,cobol-modernization,length_matched,False,False,32
+Sol original controls,cobol-modernization,persona,True,True,32
+Sol original controls,constraints-scheduling,length_matched,True,True,9
+Sol original controls,constraints-scheduling,persona,True,True,5
+Sol original controls,gcode-to-text,length_matched,False,False,24
+Sol original controls,gcode-to-text,persona,True,True,13
+Sol original controls,multi-source-data-merger,length_matched,True,True,4
+Sol original controls,multi-source-data-merger,persona,True,True,3
+Sol original controls,raman-fitting,length_matched,False,True,9
+Sol original controls,raman-fitting,persona,False,True,6
+Sol original controls,schemelike-metacircular-eval,length_matched,False,False,32
+Sol original controls,schemelike-metacircular-eval,persona,False,False,32
+Sol original controls,sparql-university,length_matched,True,True,21
+Sol original controls,sparql-university,persona,True,True,8

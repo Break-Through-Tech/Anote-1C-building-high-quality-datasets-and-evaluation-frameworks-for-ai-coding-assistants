@@ -1,0 +1,11 @@
+task_id,matched_user_prompt_tokens,structured_initial_input,length_matched_initial_input,full_initial_match,token_count_calls
+computer_user_support_specialists__task1,463,822,822,True,8
+customer_service_representatives__task2,547,974,974,True,8
+civil_engineers__task1,431,712,712,True,8
+mechanical_engineers__task2,552,1021,1021,True,8
+secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,540,848,848,True,8
+online_merchants__task1,417,751,751,True,8
+mechanical_engineers__task3,512,968,968,True,8
+online_merchants__task3,519,920,920,True,8
+mechanical_engineers__task1,488,1034,1034,True,8
+statisticians__task1,566,890,890,True,8

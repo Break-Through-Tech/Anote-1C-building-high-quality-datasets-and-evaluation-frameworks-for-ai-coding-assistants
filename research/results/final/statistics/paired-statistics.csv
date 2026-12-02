@@ -1,0 +1,63 @@
+cohort,metric,treatment,comparator,tasks,mean,median,wins,ties,losses,ci_low,ci_high,sign_p,holm_p
+Easy 15 raw-versus-structured,completion,structured,raw,15,-0.06666666666666667,0,0,14,1,-0.2,0,1,1
+Easy 15 raw-versus-structured,weighted,structured,raw,15,-0.01281408281426431,0.00803212851405627,8,1,6,-0.07140703378674555,0.0372902475558781,0.79052734375,1
+Easy 15 raw-versus-structured,unweighted,structured,raw,15,-0.011460100526821268,0.0,7,2,6,-0.07834954636363554,0.041606050201021004,1,1
+Easy 15 raw-versus-structured,request_attempts,structured,raw,15,0.2,-1.0,5,0,10,-2.533333333333333,3.2666666666666666,,
+Easy 15 raw-versus-structured,input_tokens,structured,raw,15,15884.2,-2073.0,6,0,9,-12802.666666666666,50564.066666666666,,
+Easy 15 raw-versus-structured,output_tokens,structured,raw,15,-149.73333333333332,88.0,8,0,7,-811.8,533.2,,
+Easy 15 raw-versus-structured,active_seconds,structured,raw,15,15.866389600000003,-6.115373000000002,6,0,9,-11.237013799999998,49.453953000000006,,
+Easy native-complete sensitivity,weighted,structured,raw,14,0.009744803959901249,0.01616884203480591,8,1,5,-0.025810745943441772,0.04723158818522366,0.5810546875,1
+Easy native-complete sensitivity,unweighted,structured,raw,14,0.015499098641897852,0.014285714285714284,7,2,5,-0.01865631179844133,0.051394937830242494,0.7744140625,1
+Gemini Main,completion,structured,raw,3,0,0,0,3,0,,,,
+Gemini Main,weighted,structured,raw,3,0.0,0.0,0,3,0,,,,
+Gemini Main,unweighted,structured,raw,3,0.0,0.0,0,3,0,,,,
+Gemini Main,request_attempts,structured,raw,3,0.0,1.0,2,0,1,,,,
+Gemini Main,input_tokens,structured,raw,3,-8302.333333333334,5829.0,2,0,1,,,,
+Gemini Main,output_tokens,structured,raw,3,-2482.6666666666665,-1968.0,1,0,2,,,,
+Gemini Main,active_seconds,structured,raw,3,-15.762113333333351,9.84602799999999,2,0,1,,,,
+Gemini Workplace feasibility,completion,structured,raw,1,0,0,0,1,0,,,,
+Gemini Workplace feasibility,weighted,structured,raw,1,0.0757575757575758,0.0757575757575758,1,0,0,,,,
+Gemini Workplace feasibility,unweighted,structured,raw,1,0.07500000000000007,0.07500000000000007,1,0,0,,,,
+Gemini Workplace feasibility,request_attempts,structured,raw,1,2.0,2.0,1,0,0,,,,
+Gemini Workplace feasibility,input_tokens,structured,raw,1,2842.0,2842.0,1,0,0,,,,
+Gemini Workplace feasibility,output_tokens,structured,raw,1,170.0,170.0,1,0,0,,,,
+Gemini Workplace feasibility,active_seconds,structured,raw,1,10.369784000000003,10.369784000000003,1,0,0,,,,
+Easy 15 four-condition staged,completion,structured,raw,15,-0.06666666666666667,0,0,14,1,-0.2,0,1,1
+Easy 15 four-condition staged,weighted,structured,raw,15,-0.01281408281426431,0.00803212851405627,8,1,6,-0.07140703378674555,0.0372902475558781,0.79052734375,1
+Easy 15 four-condition staged,unweighted,structured,raw,15,-0.011460100526821268,0.0,7,2,6,-0.07834954636363554,0.041606050201021004,1,1
+Easy 15 four-condition staged,request_attempts,structured,raw,15,0.2,-1.0,5,0,10,-2.533333333333333,3.2666666666666666,,
+Easy 15 four-condition staged,input_tokens,structured,raw,15,15884.2,-2073.0,6,0,9,-12802.666666666666,50564.066666666666,,
+Easy 15 four-condition staged,output_tokens,structured,raw,15,-149.73333333333332,88.0,8,0,7,-811.8,533.2,,
+Easy 15 four-condition staged,active_seconds,structured,raw,15,15.866389600000003,-6.115373000000002,6,0,9,-11.237013799999998,49.453953000000006,,
+Easy 15 four-condition staged,completion,structured,persona,15,0.13333333333333333,0,2,13,0,0,0.3333333333333333,0.5,1
+Easy 15 four-condition staged,weighted,structured,persona,15,0.07008869625961117,0.06770833333333326,8,0,7,-0.014687393243728532,0.1649630549178627,1,1
+Easy 15 four-condition staged,unweighted,structured,persona,15,0.07145428250074533,0.0357142857142857,8,0,7,-0.014191112080234483,0.1674381081450688,1,1
+Easy 15 four-condition staged,request_attempts,structured,persona,15,-3.066666666666667,-2.0,5,1,9,-7.733333333333333,1.2,,
+Easy 15 four-condition staged,input_tokens,structured,persona,15,-17276.6,1833.0,8,0,7,-64255.933333333334,21783.733333333334,,
+Easy 15 four-condition staged,output_tokens,structured,persona,15,-582.6,18.0,8,0,7,-1917.0,559.2666666666667,,
+Easy 15 four-condition staged,active_seconds,structured,persona,15,-21.180801210228935,-0.6937315000077575,7,0,8,-73.83606319999967,22.529769625747655,,
+Easy 15 four-condition staged,completion,structured,length_matched,15,0.06666666666666667,0,1,14,0,0,0.2,1,1
+Easy 15 four-condition staged,weighted,structured,length_matched,15,0.02775158459789904,-0.025000000000444444,7,0,8,-0.05087165157915396,0.11898701005578925,1,1
+Easy 15 four-condition staged,unweighted,structured,length_matched,15,0.026412572288587236,-0.028571428571857155,7,0,8,-0.05155963094677177,0.11566714812209139,1,1
+Easy 15 four-condition staged,request_attempts,structured,length_matched,15,-0.9333333333333333,-3.0,6,0,9,-5.733333333333333,3.6666666666666665,,
+Easy 15 four-condition staged,input_tokens,structured,length_matched,15,-1412.2,-1839.0,7,0,8,-62843.933333333334,55350.8,,
+Easy 15 four-condition staged,output_tokens,structured,length_matched,15,616.7333333333333,-348.0,5,0,10,-1141.2,3029.0,,
+Easy 15 four-condition staged,active_seconds,structured,length_matched,15,-1.1258853199995125,-5.792191600008572,7,0,8,-70.09127890666502,58.51131380666583,,
+Sol 10 raw-versus-structured,completion,structured,raw,10,0,0.0,2,6,2,-0.4,0.4,1,1
+Sol 10 raw-versus-structured,submission,structured,raw,10,-0.1,0.0,1,7,2,-0.4,0.2,,
+Sol 10 raw-versus-structured,actions,structured,raw,10,-0.8,0.0,3,3,4,-2.3,0.6,,
+Sol 10 four-condition staged,completion,structured,raw,10,0,0.0,2,6,2,-0.4,0.4,1,1
+Sol 10 four-condition staged,submission,structured,raw,10,-0.1,0.0,1,7,2,-0.4,0.2,,
+Sol 10 four-condition staged,actions,structured,raw,10,-0.8,0.0,3,3,4,-2.3,0.6,,
+Sol 10 four-condition staged,completion,structured,persona,10,-0.2,0.0,0,8,2,-0.5,0,0.5,1
+Sol 10 four-condition staged,submission,structured,persona,10,-0.2,0.0,0,8,2,-0.5,0,,
+Sol 10 four-condition staged,actions,structured,persona,10,2.8,0.5,5,4,1,0.1,6.4,,
+Sol 10 four-condition staged,completion,structured,length_matched,10,0,0.0,1,8,1,-0.3,0.3,1,1
+Sol 10 four-condition staged,submission,structured,length_matched,10,0,0.0,1,8,1,-0.3,0.3,,
+Sol 10 four-condition staged,actions,structured,length_matched,10,-0.7,-0.5,3,2,5,-4.2,2.3,,
+Sol five enhanced exploratory,completion,enhanced,enhanced_length_matched,5,0,0,0,5,0,,,,
+Sol five enhanced exploratory,submission,enhanced,enhanced_length_matched,5,0,0,0,5,0,,,,
+Sol five enhanced exploratory,actions,enhanced,enhanced_length_matched,5,-1.8,-2,0,2,3,,,,
+Sol five enhanced exploratory,completion,enhanced,structured,5,0,0,0,5,0,,,,
+Sol five enhanced exploratory,submission,enhanced,structured,5,-0.2,0,0,4,1,,,,
+Sol five enhanced exploratory,actions,enhanced,structured,5,1.8,-1,1,1,3,,,,

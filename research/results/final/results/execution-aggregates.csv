@@ -1,0 +1,13 @@
+cohort,outcome,trials,median_actions,action_limit_trials,action_slots_total,action_slots_trials,shell_calls_total,shell_calls_trials,failed_shell_calls_total,failed_shell_calls_trials,exact_repeat_shell_calls_total,exact_repeat_shell_calls_trials,inspection_shell_calls_total,inspection_shell_calls_trials,repeated_inspection_shell_calls_total,repeated_inspection_shell_calls_trials,repeated_explicit_read_keys_total,repeated_explicit_read_keys_trials,check_like_commands_total,check_like_commands_trials,post_write_check_like_exit_zero_total,post_write_check_like_exit_zero_trials,explicit_success_message_commands_total,explicit_success_message_commands_trials,requests_with_omitted_history_total,requests_with_omitted_history_trials,missing_output_submit_attempts_total,missing_output_submit_attempts_trials
+Gemini Easy,True,29,14,0,418,29,311,29,35,16,19,6,30,10,0,0,0,0,150,21,9,3,0,0,0,0,4,4
+Gemini Easy,False,1,40,1,40,1,37,1,13,1,4,1,0,0,0,0,0,0,29,1,6,1,0,0,0,0,1,1
+Gemini Easy controls,True,25,11,0,321,25,233,25,35,14,6,2,26,8,0,0,0,0,98,17,14,5,0,0,0,0,0,0
+Gemini Easy controls,False,5,40,4,200,5,169,5,34,5,42,4,0,0,0,0,0,0,92,5,2,1,0,0,0,0,18,4
+Gemini Main,True,4,27.0,0,109,4,90,4,14,3,8,2,2,1,0,0,1,1,31,3,2,2,0,0,0,0,1,1
+Gemini Main,False,2,40.0,2,80,2,69,2,10,2,2,2,0,0,0,0,0,0,31,2,1,1,0,0,0,0,1,1
+Sol exploratory,True,6,5.5,0,36,6,25,6,4,3,1,1,19,6,1,1,0,0,8,6,4,4,0,0,8,2,0,0
+Sol exploratory,False,9,24,5,156,9,150,9,8,5,0,0,131,9,0,0,0,0,5,3,3,2,0,0,119,9,0,0
+Sol original,True,12,6.5,0,124,12,102,12,14,5,1,1,79,12,1,1,0,0,19,9,11,5,0,0,66,5,0,0
+Sol original,False,8,24.0,5,176,8,169,8,14,6,0,0,140,8,0,0,0,0,14,3,5,3,0,0,133,6,0,0
+Sol original controls,True,14,7.5,0,136,14,112,14,12,7,2,2,90,14,2,2,0,0,16,6,10,4,0,0,72,7,0,0
+Sol original controls,False,6,28.0,4,135,6,130,6,20,5,0,0,117,6,0,0,0,0,12,2,5,1,0,0,107,4,0,0

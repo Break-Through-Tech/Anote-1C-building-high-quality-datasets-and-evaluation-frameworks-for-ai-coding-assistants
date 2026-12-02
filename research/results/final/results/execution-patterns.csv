@@ -1,0 +1,123 @@
+cohort,task,condition,outcome,submitted,verifier_pass,checks_passed,checks_failed,termination,action_slots,shell_calls,failed_shell_calls,inspection_shell_calls,repeated_inspection_shell_calls,exact_repeat_shell_calls,explicit_reads,repeated_explicit_read_keys,missing_output_submit_attempts,check_like_commands,post_write_check_like_exit_zero,explicit_success_message_commands,saved_requests_inspected,requests_with_omitted_history,first_omission_turn,max_actions_omitted
+Sol original,constraints-scheduling,raw,True,True,True,,,submitted,5,3,0,3,0,0,0,0,0,0,0,0,5,0,,0
+Sol original,constraints-scheduling,structured,True,True,True,,,submitted,6,4,1,3,0,0,0,0,0,2,1,0,6,2,5,1
+Sol original,raman-fitting,raw,False,True,False,2,1,submitted,11,9,0,3,0,0,0,0,0,1,1,0,11,3,9,2
+Sol original,raman-fitting,structured,False,True,False,2,1,submitted,8,7,1,3,0,0,0,0,0,1,1,0,8,0,,0
+Sol original,cancel-async-tasks,raw,True,True,True,6,0,submitted,6,4,0,4,1,1,0,0,0,2,2,0,6,0,,0
+Sol original,cancel-async-tasks,structured,True,True,True,6,0,submitted,4,2,0,2,0,0,0,0,0,1,1,0,4,0,,0
+Sol original,schemelike-metacircular-eval,raw,False,False,,,,action_limit,32,32,4,32,0,0,0,0,0,0,0,0,32,30,3,29
+Sol original,schemelike-metacircular-eval,structured,False,False,,,,action_limit,32,32,3,32,0,0,0,0,0,0,0,0,32,30,3,29
+Sol original,multi-source-data-merger,raw,True,True,True,3,0,submitted,3,2,0,1,0,0,0,0,0,1,0,0,3,0,,0
+Sol original,multi-source-data-merger,structured,True,True,True,3,0,submitted,3,2,0,1,0,0,0,0,0,1,0,0,3,0,,0
+Sol original,cobol-modernization,raw,True,True,True,3,0,submitted,32,29,5,29,0,0,0,0,0,9,6,0,32,30,3,29
+Sol original,cobol-modernization,structured,False,False,False,2,1,action_limit,32,31,1,27,0,0,0,0,0,12,3,0,32,29,4,28
+Sol original,sparql-university,raw,True,True,True,3,0,submitted,21,19,0,19,0,0,0,0,0,0,0,0,21,19,3,18
+Sol original,sparql-university,structured,False,False,,,,action_limit,24,24,1,24,0,0,0,0,0,0,0,0,24,22,3,21
+Sol original,gcode-to-text,raw,False,True,False,1,1,submitted,13,11,0,8,0,0,0,0,0,0,0,0,13,0,,0
+Sol original,gcode-to-text,structured,True,True,True,2,0,submitted,11,9,0,5,0,0,0,0,0,0,0,0,11,0,,0
+Sol original,chess-best-move,raw,False,False,False,0,1,action_limit,24,23,4,11,0,0,0,0,0,0,0,0,24,19,6,19
+Sol original,chess-best-move,structured,True,True,True,1,0,submitted,18,16,4,6,0,0,0,0,0,1,1,0,18,12,7,10
+Sol original,bn-fit-modify,raw,True,True,True,9,0,submitted,7,6,2,3,0,0,0,0,0,1,0,0,7,0,,0
+Sol original,bn-fit-modify,structured,True,True,True,9,0,submitted,8,6,2,3,0,0,0,0,0,1,0,0,8,3,6,3
+Sol exploratory,sparql-university,enhanced,False,False,,,,action_limit,24,24,3,24,0,0,0,0,0,0,0,0,24,22,3,22
+Sol exploratory,sparql-university,enhanced_length_matched,False,False,,,,action_limit,24,24,0,24,0,0,0,0,0,0,0,0,24,22,3,22
+Sol exploratory,sparql-university,structured,False,False,,,,action_limit,24,24,1,24,0,0,0,0,0,0,0,0,24,22,3,22
+Sol exploratory,raman-fitting,enhanced,False,True,False,2,1,submitted,7,5,1,3,0,0,0,0,0,1,1,0,7,3,5,2
+Sol exploratory,raman-fitting,enhanced_length_matched,False,True,False,2,1,submitted,9,8,1,7,0,0,0,0,0,3,2,0,9,3,7,3
+Sol exploratory,raman-fitting,structured,False,True,False,1,2,submitted,8,7,0,3,0,0,0,0,0,1,0,0,8,4,5,2
+Sol exploratory,gcode-to-text,enhanced,False,False,,,,action_limit,24,24,0,19,0,0,0,0,0,0,0,0,24,20,5,19
+Sol exploratory,gcode-to-text,enhanced_length_matched,False,False,,,,action_limit,24,24,0,21,0,0,0,0,0,0,0,0,24,18,7,19
+Sol exploratory,gcode-to-text,structured,False,True,False,1,1,submitted,12,10,2,6,0,0,0,0,0,0,0,0,12,5,8,4
+Sol exploratory,constraints-scheduling,enhanced,True,True,True,3,0,submitted,5,3,1,1,0,0,0,0,0,2,1,0,5,2,4,1
+Sol exploratory,constraints-scheduling,enhanced_length_matched,True,True,True,3,0,submitted,10,9,1,7,1,1,0,0,0,1,0,0,10,6,5,5
+Sol exploratory,constraints-scheduling,structured,True,True,True,3,0,submitted,6,4,2,2,0,0,0,0,0,2,0,0,6,0,,0
+Sol exploratory,cancel-async-tasks,enhanced,True,True,True,6,0,submitted,4,2,0,2,0,0,0,0,0,1,1,0,4,0,,0
+Sol exploratory,cancel-async-tasks,enhanced_length_matched,True,True,True,6,0,submitted,6,4,0,4,0,0,0,0,0,1,1,0,6,0,,0
+Sol exploratory,cancel-async-tasks,structured,True,True,True,6,0,submitted,5,3,0,3,0,0,0,0,0,1,1,0,5,0,,0
+Sol original controls,bn-fit-modify,length_matched,True,True,True,9,0,submitted,5,4,2,4,0,0,0,0,0,2,1,0,5,0,,0
+Sol original controls,bn-fit-modify,persona,True,True,True,9,0,submitted,6,5,1,2,0,0,0,0,0,0,0,0,6,0,,0
+Sol original controls,cancel-async-tasks,length_matched,True,True,True,6,0,submitted,7,5,0,5,1,1,0,0,0,1,1,0,7,0,,0
+Sol original controls,cancel-async-tasks,persona,True,True,True,6,0,submitted,4,2,0,2,0,0,0,0,0,1,1,0,4,0,,0
+Sol interrupted,chess-best-move,persona,,False,,,,request_or_execution_error,3,3,2,1,0,0,0,0,0,0,0,0,4,0,,0
+Sol original controls,chess-best-move,length_matched,True,True,True,1,0,submitted,10,8,3,5,0,0,0,0,0,0,0,0,10,3,8,4
+Sol original controls,chess-best-move,persona,True,True,True,1,0,submitted,9,7,1,2,0,0,0,0,0,0,0,0,9,2,8,4
+Sol original controls,cobol-modernization,length_matched,False,False,True,3,0,action_limit,32,30,6,28,0,0,0,0,0,11,5,0,32,30,3,28
+Sol original controls,cobol-modernization,persona,True,True,True,3,0,submitted,32,30,3,29,0,0,0,0,0,10,7,0,32,30,3,27
+Sol original controls,constraints-scheduling,length_matched,True,True,True,3,0,submitted,9,7,1,5,1,1,0,0,0,0,0,0,9,4,6,3
+Sol original controls,constraints-scheduling,persona,True,True,True,3,0,submitted,5,3,1,1,0,0,0,0,0,0,0,0,5,0,,0
+Sol original controls,gcode-to-text,length_matched,False,False,,,,action_limit,24,24,0,20,0,0,0,0,0,0,0,0,24,18,7,17
+Sol original controls,gcode-to-text,persona,True,True,True,2,0,submitted,13,11,0,7,0,0,0,0,0,0,0,0,13,8,6,6
+Sol original controls,multi-source-data-merger,length_matched,True,True,True,3,0,submitted,4,3,0,2,0,0,0,0,0,1,0,0,4,0,,0
+Sol original controls,multi-source-data-merger,persona,True,True,True,3,0,submitted,3,2,0,2,0,0,0,0,0,1,0,0,3,0,,0
+Sol original controls,raman-fitting,length_matched,False,True,False,1,2,submitted,9,8,2,3,0,0,0,0,0,1,0,0,9,0,,0
+Sol original controls,raman-fitting,persona,False,True,False,1,2,submitted,6,4,1,2,0,0,0,0,0,0,0,0,6,0,,0
+Sol original controls,schemelike-metacircular-eval,length_matched,False,False,,,,action_limit,32,32,5,32,0,0,0,0,0,0,0,0,32,29,4,30
+Sol original controls,schemelike-metacircular-eval,persona,False,False,,,,action_limit,32,32,6,32,0,0,0,0,0,0,0,0,32,30,3,29
+Sol original controls,sparql-university,length_matched,True,True,True,3,0,submitted,21,19,0,19,0,0,0,0,0,0,0,0,21,19,3,17
+Sol original controls,sparql-university,persona,True,True,True,3,0,submitted,8,6,0,5,0,0,0,0,0,0,0,0,8,6,3,3
+Gemini Easy,computer_user_support_specialists__task1,raw,True,True,,,,submitted,11,8,2,1,0,0,0,0,0,6,0,0,11,0,,0
+Gemini Easy,computer_user_support_specialists__task1,structured,True,True,,,,submitted,7,3,0,0,0,0,1,0,0,2,0,0,7,0,,0
+Gemini Easy,mechanical_engineers__task2,raw,True,True,,,,submitted,16,12,3,1,0,0,0,0,0,4,0,0,16,0,,0
+Gemini Easy,mechanical_engineers__task2,structured,True,True,,,,submitted,13,10,4,0,0,0,0,0,0,5,0,0,13,0,,0
+Gemini Easy,online_merchants__task1,raw,True,True,,,,submitted,8,6,0,0,0,0,0,0,0,3,0,0,8,0,,0
+Gemini Easy,online_merchants__task1,structured,True,True,,,,submitted,7,5,0,0,0,0,0,0,0,5,0,0,7,0,,0
+Gemini Easy,personal_financial_advisors__task1,raw,True,True,,,,submitted,7,4,1,0,0,0,0,0,0,4,0,0,7,0,,0
+Gemini Easy,personal_financial_advisors__task1,structured,True,True,,,,submitted,4,3,0,0,0,0,0,0,0,2,0,0,4,0,,0
+Gemini Easy,statisticians__task2,raw,True,True,,,,submitted,31,23,1,1,0,3,2,0,1,14,2,0,31,0,,0
+Gemini Easy,statisticians__task2,structured,True,True,,,,submitted,31,28,6,0,0,11,0,0,0,22,3,0,31,0,,0
+Gemini Easy,civil_engineers__task1,raw,True,True,,,,submitted,12,9,3,5,0,0,0,0,0,0,0,0,12,0,,0
+Gemini Easy,civil_engineers__task1,structured,True,True,,,,submitted,19,15,3,4,0,0,0,0,0,0,0,0,19,0,,0
+Gemini Easy,reporters_and_correspondents__task1,raw,True,True,,,,submitted,14,10,3,6,0,0,0,0,0,0,0,0,14,0,,0
+Gemini Easy,reporters_and_correspondents__task1,structured,True,True,,,,submitted,9,5,1,0,0,0,1,0,0,0,0,0,9,0,,0
+Gemini Easy,statisticians__task1,raw,True,True,,,,submitted,26,20,2,0,0,0,0,0,1,14,0,0,26,0,,0
+Gemini Easy,statisticians__task1,structured,False,False,,,,action_limit,40,37,13,0,0,4,0,0,1,29,6,0,40,0,,0
+Gemini Easy,customer_service_representatives__task2,raw,True,True,,,,submitted,7,4,0,0,0,1,0,0,0,0,0,0,7,0,,0
+Gemini Easy,customer_service_representatives__task2,structured,True,True,,,,submitted,8,5,0,0,0,0,0,0,0,0,0,0,8,0,,0
+Gemini Easy,data_entry_keyers__task2,raw,True,True,,,,submitted,16,11,1,6,0,0,1,0,0,0,0,0,16,0,,0
+Gemini Easy,data_entry_keyers__task2,structured,True,True,,,,submitted,8,5,0,0,0,0,0,0,0,0,0,0,8,0,,0
+Gemini Easy,mechanical_engineers__task1,raw,True,True,,,,submitted,11,8,0,0,0,0,0,0,0,3,0,0,11,0,,0
+Gemini Easy,mechanical_engineers__task1,structured,True,True,,,,submitted,19,16,0,0,0,1,0,0,0,10,0,0,19,0,,0
+Gemini Easy,mechanical_engineers__task3,raw,True,True,,,,submitted,15,11,0,1,0,0,0,0,0,6,0,0,15,0,,0
+Gemini Easy,mechanical_engineers__task3,structured,True,True,,,,submitted,13,10,0,4,0,0,0,0,0,6,4,0,13,0,,0
+Gemini Easy,online_merchants__task2,raw,True,True,,,,submitted,15,10,2,0,0,0,1,0,0,9,0,0,15,0,,0
+Gemini Easy,online_merchants__task2,structured,True,True,,,,submitted,21,17,1,0,0,2,0,0,0,8,0,0,21,0,,0
+Gemini Easy,online_merchants__task3,raw,True,True,,,,submitted,15,11,0,0,0,0,0,0,0,3,0,0,15,0,,0
+Gemini Easy,online_merchants__task3,structured,True,True,,,,submitted,14,10,1,1,0,0,0,0,0,7,0,0,14,0,,0
+Gemini Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,True,True,,,,submitted,23,19,0,0,0,1,0,0,1,10,0,0,23,0,,0
+Gemini Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,True,True,,,,submitted,18,13,1,0,0,0,0,0,1,7,0,0,18,0,,0
+Gemini Main,civil_engineers__task1,raw,True,True,,,,submitted,32,24,9,0,0,7,5,0,0,0,0,0,32,0,,0
+Gemini Main,civil_engineers__task1,structured,True,True,,,,submitted,30,22,3,2,0,0,4,1,0,1,1,0,13,0,,0
+Gemini Main,management_analysts__task3,raw,True,True,,,,submitted,23,22,2,0,0,0,0,0,0,16,0,0,23,0,,0
+Gemini Main,management_analysts__task3,structured,True,True,,,,submitted,24,22,0,0,0,1,0,0,1,14,1,0,24,0,,0
+Gemini Main,statisticians__task1,raw,False,False,,,,action_limit,40,34,5,0,0,1,1,0,1,18,1,0,7,0,,0
+Gemini Main,statisticians__task1,structured,False,False,,,,action_limit,40,35,5,0,0,1,0,0,0,13,0,0,40,0,,0
+Gemini Easy controls,statisticians__task2,persona,False,False,,,,action_limit,40,25,2,0,0,9,1,0,12,11,0,0,40,0,,0
+Gemini Easy controls,statisticians__task2,length_matched,True,True,,,,submitted,17,15,1,0,0,5,0,0,0,12,1,0,17,0,,0
+Gemini Easy controls,personal_financial_advisors__task1,persona,True,True,,,,submitted,6,3,1,0,0,0,0,0,0,3,0,0,6,0,,0
+Gemini Easy controls,personal_financial_advisors__task1,length_matched,True,True,,,,submitted,7,4,1,0,0,0,0,0,0,4,0,0,7,0,,0
+Gemini Easy controls,online_merchants__task2,persona,True,True,,,,submitted,12,8,0,0,0,0,0,0,0,8,0,0,12,0,,0
+Gemini Easy controls,online_merchants__task2,length_matched,True,True,,,,submitted,11,7,0,0,0,0,0,0,0,6,0,0,11,0,,0
+Gemini Easy controls,data_entry_keyers__task2,persona,True,True,,,,submitted,10,7,2,0,0,0,0,0,0,0,0,0,10,0,,0
+Gemini Easy controls,data_entry_keyers__task2,length_matched,True,True,,,,submitted,14,10,3,6,0,0,0,0,0,0,0,0,14,0,,0
+Gemini Easy controls,reporters_and_correspondents__task1,persona,True,True,,,,submitted,8,5,1,0,0,0,0,0,0,0,0,0,8,0,,0
+Gemini Easy controls,reporters_and_correspondents__task1,length_matched,True,True,,,,submitted,19,15,3,7,0,0,0,0,0,0,0,0,19,0,,0
+Gemini Easy controls,statisticians__task1,persona,False,True,,,,submitted,40,33,2,0,0,0,0,0,1,13,2,0,40,0,,0
+Gemini Easy controls,statisticians__task1,length_matched,False,False,,,,action_limit,40,34,1,0,0,3,0,0,2,11,0,0,40,0,,0
+Gemini Easy controls,mechanical_engineers__task1,persona,True,True,,,,submitted,14,11,0,0,0,0,0,0,0,6,0,0,14,0,,0
+Gemini Easy controls,mechanical_engineers__task1,length_matched,True,True,,,,submitted,12,9,1,0,0,0,0,0,0,2,0,0,12,0,,0
+Gemini Easy controls,online_merchants__task3,persona,True,True,,,,submitted,33,29,7,0,0,0,0,0,0,11,2,0,33,0,,0
+Gemini Easy controls,online_merchants__task3,length_matched,True,True,,,,submitted,12,7,0,0,0,0,0,0,0,3,0,0,12,0,,0
+Gemini Easy controls,mechanical_engineers__task3,persona,True,True,,,,submitted,14,11,1,0,0,0,0,0,0,4,4,0,14,0,,0
+Gemini Easy controls,mechanical_engineers__task3,length_matched,True,True,,,,submitted,10,7,0,1,0,0,0,0,0,4,0,0,10,0,,0
+Gemini Easy controls,online_merchants__task1,persona,True,True,,,,submitted,9,6,0,0,0,0,0,0,0,4,0,0,9,0,,0
+Gemini Easy controls,online_merchants__task1,length_matched,True,True,,,,submitted,10,8,0,0,0,0,0,0,0,7,0,0,10,0,,0
+Gemini Easy controls,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,persona,False,False,,,,action_limit,40,37,19,0,0,18,0,0,3,26,0,0,40,0,,0
+Gemini Easy controls,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,length_matched,False,False,,,,action_limit,40,40,10,0,0,12,0,0,0,31,0,0,40,0,,0
+Gemini Easy controls,mechanical_engineers__task2,persona,True,True,,,,submitted,24,18,6,0,0,1,2,0,0,9,0,0,24,0,,0
+Gemini Easy controls,mechanical_engineers__task2,length_matched,True,True,,,,submitted,24,20,5,6,0,0,0,0,0,7,6,0,24,0,,0
+Gemini Easy controls,civil_engineers__task1,persona,True,True,,,,submitted,7,4,1,3,0,0,0,0,0,0,0,0,7,0,,0
+Gemini Easy controls,civil_engineers__task1,length_matched,True,True,,,,submitted,7,3,0,0,0,0,1,0,0,0,0,0,7,0,,0
+Gemini Easy controls,customer_service_representatives__task2,persona,True,True,,,,submitted,7,4,0,0,0,0,0,0,0,0,0,0,7,0,,0
+Gemini Easy controls,customer_service_representatives__task2,length_matched,True,True,,,,submitted,11,7,0,1,0,0,1,0,0,0,0,0,11,0,,0
+Gemini Easy controls,computer_user_support_specialists__task1,persona,True,True,,,,submitted,13,9,2,1,0,0,0,0,0,5,1,0,13,0,,0
+Gemini Easy controls,computer_user_support_specialists__task1,length_matched,True,True,,,,submitted,10,6,0,1,0,0,0,0,0,3,0,0,10,0,,0

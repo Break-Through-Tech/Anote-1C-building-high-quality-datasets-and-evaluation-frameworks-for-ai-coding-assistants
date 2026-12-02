@@ -1,0 +1,4 @@
+FROM anote-research-files:1
+USER root
+RUN pip install --no-cache-dir chess==1.11.2
+USER 65534:65534

@@ -1,0 +1,4 @@
+FROM anote-research-files:1
+USER root
+RUN pip install --no-cache-dir pyarrow==20.0.0
+USER 65534:65534

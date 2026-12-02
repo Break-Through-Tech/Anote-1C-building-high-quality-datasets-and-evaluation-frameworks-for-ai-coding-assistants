@@ -1,0 +1,1155 @@
+[
+  {
+    "benchmark": "JobBench",
+    "split": "easy",
+    "task_id": "civil_engineers__task1",
+    "occupation": "civil_engineers",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "instruction_reference": "easy.parquet#prompt",
+    "instruction_utf8_sha256": "ad3d3f9b1c546109ab04e1623bb0e39c2b4ee3695ec94e5072fca83df5072695",
+    "inputs": [
+      {
+        "path": "dataset_easy/civil_engineers/task1/task_folder/schamburg_bid_tabulation.pdf",
+        "sha256": "0a50c8ce5d3c23e006b2c2377f8dba34c6f5fc86f356f1d3239ff3907b695d31"
+      },
+      {
+        "path": "dataset_easy/civil_engineers/task1/task_folder/schamburg_notice_of_intent_to_award.pdf",
+        "sha256": "f355e8ddf36d674dc7893dcb6a595b1cbf38fae0477cfb2ca56d82244ae921a7"
+      }
+    ],
+    "evaluation": {
+      "kind": "rubric",
+      "path": "dataset_easy/civil_engineers/task1/RUBRICS.json",
+      "sha256": "b7be90b4c316564e666e1bed4d9cc63a539395f48127bee8a0da2c48de789c76"
+    },
+    "cohorts": [
+      {
+        "cohort": "Gemini JobBench Easy",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ]
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "easy",
+    "task_id": "computer_user_support_specialists__task1",
+    "occupation": "computer_user_support_specialists",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "instruction_reference": "easy.parquet#prompt",
+    "instruction_utf8_sha256": "1f4ded0f28ac1c99a6060c684b612bb54b24a9805165166af45c948846892331",
+    "inputs": [
+      {
+        "path": "dataset_easy/computer_user_support_specialists/task1/task_folder/CD118_LANDAREA.txt",
+        "sha256": "bb007583d236429f932b4fa4a34c58e863bc4153e68ed65ee31b584fb7be490d"
+      },
+      {
+        "path": "dataset_easy/computer_user_support_specialists/task1/task_folder/CD118_UR_POPAREA.txt",
+        "sha256": "6c45e03ed7aaa74927c93f1719928216985eea9c1355c1cab19746981d96c392"
+      },
+      {
+        "path": "dataset_easy/computer_user_support_specialists/task1/task_folder/tab20_cd11820_zcta520_natl.txt",
+        "sha256": "2c018f9764ec601d3ae3fd5db225d00d69f1bb14fb8a3d18cb1753bdf5533c01"
+      },
+      {
+        "path": "dataset_easy/computer_user_support_specialists/task1/task_folder/tab20_cd11820_zcta520_st19.txt",
+        "sha256": "d1160c84ba3fb7ccda563eef62354e965d92a67ddbe25fa2c64a2efca82561ab"
+      }
+    ],
+    "evaluation": {
+      "kind": "rubric",
+      "path": "dataset_easy/computer_user_support_specialists/task1/RUBRICS.json",
+      "sha256": "644689ed267e3dfcf4945920549bb2140a7bfa031d8eea31d07ee4325c333ad2"
+    },
+    "cohorts": [
+      {
+        "cohort": "Gemini JobBench Easy",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ]
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "easy",
+    "task_id": "customer_service_representatives__task2",
+    "occupation": "customer_service_representatives",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "instruction_reference": "easy.parquet#prompt",
+    "instruction_utf8_sha256": "34ed31ecfcd8e2424d5dcbf1fc21191216d147dcd073560a1e3797f2af68f585",
+    "inputs": [
+      {
+        "path": "dataset_easy/customer_service_representatives/task2/task_folder/moffett_field_daily_summaries_jan2025.csv",
+        "sha256": "e05363048f6a75eae598092f2dd8a868ebda46e96596cfc77c1489d0b5a18a9f"
+      },
+      {
+        "path": "dataset_easy/customer_service_representatives/task2/task_folder/moffett_field_monthly_normals_1991_2020.csv",
+        "sha256": "566085fb2be17820738ab00275fa479f3a360231539df7afa7ebe764d2225f9d"
+      },
+      {
+        "path": "dataset_easy/customer_service_representatives/task2/task_folder/monthly-gas-volumetric-and-service-charges-residential.pdf",
+        "sha256": "8c58db42b62cd4b6bb653631f0ebba154bb9689c1109e6962d1d287a3cc22af8"
+      },
+      {
+        "path": "dataset_easy/customer_service_representatives/task2/task_folder/rule-11-effective-2018-04-02.pdf",
+        "sha256": "e38a5e436ecd306157da8dd016b2a099529f859a4304b74d7200b21397944acf"
+      }
+    ],
+    "evaluation": {
+      "kind": "rubric",
+      "path": "dataset_easy/customer_service_representatives/task2/RUBRICS.json",
+      "sha256": "413c8c08080c168650ec911bfd52ff1b98bf54c50e7d72447409c1ad9c0dfec2"
+    },
+    "cohorts": [
+      {
+        "cohort": "Gemini JobBench Easy",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ]
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "easy",
+    "task_id": "data_entry_keyers__task2",
+    "occupation": "data_entry_keyers",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "instruction_reference": "easy.parquet#prompt",
+    "instruction_utf8_sha256": "0f59fbb6171dffad2695bcf7a12f66d9aae042f6e0112bd9b52a69e365ec8025",
+    "inputs": [
+      {
+        "path": "dataset_easy/data_entry_keyers/task2/task_folder/nem-2-utility-bill-sample.pdf",
+        "sha256": "24c1e836d08669a3334b91e4883b841187195302284ee54ac6472fbd54eb32ac"
+      },
+      {
+        "path": "dataset_easy/data_entry_keyers/task2/task_folder/pal003howtoreadutilitybill-1.pdf",
+        "sha256": "d4fd357f14219684e0ac101aab249beef371bcbb95d5bd86600f8034a1f2fad6"
+      },
+      {
+        "path": "dataset_easy/data_entry_keyers/task2/task_folder/rule-10-meter-reading-april-2023.pdf",
+        "sha256": "42949b6cac4265cbc8f4e49486fa8fc4d63829759b627746581059bc1804a517"
+      },
+      {
+        "path": "dataset_easy/data_entry_keyers/task2/task_folder/utl-bill-sample.pdf",
+        "sha256": "10c03908553b1866105b601c21c647da052d1dfd15255fda4fde106cc6819543"
+      }
+    ],
+    "evaluation": {
+      "kind": "rubric",
+      "path": "dataset_easy/data_entry_keyers/task2/RUBRICS.json",
+      "sha256": "9344a23b28ac32c7d18cd6ca41e097daa6a560d961016ecdc4d192906021fc72"
+    },
+    "cohorts": [
+      {
+        "cohort": "Gemini JobBench Easy",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ]
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "easy",
+    "task_id": "mechanical_engineers__task1",
+    "occupation": "mechanical_engineers",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "instruction_reference": "easy.parquet#prompt",
+    "instruction_utf8_sha256": "ccc023847c2156211fbeda3e50a329370c34a55df15d405f0af7654537d6de7d",
+    "inputs": [
+      {
+        "path": "dataset_easy/mechanical_engineers/task1/task_folder/HP_Cool_OAT115F_SP68F.csv",
+        "sha256": "aec24a8347a16727778e0c9a8e364203ff61b8ba498dda7fb41a27d11b68ffc1"
+      },
+      {
+        "path": "dataset_easy/mechanical_engineers/task1/task_folder/HP_Cool_OAT115F_SP72F.csv",
+        "sha256": "fdf640527f11c248f8cd9f49d327997ecf85be833307b070eb7e3a18c58c6b26"
+      },
+      {
+        "path": "dataset_easy/mechanical_engineers/task1/task_folder/HP_Cool_OAT115F_SP76F.csv",
+        "sha256": "40dfef7f9de81709c3bc3c8362a6ac0666cf55feab3789a500448b4c8faf3f16"
+      },
+      {
+        "path": "dataset_easy/mechanical_engineers/task1/task_folder/HP_Cool_OAT95F_SP76F72F68F.csv",
+        "sha256": "125c60543e18e971e43a86ceb497c37bc7619d11074c7d61c97907858baec8f9"
+      },
+      {
+        "path": "dataset_easy/mechanical_engineers/task1/task_folder/Test_Matrix.xlsx",
+        "sha256": "042c0070db7adb22ba5d88f93492543f660cf727d951360b15655b6887d69e63"
+      }
+    ],
+    "evaluation": {
+      "kind": "rubric",
+      "path": "dataset_easy/mechanical_engineers/task1/RUBRICS.json",
+      "sha256": "31f8c80288cf56c61a3118106861473337440f4541540e31d5b56e7882bd7137"
+    },
+    "cohorts": [
+      {
+        "cohort": "Gemini JobBench Easy",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ]
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "easy",
+    "task_id": "mechanical_engineers__task2",
+    "occupation": "mechanical_engineers",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "instruction_reference": "easy.parquet#prompt",
+    "instruction_utf8_sha256": "0d982454d12bf28b1853e6a4780ea456b4bb2cd54160bd0e9163ec77926eb4c2",
+    "inputs": [
+      {
+        "path": "dataset_easy/mechanical_engineers/task2/task_folder/ERTU_Summer_2021.csv",
+        "sha256": "ff15ad16808cec34d92099929acf60609c6f512aca925e30f44f80a9d7851e2e"
+      },
+      {
+        "path": "dataset_easy/mechanical_engineers/task2/task_folder/Inc_Eco_SP_4_Summer_2021.csv",
+        "sha256": "7909fed4c3bbfcbe4db9e8dd271d601732643d6d486975cb7bc11185e2614a87"
+      },
+      {
+        "path": "dataset_easy/mechanical_engineers/task2/task_folder/LBNL_FDD_Data_Sets_RTU.pdf",
+        "sha256": "6c9c173462467bc7662c60807d0879de11d66c1483f16d90b716b964fbd35457"
+      },
+      {
+        "path": "dataset_easy/mechanical_engineers/task2/task_folder/OA_damper_stuck_100_Summer_2021.csv",
+        "sha256": "b3dfa72306c557a02dfdd3ee79bae59f924e33f9751abbcc81ffe9422be5ce48"
+      }
+    ],
+    "evaluation": {
+      "kind": "rubric",
+      "path": "dataset_easy/mechanical_engineers/task2/RUBRICS.json",
+      "sha256": "de87d644ba9ab73ef3faa09c0cb5e3bacdd276f838567ed780c8d84f2e9cac57"
+    },
+    "cohorts": [
+      {
+        "cohort": "Gemini JobBench Easy",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ]
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "easy",
+    "task_id": "mechanical_engineers__task3",
+    "occupation": "mechanical_engineers",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "instruction_reference": "easy.parquet#prompt",
+    "instruction_utf8_sha256": "be4c121e2b98903b1789994fd7cee08c5201ecff8564d66075d722ad35ae0928",
+    "inputs": [
+      {
+        "path": "dataset_easy/mechanical_engineers/task3/task_folder/AC_OAT105F_SP76F72F68F.csv",
+        "sha256": "2448820579cba7ef7522a3331e6faefa37c105c581a68ca5e2585e05a5f66f0e"
+      },
+      {
+        "path": "dataset_easy/mechanical_engineers/task3/task_folder/AC_OAT95F_SP76F72F68F.csv",
+        "sha256": "31bae379f0fd647c98305f84fedd3e6aa25af94a9b5674e75852b7ce1d14466d"
+      },
+      {
+        "path": "dataset_easy/mechanical_engineers/task3/task_folder/NREL_71696_SPL_HIL_Lab_Resources.pdf",
+        "sha256": "b4fa5db04d3cfb676d1148bd582fb81391df2161e83f8c19500358089a223d39"
+      },
+      {
+        "path": "dataset_easy/mechanical_engineers/task3/task_folder/NREL_82562_HVAC_HIL_Validation.pdf",
+        "sha256": "8cc2c9ff9a6f5911ef873bf5f43e90635ba6bd33316b37d48bc20f28414df0bf"
+      }
+    ],
+    "evaluation": {
+      "kind": "rubric",
+      "path": "dataset_easy/mechanical_engineers/task3/RUBRICS.json",
+      "sha256": "d995cc5a00df337b4b3cbcdfd29ad547ed7e3f33e9ad9b8e10240067c248c25b"
+    },
+    "cohorts": [
+      {
+        "cohort": "Gemini JobBench Easy",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ]
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "easy",
+    "task_id": "online_merchants__task1",
+    "occupation": "online_merchants",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "instruction_reference": "easy.parquet#prompt",
+    "instruction_utf8_sha256": "cb88e71b28ee80f0e62c453bc64046bf28b8a7a5f4dc8b6f0827d6804a871746",
+    "inputs": [
+      {
+        "path": "dataset_easy/online_merchants/task1/task_folder/energy_star_ev_chargers_ac.csv",
+        "sha256": "87ce6fb7374bbe3564e995413472e4c6f267203a9ad38ad1f7f155b9f8ffd01d"
+      },
+      {
+        "path": "dataset_easy/online_merchants/task1/task_folder/ev_registration_counts_by_state.xlsx",
+        "sha256": "4b17b34e7aa57670048ac89713ddfe884bd2c630ca4ebb34c7dee658fca1417c"
+      },
+      {
+        "path": "dataset_easy/online_merchants/task1/task_folder/evs_for_consumers.pdf",
+        "sha256": "ce5e6870a24bb2f6666e57c741b5f093a284c4e4e058683e39edbb55446f4ee7"
+      }
+    ],
+    "evaluation": {
+      "kind": "rubric",
+      "path": "dataset_easy/online_merchants/task1/RUBRICS.json",
+      "sha256": "81fb8cc2d90971c79e5576cb745ff815cf5f9f196de3c69c762f55458cc18e90"
+    },
+    "cohorts": [
+      {
+        "cohort": "Gemini JobBench Easy",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ]
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "easy",
+    "task_id": "online_merchants__task2",
+    "occupation": "online_merchants",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "instruction_reference": "easy.parquet#prompt",
+    "instruction_utf8_sha256": "0b819922615ebe1982f7983f28e36d8855315339774d39919c56f286fa455d76",
+    "inputs": [
+      {
+        "path": "dataset_easy/online_merchants/task2/task_folder/certified-room-air-cleaners-2026-04-22.csv",
+        "sha256": "f66949d6e599daa6d49eefc0e907ca16d5f7171e620532cf5ccb91900ddb75f3"
+      },
+      {
+        "path": "dataset_easy/online_merchants/task2/task_folder/ctyfactbook2024_0.xlsx",
+        "sha256": "51870266a91c1fb2c0a60532cce729ba152bb1cdb6fa3ee6eca77a9ab7771d0f"
+      },
+      {
+        "path": "dataset_easy/online_merchants/task2/task_folder/guide_to_air_cleaners_in_the_home_2nd_edition.pdf",
+        "sha256": "413ff78ecf5e2d77e997cc96ba19c4bdf411df78c8ce974937922a4dfb408f8e"
+      }
+    ],
+    "evaluation": {
+      "kind": "rubric",
+      "path": "dataset_easy/online_merchants/task2/RUBRICS.json",
+      "sha256": "925c2f85342dd74745e886a3cd45e8847d1577f87568328e256d73ee55386748"
+    },
+    "cohorts": [
+      {
+        "cohort": "Gemini JobBench Easy",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ]
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "easy",
+    "task_id": "online_merchants__task3",
+    "occupation": "online_merchants",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "instruction_reference": "easy.parquet#prompt",
+    "instruction_utf8_sha256": "a487be73ded734bed7656e3827e27675b37f237f46ee8b17f9b734621b17d1a9",
+    "inputs": [
+      {
+        "path": "dataset_easy/online_merchants/task3/task_folder/August_2024_Cooling_Degree_Days_by_State.txt",
+        "sha256": "1c2e62f71a2af0dfad1e50a8101a5408c5abf3f98afdc2d08e58e1d33c62ef8c"
+      },
+      {
+        "path": "dataset_easy/online_merchants/task3/task_folder/Ceiling_Fans_At_A_Glance.pdf",
+        "sha256": "643b40b85030a49080104c3d62172ca4958ba0fc4824fb0b97450a7f4789fe61"
+      },
+      {
+        "path": "dataset_easy/online_merchants/task3/task_folder/ENERGY_STAR_Certified_Ceiling_Fans.csv",
+        "sha256": "97b517ab5de288ecdda61bda60cf411533c22506fe9bdda62d6df4f3f2e35b29"
+      },
+      {
+        "path": "dataset_easy/online_merchants/task3/task_folder/NST-EST2024-POP.xlsx",
+        "sha256": "94ba1a2f010dfdb0351de3aee72ddc0e36006ae5855c3e5ff1c80c1d7c3e8d5f"
+      }
+    ],
+    "evaluation": {
+      "kind": "rubric",
+      "path": "dataset_easy/online_merchants/task3/RUBRICS.json",
+      "sha256": "79ba56a853149e8c5923724912cfe2c1a2c1811e81770a6fc0b28e1a80d8ea4a"
+    },
+    "cohorts": [
+      {
+        "cohort": "Gemini JobBench Easy",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ]
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "easy",
+    "task_id": "personal_financial_advisors__task1",
+    "occupation": "personal_financial_advisors",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "instruction_reference": "easy.parquet#prompt",
+    "instruction_utf8_sha256": "7a17f201011eed16b0247f869f1c7851711453537d0da93f2d30d5806a88de43",
+    "inputs": [
+      {
+        "path": "dataset_easy/personal_financial_advisors/task1/task_folder/SOFR.csv",
+        "sha256": "3edcb8afea22f3cead683fd45505daf69cbfb7578e059c6d24954ebf72ca1490"
+      },
+      {
+        "path": "dataset_easy/personal_financial_advisors/task1/task_folder/T10YIE.csv",
+        "sha256": "f4392fddf2ece54411ce5fa76f18a7a0da35b2aa7eda73982281b9a016fe2139"
+      },
+      {
+        "path": "dataset_easy/personal_financial_advisors/task1/task_folder/par-real-yield-curve-rates-2020-2023.csv",
+        "sha256": "ed5adee626d63a6c9bafa3d565b7fb772489e3158f3be2a1c11e80cae050d43d"
+      },
+      {
+        "path": "dataset_easy/personal_financial_advisors/task1/task_folder/par-yield-curve-rates-2020-2023.csv",
+        "sha256": "25877e5541442e8c8c642a3cf9709d8c20eb2c1603556e3ebd84545f1f0acfe2"
+      }
+    ],
+    "evaluation": {
+      "kind": "rubric",
+      "path": "dataset_easy/personal_financial_advisors/task1/RUBRICS.json",
+      "sha256": "7f1f7a13974beffa421aa62b646290a0a3c732ed2fad768541d8a75808b88637"
+    },
+    "cohorts": [
+      {
+        "cohort": "Gemini JobBench Easy",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ]
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "easy",
+    "task_id": "reporters_and_correspondents__task1",
+    "occupation": "reporters_and_correspondents",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "instruction_reference": "easy.parquet#prompt",
+    "instruction_utf8_sha256": "a56847ca3c27615603622baa39036bd553ad872b06bb1d57a77d8ca5c968eb95",
+    "inputs": [
+      {
+        "path": "dataset_easy/reporters_and_correspondents/task1/task_folder/panynj-noise-complaints-jan-2024.pdf",
+        "sha256": "1522c246926bf1386c3889354029fb7ce2484bcbbddbaacffcea43fdb9fc7d14"
+      },
+      {
+        "path": "dataset_easy/reporters_and_correspondents/task1/task_folder/panynj-noise-monitoring-jan-2024.pdf",
+        "sha256": "00b05c5cfd1310407fe38d9145e11f9ead4aacb44b54f3c4a781e620129e5c4f"
+      },
+      {
+        "path": "dataset_easy/reporters_and_correspondents/task1/task_folder/panynj-runway-utilization-jan-2024.pdf",
+        "sha256": "e10dbc5bfab9f476faa7516123b4c5d859038456c142b2802f5b5dd3983b3919"
+      }
+    ],
+    "evaluation": {
+      "kind": "rubric",
+      "path": "dataset_easy/reporters_and_correspondents/task1/RUBRICS.json",
+      "sha256": "1422156321ab9583a99e0d9677dce4911e1c03394601963c28c8e20edfff5cdc"
+    },
+    "cohorts": [
+      {
+        "cohort": "Gemini JobBench Easy",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ]
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "easy",
+    "task_id": "secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2",
+    "occupation": "secretaries_and_administrative_assistants_except_legal_medical_and_executive",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "instruction_reference": "easy.parquet#prompt",
+    "instruction_utf8_sha256": "48e9816b893eb3846e184e5b97f930626d7f6d820539a99bc2ac41d089d664b2",
+    "inputs": [
+      {
+        "path": "dataset_easy/secretaries_and_administrative_assistants_except_legal_medical_and_executive/task2/task_folder/202021OriginalAmendedCalendarSummary-Website.xlsx",
+        "sha256": "bada9bcf30edd7c7f2c683fea888bfd9d0e46b6797fd5e2fcabc78826e41a596"
+      },
+      {
+        "path": "dataset_easy/secretaries_and_administrative_assistants_except_legal_medical_and_executive/task2/task_folder/ChronicAbsenteeism_20-21.xlsx",
+        "sha256": "0cfaf8b2c4a6998c498eab28cac8325684e3c04255fe3e5a28b386bc5a898d67"
+      },
+      {
+        "path": "dataset_easy/secretaries_and_administrative_assistants_except_legal_medical_and_executive/task2/task_folder/DistrictStudentParticipationReport_January.xlsx",
+        "sha256": "a9f47bbd3ac37f6618151d31f6e8ca69fa9c5edf61f91318b405ae6852ce1d83"
+      }
+    ],
+    "evaluation": {
+      "kind": "rubric",
+      "path": "dataset_easy/secretaries_and_administrative_assistants_except_legal_medical_and_executive/task2/RUBRICS.json",
+      "sha256": "fa54a1e4a5c4ee3e5f08e2ebf2a9974b60e0a34215568f088cfd4b5482e32c20"
+    },
+    "cohorts": [
+      {
+        "cohort": "Gemini JobBench Easy",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ]
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "easy",
+    "task_id": "statisticians__task1",
+    "occupation": "statisticians",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "instruction_reference": "easy.parquet#prompt",
+    "instruction_utf8_sha256": "8219093c023b70aa2d02d244c3c026c9340cacc4cd790745af83a75e41c8c7aa",
+    "inputs": [
+      {
+        "path": "dataset_easy/statisticians/task1/task_folder/air_emissions_trends_methods_2002_2024_feb2025.pdf",
+        "sha256": "eb34a9d4b4db7cafab771576e1ab41d17f81b8ce2c13e0bbe1821dd7b8d207ef"
+      },
+      {
+        "path": "dataset_easy/statisticians/task1/task_folder/national_state_sector_caps_trends.xlsx",
+        "sha256": "3de5d2fe4d6daec23b1f070eb7c1b7bc7199e1da8011fea44b82bf224eb46c9d"
+      },
+      {
+        "path": "dataset_easy/statisticians/task1/task_folder/state_tier1_caps_trends.xlsx",
+        "sha256": "267026ca9a245354f82ac11aad42b7e7aa3b99829b0428fc7c7a6ec4b6328996"
+      }
+    ],
+    "evaluation": {
+      "kind": "rubric",
+      "path": "dataset_easy/statisticians/task1/RUBRICS.json",
+      "sha256": "9e0ddd465b4d219e09b8d93c2033cb3fa54afd187c36d2c8ca7c7c83cffdf8bf"
+    },
+    "cohorts": [
+      {
+        "cohort": "Gemini JobBench Easy",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ]
+  },
+  {
+    "benchmark": "JobBench",
+    "split": "easy",
+    "task_id": "statisticians__task2",
+    "occupation": "statisticians",
+    "source_revision": "d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+    "instruction_reference": "easy.parquet#prompt",
+    "instruction_utf8_sha256": "a77759a573f53131b75c34fec4d179a92a48fe516d1073a269f90fa77ff2f7f5",
+    "inputs": [
+      {
+        "path": "dataset_easy/statisticians/task2/task_folder/brfss_2019_state_diagnosed_diabetes_age_adjusted.csv",
+        "sha256": "64c089a051eb3734ce4f1f4889ad67edfc6855e53d7b010b1b64c2d97f67a2a8"
+      },
+      {
+        "path": "dataset_easy/statisticians/task2/task_folder/brfss_2019_state_insufficient_aerobic_activity_age_adjusted.csv",
+        "sha256": "a12327b3e4e8a1554212489a5f07946b90c109567434d0c3d8d261f048819384"
+      },
+      {
+        "path": "dataset_easy/statisticians/task2/task_folder/brfss_2019_state_obesity_age_adjusted.csv",
+        "sha256": "f0e330aee3471b41ea7ca8e9a5bc4a62163d11dde2f0908193e8c72b8d008fd6"
+      }
+    ],
+    "evaluation": {
+      "kind": "rubric",
+      "path": "dataset_easy/statisticians/task2/RUBRICS.json",
+      "sha256": "50736f0b79113330c1cd50d486483ae0c47a30ae81b9d7d8d78ce1c75e26f756"
+    },
+    "cohorts": [
+      {
+        "cohort": "Gemini JobBench Easy",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ]
+  },
+  {
+    "benchmark": "TerminalBench",
+    "split": "2.0",
+    "task_id": "bn-fit-modify",
+    "source_revision": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "instruction_reference": "bn-fit-modify/instruction.md",
+    "instruction_utf8_sha256": "70e8deb9571c7d51db813b9a2eee0838734a83be15080672fd73aeb3645445ba",
+    "inputs": [
+      {
+        "path": "bn-fit-modify/environment/Dockerfile",
+        "sha256": "562629475c53744ea02d91f3a1bf932589d0f3492cf29b1cbee9b6b8d01ca699"
+      }
+    ],
+    "evaluation": {
+      "kind": "official_verifier",
+      "path": "bn-fit-modify/tests/"
+    },
+    "cohorts": [
+      {
+        "cohort": "Sol core",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ],
+    "category": "scientific-computing"
+  },
+  {
+    "benchmark": "TerminalBench",
+    "split": "2.0",
+    "task_id": "cancel-async-tasks",
+    "source_revision": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "instruction_reference": "cancel-async-tasks/instruction.md",
+    "instruction_utf8_sha256": "02b773dc44893200b809058a4d04c4c9262720fcf82beaf3be643f90511bb6ee",
+    "inputs": [
+      {
+        "path": "cancel-async-tasks/environment/Dockerfile",
+        "sha256": "76021e1794d99240f0decaea82a574bc7a5c987845dfd6fa6bf54e5b2cdc752c"
+      }
+    ],
+    "evaluation": {
+      "kind": "official_verifier",
+      "path": "cancel-async-tasks/tests/"
+    },
+    "cohorts": [
+      {
+        "cohort": "Sol core",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      },
+      {
+        "cohort": "Sol exploratory",
+        "conditions": [
+          "enhanced",
+          "enhanced_length_matched",
+          "structured"
+        ]
+      }
+    ],
+    "category": "software-engineering"
+  },
+  {
+    "benchmark": "TerminalBench",
+    "split": "2.0",
+    "task_id": "chess-best-move",
+    "source_revision": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "instruction_reference": "chess-best-move/instruction.md",
+    "instruction_utf8_sha256": "6832de89a21074fa5a5d26efefe9df5dc3c39aac3365308f481cdb6b279b5088",
+    "inputs": [
+      {
+        "path": "chess-best-move/environment/Dockerfile",
+        "sha256": "f2afaa41c6ad76570435cec63bc32afcf2073e05b35d763cfbb53dfd6cb9d328"
+      },
+      {
+        "path": "chess-best-move/environment/make.py",
+        "sha256": "f03dd5505f36a20dbae1827e613e2aa23253c6cb6973c2a0583857c1ba2aef9e"
+      }
+    ],
+    "evaluation": {
+      "kind": "official_verifier",
+      "path": "chess-best-move/tests/"
+    },
+    "cohorts": [
+      {
+        "cohort": "Sol core",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ],
+    "category": "games"
+  },
+  {
+    "benchmark": "TerminalBench",
+    "split": "2.0",
+    "task_id": "cobol-modernization",
+    "source_revision": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "instruction_reference": "cobol-modernization/instruction.md",
+    "instruction_utf8_sha256": "54f576946f4503c39f798b5349c29e476f0049e5f27b13a268758fac4e3c1691",
+    "inputs": [
+      {
+        "path": "cobol-modernization/environment/data/ACCOUNTS.DAT",
+        "sha256": "46f63eb29442ebc6716bcd8a0c36f4367910f2783f6b84a307ed9a61ccd1046e"
+      },
+      {
+        "path": "cobol-modernization/environment/data/BOOKS.DAT",
+        "sha256": "db04da646207cd87f8e9c5b6f0b57d95953899f3eef22de1a81423f06ef4a9fd"
+      },
+      {
+        "path": "cobol-modernization/environment/data/TRANSACTIONS.DAT",
+        "sha256": "1fa4cc5420ded94d585c563e8196b85166ebbae2bb8924b20014717fb2fb9ee3"
+      },
+      {
+        "path": "cobol-modernization/environment/Dockerfile",
+        "sha256": "51d8e75f9cbbda202f40cf269c3f9b9b6be75c6007e4beb6f4dd14d90c5958ce"
+      },
+      {
+        "path": "cobol-modernization/environment/src/INPUT.DAT",
+        "sha256": "52fc984f0cf14af1495285d7efe02b9bae13159eea59255560ee938c4f78afee"
+      },
+      {
+        "path": "cobol-modernization/environment/src/program.cbl",
+        "sha256": "05fe3ef64dd8c16fbe61cf06a60653a3edcc6e6463651fae57c1ff01a146868e"
+      }
+    ],
+    "evaluation": {
+      "kind": "official_verifier",
+      "path": "cobol-modernization/tests/"
+    },
+    "cohorts": [
+      {
+        "cohort": "Sol core",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ],
+    "category": "software-engineering"
+  },
+  {
+    "benchmark": "TerminalBench",
+    "split": "2.0",
+    "task_id": "constraints-scheduling",
+    "source_revision": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "instruction_reference": "constraints-scheduling/instruction.md",
+    "instruction_utf8_sha256": "50bdb5c513966f1a960bbea83ee40b26a39585a11e076729fb7210a5cc0d79b3",
+    "inputs": [
+      {
+        "path": "constraints-scheduling/environment/Dockerfile",
+        "sha256": "5a82eaf5e852614a9ff7ad0943c995c0502f64bb3183e9f1abd91cbadc7c1e57"
+      },
+      {
+        "path": "constraints-scheduling/environment/inputs/alice_calendar.ics",
+        "sha256": "40c3f0311d6c8bf519922272020fbfd252dd2187cb108eea35671ac5920ba86a"
+      },
+      {
+        "path": "constraints-scheduling/environment/inputs/bob_calendar.ics",
+        "sha256": "264428c95595ef3ba55e173a032f6d2f527796d7ba3bd651924b3ef706e941d2"
+      },
+      {
+        "path": "constraints-scheduling/environment/inputs/carol_calendar.ics",
+        "sha256": "435afb634f1305bd006219eaf935eae3a8182fc9b678ce3111ae9f8d8f1d932c"
+      }
+    ],
+    "evaluation": {
+      "kind": "official_verifier",
+      "path": "constraints-scheduling/tests/"
+    },
+    "cohorts": [
+      {
+        "cohort": "Sol core",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      },
+      {
+        "cohort": "Sol exploratory",
+        "conditions": [
+          "enhanced",
+          "enhanced_length_matched",
+          "structured"
+        ]
+      }
+    ],
+    "category": "personal-assistant"
+  },
+  {
+    "benchmark": "TerminalBench",
+    "split": "2.0",
+    "task_id": "gcode-to-text",
+    "source_revision": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "instruction_reference": "gcode-to-text/instruction.md",
+    "instruction_utf8_sha256": "900bdc66b213426b2fc2bbf4a5f34805485a74c2d0363230cb584a0e03bb6937",
+    "inputs": [
+      {
+        "path": "gcode-to-text/environment/Dockerfile",
+        "sha256": "9631cd1b9e4cff7b434454cb140d9e944029a557ecbaa563d7008cfa55fcd56e"
+      },
+      {
+        "path": "gcode-to-text/environment/text.gcode.gz",
+        "sha256": "edc008516eb0c30cd2540649642c52f78894b99dc4f79547064e9ffbfbc0e55f"
+      }
+    ],
+    "evaluation": {
+      "kind": "official_verifier",
+      "path": "gcode-to-text/tests/"
+    },
+    "cohorts": [
+      {
+        "cohort": "Sol core",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      },
+      {
+        "cohort": "Sol exploratory",
+        "conditions": [
+          "enhanced",
+          "enhanced_length_matched",
+          "structured"
+        ]
+      }
+    ],
+    "category": "file-operations"
+  },
+  {
+    "benchmark": "TerminalBench",
+    "split": "2.0",
+    "task_id": "multi-source-data-merger",
+    "source_revision": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "instruction_reference": "multi-source-data-merger/instruction.md",
+    "instruction_utf8_sha256": "17363617bd1b2cd5ccd05b334cb431648eb51a3da62c238e5af578bbd8965f6c",
+    "inputs": [
+      {
+        "path": "multi-source-data-merger/environment/data/source_a/users.json",
+        "sha256": "b6de68bc77aad6cbe8f66a4cdc60b90fb6dfc37c405fd324cafbd0b09de56675"
+      },
+      {
+        "path": "multi-source-data-merger/environment/data/source_b/users.csv",
+        "sha256": "19c2aee836cbbd59394efdb16e5e9805ba309509e889115959c9aa67dd0c7125"
+      },
+      {
+        "path": "multi-source-data-merger/environment/data/source_c/users.parquet",
+        "sha256": "23d1ea51c4170bdba53febb885a0f495e28de525a52667347b2932136b9a72fe"
+      },
+      {
+        "path": "multi-source-data-merger/environment/Dockerfile",
+        "sha256": "8088ae3d535f5c61b2b0cbb85ab67d8203ec0b1923895536c9b6efd2727a37a6"
+      }
+    ],
+    "evaluation": {
+      "kind": "official_verifier",
+      "path": "multi-source-data-merger/tests/"
+    },
+    "cohorts": [
+      {
+        "cohort": "Sol core",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ],
+    "category": "data-processing"
+  },
+  {
+    "benchmark": "TerminalBench",
+    "split": "2.0",
+    "task_id": "raman-fitting",
+    "source_revision": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "instruction_reference": "raman-fitting/instruction.md",
+    "instruction_utf8_sha256": "d58a0b27a440f08131987ebe9302c719d695a9627c4fb875ae1d0263156ec0bf",
+    "inputs": [
+      {
+        "path": "raman-fitting/environment/Dockerfile",
+        "sha256": "8176820af73d6600d319755e061b5751166f646612557192506f88f974e878d5"
+      },
+      {
+        "path": "raman-fitting/environment/task-deps/graphene.dat",
+        "sha256": "cac96a29e73251e625cb2d17b5079250071b148e6792e0aa349632953dbfa094"
+      }
+    ],
+    "evaluation": {
+      "kind": "official_verifier",
+      "path": "raman-fitting/tests/"
+    },
+    "cohorts": [
+      {
+        "cohort": "Sol core",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      },
+      {
+        "cohort": "Sol exploratory",
+        "conditions": [
+          "enhanced",
+          "enhanced_length_matched",
+          "structured"
+        ]
+      }
+    ],
+    "category": "scientific-computing"
+  },
+  {
+    "benchmark": "TerminalBench",
+    "split": "2.0",
+    "task_id": "schemelike-metacircular-eval",
+    "source_revision": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "instruction_reference": "schemelike-metacircular-eval/instruction.md",
+    "instruction_utf8_sha256": "43beb48c7df686f6bc4b4fe2eb543a2e5a9836af8a0da1d943efca35b3d39d56",
+    "inputs": [
+      {
+        "path": "schemelike-metacircular-eval/environment/Dockerfile",
+        "sha256": "eaa50bfc6833d848fcb001cec5825c3e7cb962aba3d2b03e33da3d9e7170770e"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/interp.py",
+        "sha256": "6a5d6a37c56bdc827142ed3f5bcdbe2c3d9cc2334441af701b34d45ac0821355"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/01-factorial.scm",
+        "sha256": "4d7f63a26d051cafcc65f0ccbe027a03e1c0a96370857c513ce44ff83038fdbd"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/02-fibonacci.scm",
+        "sha256": "a487fb9f722a21b2c5820289f9635f3793489c7b843903066bc6dcc3c2eea97f"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/03-list-operations.scm",
+        "sha256": "62b8750c11b806644a46c53540ffab95ffb1afc5ba875c070db403bc66886f55"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/04-higher-order.scm",
+        "sha256": "70cfe987f1b9af364658d4f3fafb77633650b1494c69480d687ee983a9034bf0"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/05-simple-io.scm",
+        "sha256": "3b208b87fd363dc7ea443e56c8741e50815fbb0734d5611e9b9fa7f08b9e1dbd"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/06-interactive-io.scm",
+        "sha256": "ed3b978fdd95304ab7b42410a929b798a6ead59e277dbd4383258c8d86e1cd0b"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/08-progn-sequencing.scm",
+        "sha256": "f296690d8ecec51bf2166ee15e949010c84ea78b938c56712ac40ae10274f63f"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/09-mutual-recursion.scm",
+        "sha256": "43f8940231b7c00cbfb9fab047b8efd6ec4a88978e796117d2bd81dcc8571b1c"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/10-advanced-features.scm",
+        "sha256": "6c96fb8dbfab41722fde42854a10c5fbdcd4f86eed5c770abfbb7a29515f0ae5"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/accumulator_patterns.scm",
+        "sha256": "37bdee1eb7091252c3f1bd4f1a22d74a1aa95c1fbbbfdd68efcbe56f6926822e"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/binary_tree.scm",
+        "sha256": "29d4eb5d0ce09a6a387017841bb018eb0d3be04701e1a832036ef06d957af833"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/calculator.scm",
+        "sha256": "b2d7b3d1c03c4d04d4ffd79929df7b260231342b82e120583540d2ea73c19887"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/church_numerals.scm",
+        "sha256": "0195781c344e3861b9b9d913aff9a55e936a65979abcc6d573231cfd47914f7c"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/closures.scm",
+        "sha256": "e20c9bfec77ddf73271ffcc36358c4cd75621a253773c9bfa2458491bb28ae48"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/continuation_passing.scm",
+        "sha256": "33d23932d125162b46ec0aa0b5ded640f7f69d1db00bc5d3b3e9a1d0cc0c7acb"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/currying.scm",
+        "sha256": "e877b633df9ac5b34f2f9aa55ae77ba66d93b4d04318f958bacde4bcac4a6582"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/filter_operations.scm",
+        "sha256": "1516ac5386e59a1b90129cf71d038379f451229d9d5a7e156e4d848af5da0f69"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/fold_operations.scm",
+        "sha256": "4dc76c8ef78111548c58fa81d7f028cc09b1ac64bccc1762c86321f14b35d278"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/function_composition.scm",
+        "sha256": "2883d7537d83f83649fda876e67d98cbe110cef1ee691b2063b92a7d443f6c4b"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/lazy_evaluation.scm",
+        "sha256": "5f493e6650d04f1953d714ee18e5a98fb55e6a1736581b360c31de65d692e166"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/list_operations.scm",
+        "sha256": "3c2076b8dca675af7a97e6ea8108af69844681f1011424ef5cff6e1ce2014364"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/map_operations.scm",
+        "sha256": "b0fa251c3664e1d7344045e9c2de1de7b97af65f8b6f2e4dde6fc45769eab5e8"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/memoization.scm",
+        "sha256": "5c776a6bbe1907ed3b3fe2698a2d1575c74c42f4ca9b023012b26c4d91df1dba"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/mutual_recursion.scm",
+        "sha256": "0428d0300e78e5a62659fff899ddde7cb2daa138b7761b3ba69cda43dd5deb41"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/nested_defines.scm",
+        "sha256": "1418bb7950943dbd96cfb8f3a06000a54c0ccb31d1c0d508cd31bd2e6600b634"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/oeis_sequences.scm",
+        "sha256": "006622c748b5e02490d887e3cb088329326db1c1a0c530293b522bdbfddff7e1"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/oeis_sequences2.scm",
+        "sha256": "18ef3f840b832183136c6503235e1cce86eed19b3e2390429f959132a2a7b972"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/oeis_sequences3.scm",
+        "sha256": "02a46793bb627e51227963e451ed87d48f7137460fdaf4fc918c54e0546d408a"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/README.md",
+        "sha256": "cb265141b1ccdb0f1252a9cd14fb39ad52436b7b46269fe582f6b3945ca12a52"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/recursive_structures.scm",
+        "sha256": "4bca323b379b3b8356d4fc3e3e8c494639bdd6c4de7cbb1032a64490b87a5cbd"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/test_read.scm",
+        "sha256": "3c0acc982de52a457c7d673024cd2c6d1b6f48d6e01d76ac7d4383c682cd3197"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/variadic_functions.scm",
+        "sha256": "6359517e1765ddd68a8915480fe14e48dfbce3f703d0112a442ee71a0bff048c"
+      },
+      {
+        "path": "schemelike-metacircular-eval/environment/tests/test/y_combinator.scm",
+        "sha256": "1e197a231f46a01d5f4a408f598333a2a887bb602f191f44301eb3a55d85779c"
+      }
+    ],
+    "evaluation": {
+      "kind": "official_verifier",
+      "path": "schemelike-metacircular-eval/tests/"
+    },
+    "cohorts": [
+      {
+        "cohort": "Sol core",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      }
+    ],
+    "category": "software-engineering"
+  },
+  {
+    "benchmark": "TerminalBench",
+    "split": "2.0",
+    "task_id": "sparql-university",
+    "source_revision": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+    "instruction_reference": "sparql-university/instruction.md",
+    "instruction_utf8_sha256": "4db16d897c8eea7be64eeb30fdf071473c0a1b27e4010857130065b98bb35c32",
+    "inputs": [
+      {
+        "path": "sparql-university/environment/Dockerfile",
+        "sha256": "6276749af347a3e7604d94a97229fe04dfcffc5b415565b2e9bdd84e69fd3781"
+      },
+      {
+        "path": "sparql-university/environment/university_graph.ttl",
+        "sha256": "0b0b1f2c0ee7ea7ddc9382f94ff8181996ffa7be60a1651111c1f57b49e09a85"
+      }
+    ],
+    "evaluation": {
+      "kind": "official_verifier",
+      "path": "sparql-university/tests/"
+    },
+    "cohorts": [
+      {
+        "cohort": "Sol core",
+        "conditions": [
+          "length_matched",
+          "persona",
+          "raw",
+          "structured"
+        ]
+      },
+      {
+        "cohort": "Sol exploratory",
+        "conditions": [
+          "enhanced",
+          "enhanced_length_matched",
+          "structured"
+        ]
+      }
+    ],
+    "category": "data-querying"
+  }
+]

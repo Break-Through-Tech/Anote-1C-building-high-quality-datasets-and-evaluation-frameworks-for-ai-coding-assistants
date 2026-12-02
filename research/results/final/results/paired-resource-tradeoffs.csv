@@ -1,0 +1,101 @@
+cohort,task,condition,comparator,completion_delta,weighted_delta,lower_tokens_and_no_lower_quality,comparator_lower_tokens_and_no_lower_quality,requests_delta,actions_delta,input_tokens_delta,initial_input_tokens_delta,subsequent_input_tokens_delta,input_above_repeating_initial_delta,output_including_reasoning_delta,reasoning_tokens_delta,active_seconds_delta,settled_microdollars_delta
+Easy 15,civil_engineers__task1,structured,raw,0,0.024305555555555552,False,False,7,7,71335,79,71256,65403,105,0,66.8217971999984,0
+Easy 15,computer_user_support_specialists__task1,structured,raw,0,0.07111111111111124,True,False,-4,-4,-6447,79,-6526,-4028,120,0,-8.573523699997168,0
+Easy 15,customer_service_representatives__task2,structured,raw,0,0.03521126760563387,True,False,1,1,-1511,79,-1590,-3038,88,0,-5.796982699990622,0
+Easy 15,data_entry_keyers__task2,structured,raw,0,-0.04963369963369957,False,False,-8,-8,-73871,79,-73950,-67415,-1630,0,-45.62435239999468,0
+Easy 15,mechanical_engineers__task1,structured,raw,0,-0.0641891891891892,False,True,8,8,82376,79,82297,73235,1858,0,79.59459070000594,0
+Easy 15,mechanical_engineers__task2,structured,raw,0,-0.0854700854700855,False,False,-3,-3,-35907,79,-35986,-34108,-436,0,-28.759259899998142,0
+Easy 15,mechanical_engineers__task3,structured,raw,0,-0.07657657657657646,False,False,-2,-2,-26600,79,-26679,-25849,-1644,0,-22.271905600005994,0
+Easy 15,online_merchants__task1,structured,raw,0,0.04166666666666663,True,False,-1,-1,-2073,79,-2152,-1954,164,0,-28.923400100000435,0
+Easy 15,online_merchants__task2,structured,raw,0,0.11483622350674383,False,False,6,6,17929,79,17850,11656,582,0,58.30740839999635,0
+Easy 15,online_merchants__task3,structured,raw,0,0.00803212851405627,False,False,-1,-1,14108,79,14029,13843,657,0,2.8732973000005586,0
+Easy 15,personal_financial_advisors__task1,structured,raw,0,-0.07619047619047625,False,False,-3,-3,-12141,79,-12220,-9871,-682,0,-6.115373400003591,0
+Easy 15,reporters_and_correspondents__task1,structured,raw,0,0.0,True,False,-5,-5,-11158,79,-11237,-8124,-798,0,-29.86773240000184,0
+Easy 15,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,raw,0,0.13698630136986295,True,False,-5,-5,-29750,79,-29829,-27327,-375,0,-19.693642800004454,0
+Easy 15,statisticians__task1,structured,raw,-1,-0.32863849765258213,False,True,14,14,200475,79,200396,185961,2644,0,195.8457866000026,0
+Easy 15,statisticians__task2,structured,raw,0,0.05633802816901412,False,False,-1,0,51498,79,51419,49049,-2899,0,30.17913640000188,0
+Easy 15 matched four conditions,civil_engineers__task1,structured,raw,0,0.024305555555555552,False,False,7,7,71335,79,71256,65403,105,0,66.8217971999984,0
+Easy 15 matched four conditions,civil_engineers__task1,structured,persona,0,-0.025000000000444444,False,True,12,12,101369,72,101297,92321,492,0,104.03231580000283,0
+Easy 15 matched four conditions,civil_engineers__task1,structured,length_matched,0,-0.025000000000444444,False,True,12,12,96786,0,96786,88242,641,0,96.06946150000294,0
+Easy 15 matched four conditions,computer_user_support_specialists__task1,structured,raw,0,0.07111111111111124,True,False,-4,-4,-6447,79,-6526,-4028,120,0,-8.573523699997168,0
+Easy 15 matched four conditions,computer_user_support_specialists__task1,structured,persona,0,0.07555555555600002,True,False,-6,-6,-9016,72,-9088,-5020,-761,0,-54.50460790000943,0
+Easy 15 matched four conditions,computer_user_support_specialists__task1,structured,length_matched,0,0.20888888888900004,True,False,-3,-3,-1839,0,-1839,627,-206,0,-5.792191300010018,0
+Easy 15 matched four conditions,customer_service_representatives__task2,structured,raw,0,0.03521126760563387,True,False,1,1,-1511,79,-1590,-3038,88,0,-5.796982699990622,0
+Easy 15 matched four conditions,customer_service_representatives__task2,structured,persona,0,0.10798122065752586,False,False,1,1,9483,72,9411,8005,289,0,-9.83505919999152,0
+Easy 15 matched four conditions,customer_service_representatives__task2,structured,length_matched,0,0.10798122065752586,True,False,-3,-3,-19657,0,-19657,-16735,184,0,-11.095322299996042,0
+Easy 15 matched four conditions,data_entry_keyers__task2,structured,raw,0,-0.04963369963369957,False,False,-8,-8,-73871,79,-73950,-67415,-1630,0,-45.62435239999468,0
+Easy 15 matched four conditions,data_entry_keyers__task2,structured,persona,0,-0.19807692307692293,False,False,-2,-2,-4867,72,-4939,-3657,-773,0,6.255605100006505,0
+Easy 15 matched four conditions,data_entry_keyers__task2,structured,length_matched,0,-0.0923076923076922,False,False,-6,-6,-39134,0,-39134,-33344,-724,0,-16.604364999991958,0
+Easy 15 matched four conditions,mechanical_engineers__task1,structured,raw,0,-0.0641891891891892,False,True,8,8,82376,79,82297,73235,1858,0,79.59459070000594,0
+Easy 15 matched four conditions,mechanical_engineers__task1,structured,persona,0,-0.11148648648621623,False,True,5,5,63986,72,63914,57808,1002,0,64.31878350001352,0
+Easy 15 matched four conditions,mechanical_engineers__task1,structured,length_matched,0,-0.23648648648621617,False,True,7,7,76889,0,76889,69651,-148,0,75.2454859999998,0
+Easy 15 matched four conditions,mechanical_engineers__task2,structured,raw,0,-0.0854700854700855,False,False,-3,-3,-35907,79,-35986,-34108,-436,0,-28.759259899998142,0
+Easy 15 matched four conditions,mechanical_engineers__task2,structured,persona,0,0.3942307692309487,True,False,-11,-11,-176380,72,-176452,-166877,630,0,-148.2072016999955,0
+Easy 15 matched four conditions,mechanical_engineers__task2,structured,length_matched,0,-0.08119658119705131,False,False,-11,-11,-82192,0,-82192,-70961,-2130,0,-75.99216190000152,0
+Easy 15 matched four conditions,mechanical_engineers__task3,structured,raw,0,-0.07657657657657646,False,False,-2,-2,-26600,79,-26679,-25849,-1644,0,-22.271905600005994,0
+Easy 15 matched four conditions,mechanical_engineers__task3,structured,persona,0,0.11824324324364865,False,False,-1,-1,1833,72,1761,1793,18,0,-0.6937316000112332,0
+Easy 15 matched four conditions,mechanical_engineers__task3,structured,length_matched,0,0.06418918918964867,False,False,3,3,10005,0,10005,7101,-1099,0,12.43443739999202,0
+Easy 15 matched four conditions,online_merchants__task1,structured,raw,0,0.04166666666666663,True,False,-1,-1,-2073,79,-2152,-1954,164,0,-28.923400100000435,0
+Easy 15 matched four conditions,online_merchants__task1,structured,persona,0,0.06770833333333326,True,False,-2,-2,-5588,72,-5660,-4734,153,0,-17.56700329999876,0
+Easy 15 matched four conditions,online_merchants__task1,structured,length_matched,0,-0.11458333333366677,False,False,-3,-3,-7720,0,-7720,-5467,-411,0,-14.212647400003334,0
+Easy 15 matched four conditions,online_merchants__task2,structured,raw,0,0.11483622350674383,False,False,6,6,17929,79,17850,11656,582,0,58.30740839999635,0
+Easy 15 matched four conditions,online_merchants__task2,structured,persona,0,0.18497109826589597,False,False,9,9,32187,72,32115,23691,516,0,82.0812078999952,0
+Easy 15 matched four conditions,online_merchants__task2,structured,length_matched,0,0.0753371868978806,False,False,10,10,26184,0,26184,17704,435,0,74.87527950000367,0
+Easy 15 matched four conditions,online_merchants__task3,structured,raw,0,0.00803212851405627,False,False,-1,-1,14108,79,14029,13843,657,0,2.8732973000005586,0
+Easy 15 matched four conditions,online_merchants__task3,structured,persona,0,-0.010040160642421692,False,False,-19,-19,-141447,72,-141519,-126343,-4697,0,-160.39270929999475,0
+Easy 15 matched four conditions,online_merchants__task3,structured,length_matched,0,-0.042168674698421726,False,True,2,2,12321,0,12321,10481,-348,0,18.865543500010972,0
+Easy 15 matched four conditions,personal_financial_advisors__task1,structured,raw,0,-0.07619047619047625,False,False,-3,-3,-12141,79,-12220,-9871,-682,0,-6.115373400003591,0
+Easy 15 matched four conditions,personal_financial_advisors__task1,structured,persona,0,-0.03333333333333344,False,False,-2,-2,-10665,72,-10737,-9215,-747,0,-1.46452610000415,0
+Easy 15 matched four conditions,personal_financial_advisors__task1,structured,length_matched,0,-0.080952380952381,False,False,-3,-3,-13077,0,-13077,-10254,-646,0,-7.362113900002441,0
+Easy 15 matched four conditions,reporters_and_correspondents__task1,structured,raw,0,0.0,True,False,-5,-5,-11158,79,-11237,-8124,-798,0,-29.86773240000184,0
+Easy 15 matched four conditions,reporters_and_correspondents__task1,structured,persona,0,-0.03125,False,True,1,1,3088,72,3016,1684,-170,0,8.024364500000956,0
+Easy 15 matched four conditions,reporters_and_correspondents__task1,structured,length_matched,0,0.17708333333333326,True,False,-10,-10,-64664,0,-64664,-56384,-1837,0,-76.81791250000242,0
+Easy 15 matched four conditions,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,raw,0,0.13698630136986295,True,False,-5,-5,-29750,79,-29829,-27327,-375,0,-19.693642800004454,0
+Easy 15 matched four conditions,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,persona,1,0.4801369863013698,True,False,-22,-22,-217357,72,-217429,-201581,-6956,0,-272.4384004999956,0
+Easy 15 matched four conditions,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,length_matched,1,0.4801369863013698,True,False,-22,-22,-320665,0,-320665,-302009,-4611,0,-374.7293462999878,0
+Easy 15 matched four conditions,statisticians__task1,structured,raw,-1,-0.32863849765258213,False,True,14,14,200475,79,200396,185961,2644,0,195.8457866000026,0
+Easy 15 matched four conditions,statisticians__task1,structured,persona,0,-0.11971830985944129,False,True,0,0,57183,72,57111,54303,-1807,0,50.366837546549505,0
+Easy 15 matched four conditions,statisticians__task1,structured,length_matched,0,0.05633802816855871,False,False,-1,0,45284,0,45284,45284,14911,0,28.778777500003343,0
+Easy 15 matched four conditions,statisticians__task2,structured,raw,0,0.05633802816901412,False,False,-1,0,51498,79,51419,49049,-2899,0,30.17913640000188,0
+Easy 15 matched four conditions,statisticians__task2,structured,persona,1,0.15140845070422537,False,False,-9,-9,37042,72,36970,42145,4072,0,32.31210750000173,0
+Easy 15 matched four conditions,statisticians__task2,structured,length_matched,0,-0.08098591549295775,False,True,14,14,260296,0,260296,247878,5240,0,259.4487960000042,0
+Sol core,bn-fit-modify,structured,raw,0,,False,True,1,1,6504,75,6429,5287,40,0,0.5350000000000001,16641
+Sol core,bn-fit-modify,structured,persona,0,,False,True,2,2,8742,69,8673,6944,119,0,-0.15399999999999991,23317
+Sol core,bn-fit-modify,structured,length_matched,0,,False,True,3,3,8481,0,8481,6405,-586,0,-5.611999999999998,15273
+Sol core,cancel-async-tasks,structured,raw,0,,True,False,-2,-2,-2456,75,-2531,-1912,-39,23,-2.461000000000002,-6488
+Sol core,cancel-async-tasks,structured,persona,0,,False,True,0,0,245,69,176,-31,3,-5,-1.9780000000000015,550
+Sol core,cancel-async-tasks,structured,length_matched,0,,True,False,-3,-3,-5115,0,-5115,-3624,-77,-2,-6.211000000000002,-12861
+Sol core,chess-best-move,structured,raw,1,,True,False,-6,-6,-7764,75,-7839,-6894,-529,-170,-21.558,-23997
+Sol core,chess-best-move,structured,persona,0,,False,True,9,9,22508,69,22439,17882,1278,45,17.215,68342
+Sol core,chess-best-move,structured,length_matched,0,,False,True,8,8,16083,0,16083,12523,1160,9,16.637999999999998,51232
+Sol core,cobol-modernization,structured,raw,-1,,False,False,0,0,-3406,75,-3481,-5806,-3074,48,-48.34899999999999,-39293
+Sol core,cobol-modernization,structured,persona,-1,,False,False,0,0,-1083,69,-1152,-3291,-587,48,-4.168999999999997,-8616
+Sol core,cobol-modernization,structured,length_matched,0,,True,False,0,0,1126,0,1126,1126,-3119,30,-70.74000000000001,-28375
+Sol core,constraints-scheduling,structured,raw,0,,False,True,1,1,2139,75,2064,813,437,0,4.346999999999998,9616
+Sol core,constraints-scheduling,structured,persona,0,,False,True,1,1,3237,69,3168,1941,95,0,0.7709999999999972,8946
+Sol core,constraints-scheduling,structured,length_matched,0,,True,False,-3,-3,-9937,0,-9937,-7084,-36,0,-4.856000000000002,-25014
+Sol core,gcode-to-text,structured,raw,1,,False,False,-2,-2,-36,75,-111,-151,293,-21,0.7379999999999995,2503
+Sol core,gcode-to-text,structured,persona,0,,False,True,-2,-2,4306,69,4237,4269,-363,0,-10.326,7372
+Sol core,gcode-to-text,structured,length_matched,1,,True,False,-13,-13,-22243,0,-22243,-16653,-1021,-27,-38.405,-65314
+Sol core,multi-source-data-merger,structured,raw,0,,False,True,0,0,834,75,759,609,75,0,1.136000000000001,2798
+Sol core,multi-source-data-merger,structured,persona,0,,False,True,0,0,5,69,-64,-202,46,0,-1.9420000000000002,438
+Sol core,multi-source-data-merger,structured,length_matched,0,,True,False,-1,-1,-1711,0,-1711,-879,-36,0,-4.866,-4575
+Sol core,raman-fitting,structured,raw,0,,True,False,-3,-3,-14563,75,-14638,-13783,-137,-200,-8.893999999999998,-37625
+Sol core,raman-fitting,structured,persona,0,,False,True,2,2,3151,69,3082,1667,311,-74,2.6209999999999987,11062
+Sol core,raman-fitting,structured,length_matched,0,,True,False,-1,-1,-6303,0,-6303,-5768,-39,49,-6.477,-16256
+Sol core,schemelike-metacircular-eval,structured,raw,0,,False,True,0,0,830,75,755,-1570,3,0,1.1820000000000022,2064
+Sol core,schemelike-metacircular-eval,structured,persona,0,,False,True,0,0,1888,69,1819,-320,92,0,-8.336999999999996,5603
+Sol core,schemelike-metacircular-eval,structured,length_matched,0,,False,True,0,0,3072,0,3072,3072,119,0,-12.302999999999997,8868
+Sol core,sparql-university,structured,raw,-1,,False,True,3,3,4315,75,4240,760,-295,0,-1.046999999999997,7613
+Sol core,sparql-university,structured,persona,-1,,False,True,16,16,32056,69,31987,20944,230,0,16.004,81404
+Sol core,sparql-university,structured,length_matched,-1,,False,True,3,3,812,0,812,-1168,-216,0,-5.893999999999998,-318
+Sol exploratory,cancel-async-tasks,enhanced,structured,0,,True,False,-1,-1,-553,153,-706,-668,122,33,-0.07000000000000028,151
+Sol exploratory,cancel-async-tasks,enhanced,enhanced_length_matched,0,,True,False,-2,-2,-3059,0,-3059,-1759,57,33,-2.4400000000000013,-6949
+Sol exploratory,constraints-scheduling,enhanced,structured,0,,True,False,-1,-1,-2092,153,-2245,-1906,179,25,-1.6999999999999993,-3455
+Sol exploratory,constraints-scheduling,enhanced,enhanced_length_matched,0,,True,False,-5,-5,-16377,0,-16377,-10857,122,35,-5.231999999999999,-39409
+Sol exploratory,gcode-to-text,enhanced,structured,0,,False,True,12,12,33724,153,33571,24892,700,-11,28.517000000000003,91096
+Sol exploratory,gcode-to-text,enhanced,enhanced_length_matched,0,,False,True,0,0,6386,0,6386,6386,387,0,14.716999999999999,20207
+Sol exploratory,raman-fitting,enhanced,structured,0,,True,False,-1,-1,-2770,153,-2923,-3306,-57,-106,-4.393000000000001,-7506
+Sol exploratory,raman-fitting,enhanced,enhanced_length_matched,0,,True,False,-2,-2,-3686,0,-3686,-2310,52,-29,-3.7950000000000017,-7761
+Sol exploratory,sparql-university,enhanced,structured,0,,False,True,0,0,3467,153,3314,-205,-10,0,-2.4109999999999943,8491
+Sol exploratory,sparql-university,enhanced,enhanced_length_matched,0,,False,True,0,0,1068,0,1068,1068,14,0,-2.3659999999999997,2811

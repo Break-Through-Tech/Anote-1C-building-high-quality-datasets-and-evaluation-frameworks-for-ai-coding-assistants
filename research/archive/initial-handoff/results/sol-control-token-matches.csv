@@ -1,0 +1,8 @@
+task,model,initial_input_tokens,token_count_calls,actions,input_cap,output_cap,timeout_seconds,revision,condition_order,length_trial_present
+cancel-async-tasks,gpt-6.2-sol,497,8,24,12000,3000,900,69671fbaac6d67a7ef0dfec016cc38a64ef7a77c,persona/length_matched,True
+chess-best-move,gpt-6.2-sol,445,8,24,12000,3000,900,69671fbaac6d67a7ef0dfec016cc38a64ef7a77c,persona/length_matched,False
+cobol-modernization,gpt-6.2-sol,687,8,32,12000,3000,900,69671fbaac6d67a7ef0dfec016cc38a64ef7a77c,persona/length_matched,True
+constraints-scheduling,gpt-6.2-sol,951,8,24,12000,3000,1200,69671fbaac6d67a7ef0dfec016cc38a64ef7a77c,persona/length_matched,True
+multi-source-data-merger,gpt-6.2-sol,832,8,24,12000,3000,900,69671fbaac6d67a7ef0dfec016cc38a64ef7a77c,length_matched/persona,True
+raman-fitting,gpt-6.2-sol,535,8,24,12000,3000,900,69671fbaac6d67a7ef0dfec016cc38a64ef7a77c,length_matched/persona,True
+schemelike-metacircular-eval,gpt-6.2-sol,661,8,32,12000,3000,1200,69671fbaac6d67a7ef0dfec016cc38a64ef7a77c,length_matched/persona,True

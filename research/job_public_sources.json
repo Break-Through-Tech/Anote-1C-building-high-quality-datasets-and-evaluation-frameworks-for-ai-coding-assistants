@@ -1,0 +1,216 @@
+{
+  "online_merchants__task2": {
+    "customer_reviews.csv": {
+      "url": "https://raw.githubusercontent.com/AFAgarap/ecommerce-reviews-analysis/master/Womens%20Clothing%20E-Commerce%20Reviews.csv",
+      "sha256": "bd93cc515747ad1f87b8bc863c9e40da758509e6db6506a96d06976e61e36ee0",
+      "bytes": 8483448
+    },
+    "website_traffic_data.csv": {
+      "url": "https://raw.githubusercontent.com/wyfok/Online_Shoppers_Purchasing_Intention_Dataset_Data_Set/master/online_shoppers_intention.csv",
+      "sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+      "bytes": 1072063
+    }
+  },
+  "mechanical_engineering_technicians__task2": {
+    "europump_vibration_guidelines.pdf": {
+      "url": "https://www.europump.net/files/Publications/Guides/Guidelines%200n%20Pump%20Vibration%20First%20edition%20Final%20July%202013.pdf",
+      "sha256": "8408b01270380a494d0ce484a41229676990ef7b1398c220cc892f359ee83415",
+      "bytes": 707366
+    }
+  },
+  "training_and_development_specialists__task2": {
+    "kirkpatrick_evaluation_forms.pdf": {
+      "url": "https://www.kirkpatrickpartners.com/wp-content/uploads/2024/04/evaluation-form-samples.pdf",
+      "sha256": "d0930899692b1702bec5b4c5c2e542b383a22288b99ee19f543c674283d9ab43",
+      "bytes": 1124356
+    },
+    "onboarding_feedback_form.xlsx": {
+      "url": "https://www.smartsheet.com/sites/default/files/IC-Strategic-HR-Onboarding-Feedback-Form.xlsx",
+      "sha256": "70c95d0adb178fefcda700f65654586551b5f5ca15e682d58c3a2a9140b4bf5c",
+      "bytes": 559285
+    }
+  },
+  "sales_representatives_wholesale_and_manufacturing_technical_and_scientific_products__task1": {
+    "Rosemount_625IR_Fixed_Gas_Detector_DataSheet.pdf": {
+      "url": "https://www.emerson.com/documents/automation/product-data-sheet-rosemount-625ir-fixed-gas-detector-en-10074402.pdf",
+      "sha256": "db171412e25714686aa7d558fe1f96ebfa99f7d5a32cbc188e56f56c2466d222",
+      "bytes": 2472442
+    },
+    "Gas_Detection_Design_Standards.pdf": {
+      "url": "https://www.klmtechgroup.com/PDF/ess/PROJECT_STANDARDS_AND_SPECIFICATIONS_gas_detection_systems_Rev01.pdf",
+      "sha256": "4d8249f2620fe7aabe6838c8f504f83ec2a500af99e52b4f05c6fb0c0ecc856f",
+      "bytes": 35031
+    }
+  },
+  "mechanical_engineers__task1": {
+    "External_Pressure_Calculations.pdf": {
+      "url": "https://www.pveng.com/wp-content/uploads/2016/06/External-Pressure-Calculations.pdf",
+      "sha256": "212288a7c3c4a1d2e9becfd7d642fa3c7788b8e7ff54575bbf7eed6e6183344f",
+      "bytes": 1053636
+    },
+    "A516_Grade70_Datasheet.pdf": {
+      "url": "https://macsteel.co.za/wp-content/uploads/2022/12/A516Grade70-data-sheet-2021.pdf",
+      "sha256": "0498af03001f2c26cc7fc6347ff48812b793aaba09c1521985c9940853e28ad2",
+      "bytes": 58012
+    }
+  },
+  "computer_and_information_research_scientists__task1": {
+    "gpu_clusters.csv": {
+      "url": "https://epoch.ai/data/gpu_clusters.csv",
+      "sha256": "4cfab6db793cb4d39868812797756a712d01f8b337ee35341e53fe3c826c650f",
+      "bytes": 304311
+    }
+  },
+  "reporters_and_correspondents__task1": {
+    "CDC_2017_2022_Blood_Lead_National_Data.xlsx": {
+      "url": "https://www.cdc.gov/lead-prevention/media/files/2025/08/2017-2022-cbls-national-data-508-1.xlsx",
+      "sha256": "263e4215a11358b6df0d92c3469a7181a1022915214dabf2f61c2963eff445da",
+      "bytes": 51790
+    },
+    "EPA_LCRI_General_Public_Factsheet.pdf": {
+      "url": "https://www.epa.gov/system/files/documents/2024-10/final_lcri_fact-sheet_general_public.pdf",
+      "sha256": "7299ce352fe83fc63b852e309df335e2580eddab12ef7309100a111af3fcb35c",
+      "bytes": 167806
+    }
+  },
+  "computer_user_support_specialists__task2": {
+    "Windows10_EOL_Migration_Plan.pdf": {
+      "url": "https://retail-assist.com/wp-content/uploads/2025/05/Windows-10-EOL-Guide-5-Step-Migration-Plan-to-Windows-11.pdf",
+      "sha256": "36e532b8368e0f49c96b008d7bf72f0d5ad535e630e6bc1dc8a545c1a6414ec0",
+      "bytes": 818932
+    }
+  },
+  "supply_chain_managers__task2": {
+    "inventory.csv": {
+      "url": "https://raw.githubusercontent.com/Prasun678/Supply-Chain_Analytics_for_Businesss_Optimization/main/inventory.csv",
+      "sha256": "e5e0cd9baf9545448ec589bfb193e2f32ae940a2a35d2e64795439ed798cf3e1",
+      "bytes": 216623
+    },
+    "fulfillment.csv": {
+      "url": "https://raw.githubusercontent.com/Prasun678/Supply-Chain_Analytics_for_Businesss_Optimization/main/fulfillment.csv",
+      "sha256": "43e2e2a461512cc79ad5c1003be963f6d15f8a2507fe9b50c7f45ecffe242e1a",
+      "bytes": 4435
+    }
+  },
+  "lawyers__task1": {
+    "hignell_stark_v_new_orleans_5thcir_2022.pdf": {
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/21/21-30643-CV0.pdf",
+      "sha256": "941655e581116bc3618e107431e09ce0f5cba71471d18f7646dbe1b314f56a65",
+      "bytes": 229672
+    },
+    "penn_central_takings_test.pdf": {
+      "url": "https://pennstatelawreview.org/118/3/3%20-%20Eagle%20(final)%20(PS%20version).pdf",
+      "sha256": "6924b0914461cb9d3027febc681a593b3d6fadee83fbd87b6db8883d71d99831",
+      "bytes": 522897
+    }
+  },
+  "computer_and_information_systems_managers__task1": {
+    "aws-instances.csv": {
+      "url": "https://raw.githubusercontent.com/cloud-carbon-footprint/cloud-carbon-coefficients/main/data/aws-instances.csv",
+      "sha256": "ca11dd2b62cf45164b32674a851038669c68ca8cbc7d66c7e72777412cff6a0b",
+      "bytes": 160141
+    },
+    "NIST_CSF.csv": {
+      "url": "https://raw.githubusercontent.com/simplerisk/import-content/master/Risk%20Assessments/NIST%20Cybersecurity%20Framework%20(CSF)/NIST_CSF.csv",
+      "sha256": "635061ee689a50c5b4805068747a56cae7b41719bed3e19a0eaca1bcf73c7c69",
+      "bytes": 71691
+    }
+  },
+  "medical_and_health_services_managers__task2": {
+    "CA_Hospital_Quarterly_2025Q1.xlsx": {
+      "url": "https://data.chhs.ca.gov/dataset/4f757519-b1a4-49f8-9dfa-b4d95e20f8ed/resource/41df82b8-3972-432c-b9d4-d385bda59592/download/2025_r4_q1.xlsx",
+      "sha256": "f7511ce67e2b99a3fb4cca7035543a17ee3b252fe2262933dd006f263c6c1c78",
+      "bytes": 444082
+    }
+  },
+  "medical_secretaries__task1": {
+    "codes.csv": {
+      "url": "https://raw.githubusercontent.com/k4m1113/ICD-10-CSV/master/codes.csv",
+      "sha256": "f0259b9fdbe7bdea3de57801736e1188102be708cfdfcae051dcf4f4650be21a",
+      "bytes": 14652143
+    },
+    "HIPAA_Authorization_Release_Form.pdf": {
+      "url": "https://www.pacortho.org/pdfs/medical-records-release-form.pdf",
+      "sha256": "d80f37da06a96725d27f1e5ac708b0a31fb51fb0e134dd6f66064f824442e301",
+      "bytes": 19231
+    }
+  },
+  "management_analysts__task1": {
+    "FRED_MCUMFN_2024_H1.csv": {
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=MCUMFN&cosd=2024-01-01&coed=2024-06-30&vintage_date=2026-03-31",
+      "sha256": "f2b031ee6230f964c4a3fbfb8cdfd4481345746dec2781c91d698e8312bf42f6",
+      "bytes": 147
+    }
+  },
+  "customer_service_representatives__task1": {
+    "EIA_Residential_Avg_Monthly_Bill.xlsx": {
+      "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx",
+      "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+      "bytes": 14737
+    },
+    "EIA_Residential_Avg_Price_By_State.xlsx": {
+      "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_4.xlsx",
+      "sha256": "e5a6964b5100890fe67a1d7ced25ec069c89e218853b8ec17ca7b6933902fbc9",
+      "bytes": 15262
+    }
+  },
+  "online_merchants__task1": {
+    "customer_reviews.csv": {
+      "url": "https://raw.githubusercontent.com/AFAgarap/ecommerce-reviews-analysis/master/Womens%20Clothing%20E-Commerce%20Reviews.csv",
+      "sha256": "bd93cc515747ad1f87b8bc863c9e40da758509e6db6506a96d06976e61e36ee0",
+      "bytes": 8483448
+    },
+    "shopify_apparel_products.csv": {
+      "url": "https://raw.githubusercontent.com/shopifypartners/product-csvs/master/apparel.csv",
+      "sha256": "90291acf9147ab2eeccb7ead518bb5b3dd8900f7285b8cea918403e732c451b3",
+      "bytes": 7515
+    }
+  },
+  "bookkeeping_accounting_and_auditing_clerks__task2": {
+    "IRS_Schedule_C_Form_2024.pdf": {
+      "url": "https://www.irs.gov/pub/irs-prior/f1040sc--2024.pdf",
+      "sha256": "f56bfd48f3604fc015b7ea22a70c6c36535a723ba84a2b9a961bc9838d070ce6",
+      "bytes": 122304
+    }
+  },
+  "technical_writers__task1": {
+    "swagger_markdown_api_docs_example.md": {
+      "url": "https://gist.githubusercontent.com/azagniotov/a4b16faf0febd12efbc6c3d7370383a6/raw",
+      "sha256": "179be28542cd8bb8b3b0ef5cca1037fa4dd726b26f7146cf037ca8326bc64b78",
+      "bytes": 15976
+    }
+  },
+  "civil_engineers__task1": {
+    "WSDOT_Bid_Tabulation_24Z011.pdf": {
+      "url": "https://wsdot.wa.gov/sites/default/files/2024-04/Contracts-bidtabulation%2024Z011.pdf",
+      "sha256": "6cf54199f536328fd4657a82a698c3f498342133fe1c8d0b3b7944c775b9152c",
+      "bytes": 83261
+    }
+  },
+  "producers__task1": {
+    "UCF_Stage_Management_Handbook.pdf": {
+      "url": "https://cah.ucf.edu/performingarts/wp-content/uploads/sites/46/2024/08/Stage-Management-Handbook.pdf",
+      "sha256": "833a600a02b4aa074bdc2844f4d542ac4151df7c55e13c61d86cdea2d65284f3",
+      "bytes": 1032268
+    }
+  },
+  "mechanical_engineering_technicians__task1": {
+    "degelman_cylinder_repair_guide.pdf": {
+      "url": "https://degelman.com/pub/resources/manuals/cylinders/cylinder-repair/143367-Hyd-Cylinder-Repair-Guide.pdf",
+      "sha256": "03ccbb9a21b22bb2f03ec46233eabcef439477c3fd0615152c2dea3e4e802543",
+      "bytes": 184464
+    }
+  },
+  "sales_representatives_wholesale_and_manufacturing_technical_and_scientific_products__task2": {
+    "Sensepoint_XCD_Spec_Sheet.pdf": {
+      "url": "https://www.honeywellanalytics.com/~/media/honeywell-analytics/products/sensepoint-xcd/documents/english/ss01082_sensepoint-xcd_spec-sheet_1_9_15.pdf",
+      "sha256": "88b98048680f27f1df38a83ba06ccd149dba82537c02d7ff759fdb24ae214402",
+      "bytes": 164239
+    },
+    "Rosemount_625IR_Datasheet.pdf": {
+      "url": "https://www.emerson.com/documents/automation/product-data-sheet-rosemount-625ir-fixed-gas-detector-en-10074402.pdf",
+      "sha256": "db171412e25714686aa7d558fe1f96ebfa99f7d5a32cbc188e56f56c2466d222",
+      "bytes": 2472442
+    }
+  }
+}

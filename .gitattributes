@@ -1,0 +1,4 @@
+# Frozen manifests hash these files byte for byte. Retain existing line endings.
+research/**/*.py -text diff
+research/job_public_sources.json -text diff
+tools/**/*.py -text diff

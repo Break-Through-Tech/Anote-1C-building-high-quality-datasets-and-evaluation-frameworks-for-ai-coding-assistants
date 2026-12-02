@@ -1,121 +1,91 @@
-# AI Studio Challenge Project Title
+# Anote 1C | Evaluating Prompt Structure on Professional Tasks
 
-> 💡 **Note for the team:** This is just a template. Update the above title with your AI Studio Challenge Project name. Remove all guidance notes and example text in this template and populate this README with your own content. You can work on this README throughout AI Studio, and get feedback from your AI Studio Coach and Challenge Advisor before finalizing it.  
+Does structured prompting improve completion accuracy and rubric adherence on realistic professional tasks? This Break Through Tech AI Studio project evaluated that question for Anote across JobBench Easy and TerminalBench. Historical JobBench Main, AA-Briefcase-Lite and feasibility experiments are reported separately.
 
----
+## Team Members
 
-### 👥 **Team Members**
+| Name | GitHub | Contribution areas |
+| --- | --- | --- |
+| Veda Manchana | [@veda-manchana](https://github.com/veda-manchana) | Data preprocessing, benchmarking, evaluation, and results analysis |
+| Mahnur Hossain | [@cherrybomb110](https://github.com/cherrybomb110) | Exploratory data analysis, feature exploration, and research paper |
+| Jonathan Ross | [@JonRoss7](https://github.com/JonRoss7) | Feature engineering, evaluation methodology, and research paper |
+| Fiorella Rodriguez | [@Fiore1la](https://github.com/Fiore1la) | Data preprocessing, model evaluation, and technical blog |
+| Princess Ahunamba | [@prynncess](https://github.com/prynncess) | Dataset preparation, feature engineering, and evaluation methodology |
+| Bisesh Rana | [@biseshRana](https://github.com/biseshRana) | Dataset preparation, data preprocessing, and research paper |
 
-**Example:**
+All team members contribute to project discussions and the final presentation.
 
-| Name             | GitHub Handle | Contribution                                                             |
-|------------------|---------------|--------------------------------------------------------------------------|
-| Taylor Nguyen    | @taylornguyen | Data exploration, visualization, overall project coordination            |
-| Jordan Ramirez   | @jramirez     | Data collection, exploratory data analysis (EDA), dataset documentation  |
-| Amina Hassan     | @aminahassan  | Data preprocessing, feature engineering, data validation                 |
-| Priya Mehta      | @pmehta       | Model selection, hyperparameter tuning, model training and optimization  |
-| Chris Park       | @chrispark    | Model evaluation, performance analysis, results interpretation           |
+## Project Highlights
 
----
+- Completed 60 JobBench Easy trials on 15 tasks, 40 core TerminalBench trials on ten tasks, and 15 exploratory TerminalBench trials on five tasks.
+- Separated native artifact completion, substantive rubric adherence, official verifier success, and resource use.
+- Published sanitized, task-paired evidence, 2,388 Easy criterion decisions, an offline analysis path, and presentation figures. [Final research results](research/results/final/README.md)
 
-## 🎯 **Project Highlights**
+## Setup and Installation
 
-**Example:**
+From the checkout root, use Python 3.14 on Windows PowerShell, the environment tested for delivery. Install the pinned research dependencies. The published analyses operate on saved CSVs and require no API key or Docker. Git and curl are needed only for benchmark acquisition, and a Linux-container Docker engine and reviewed pinned images are needed for local sandbox fixtures.
 
-- Developed a machine learning model using `[model type/technique]` to address `[challenge project task]`.
-- Achieved `[key metric or result]`, demonstrating `[value or impact]` for `[host company]`.
-- Generated actionable insights to inform business decisions at `[host company or stakeholders]`.
-- Implemented `[specific methodology]` to address industry constraints or expectations.
+```powershell
+python -m pip install -r research/requirements.txt
+python -m pytest -q -rs
+$h = 'research/results/final'
+python -m tools.analyze_jobbench_terminal_results --terminal-patterns "$h/results/terminal-analysis-input.csv" --additional-trials "$h/results/final-control-trials.csv" --additional-decisions "$h/results/final-control-decisions.csv" --output .experiment-runs/reproduced-final
+```
 
----
+Use a new output directory on each reproduction. The plot correction script uses Windows System.Drawing. Run it against a writable copy of the final results directory. The [reproducibility and delivery notes](research/final-delivery.md) describe source acquisition, images, figure generation, providers, and restrictions.
 
-## 👩🏽‍💻 **Setup and Installation**
+## Project Overview
 
-**Provide step-by-step instructions so someone else can run your code and reproduce your results. Depending on your setup, include:**
+The original AI Studio challenge called for a reproducible framework for evaluating coding assistants. The delivered study uses a pinned terminal verifier and an adapted sandbox, plus a workplace artifact track. It evaluates prompt designs with fixed models, one run per task-condition, and staged controls. It provides evidence for Anote's benchmark design. It does not demonstrate an improvement to Anote's production assistant.
 
-* How to clone the repository
-* How to install dependencies
-* How to set up the environment
-* How to access the dataset(s)
-* How to run the notebook or scripts
+- `data/` and `notebooks/` preserve the team's original dataset and exploratory work.
+- `research/` contains qualification, scoring, prompts, provenance and analysis.
+- `tools/` contains the execution harnesses, offline statistics, and reviewer agreement tools.
+- `tests/` contains provider-free fixtures and validation tests.
+- `research/results/final/` is the current delivery snapshot. Earlier result snapshots remain available as historical records.
 
----
+### Notebook inventory
 
-## 🏗️ **Project Overview**
+- [Benchmark preparation runner](notebooks/benchmark-preparation.ipynb) installs the pinned research dependencies, retrieves the benchmark snapshots, audits them, and produces a local pilot schedule.
+- [Historical collaborative Colab notebook](notebooks/historical-collaborative-eda.ipynb) preserves the dataset preparation, missing-value audit, feature engineering, EDA and visualization, and early modeling and evaluation workflow. Its proxy baselines and early evaluation differ from the final paired experiments.
+- [Historical AA dataset acquisition notebook](notebooks/historical-aa-dataset-acquisition.ipynb) preserves the early AA-Briefcase-Lite acquisition example. Both historical copies omit stored outputs and depend on their original environment or upstream files. See the [inventory notes](notebooks/README.md) before running any cells.
 
-**Describe:**
+## Data Exploration
 
-- How this project is connected to the Break Through Tech AI Program
-- Your AI Studio host company and the project objective and scope
-- The real-world significance of the problem and the potential impact of your work
+TerminalBench 2.0 provides terminal tasks, pinned execution environments, and official tests. JobBench provides occupational instructions, source files, and item-weighted rubrics. AA-Briefcase-Lite provides workplace artifacts and binary or pairwise checks. Benchmark distribution sizes differ from realized sample sizes. The main workplace cohort is the screened Easy split, across ten occupations. Easy and Main are distinct even when task IDs overlap. Qualification checked source access, data eligibility, artifact tooling and rubric availability. See the [curated benchmark input inventory](data/README.md), [dataset audit](dataset-audit.md), and [final methodology](research/results/final/methodology.md).
 
----
+## Model Development
 
-## 📊 **Data Exploration**
+The study ran inference with fixed models and no fine-tuning. JobBench Easy used Gemini 3.5 Flash Lite at minimal thinking with 40 actions and an 8,000-output-token cap. TerminalBench used GPT-6.2 Sol at low reasoning, with 24 or 32 actions, pinned task timeouts, and local history trimming based on a 12,000-byte serialization bound with 512 bytes of headroom. The runner subsequently checks provider usage against 12,000 input tokens and 3,000 output tokens per request. Raw, persona, generic structured and neutral length-matched prompts preserve the original benchmark instruction. A separate exploratory TerminalBench wave tested enhanced guidance and its exact neutral length match. JobBench separates native validation and weighted rubric review. TerminalBench uses isolated official tests and retains individual test outcomes when recorded.
 
-**You might consider describing the following (as applicable):**
+## Results & Key Findings
 
-* The dataset(s) used: origin, format, size, type of data
-* Data exploration and preprocessing approaches
-* Insights from your Exploratory Data Analysis (EDA)
-* Challenges and assumptions when working with the dataset(s)
+| Cohort | Raw | Persona | Length-matched | Generic structured |
+| --- | ---: | ---: | ---: | ---: |
+| JobBench Easy native completion | 15/15 | 12/15 | 13/15 | 14/15 |
+| JobBench Easy mean weighted rubric | 60.76% | 52.47% | 56.70% | 59.48% |
+| TerminalBench core official success | 6/10 | 8/10 | 6/10 | 6/10 |
 
-**Potential visualizations to include:**
+All three TerminalBench exploratory conditions passed the same two of five tasks. The Easy paired weighted estimate for generic structured versus raw was −1.28 percentage points, with a 95% task-bootstrap interval from −7.14 to +3.73. Comparing against persona and length-matched did not establish a general advantage. Runtime and token use varied by task. See the [final findings](research/results/final/findings.md), [resource analysis](research/results/final/reproducibility.md), and [failure analysis](research/results/final/limitations.md).
 
-* Plots, charts, heatmaps, feature visualizations, sample dataset images
+The final EPA persona inference finished and collected a valid CSV and a malformed PDF. The preserved trial failed native completion and received partial rubric credit. The evaluator now handles malformed native files without losing saved results. The precise wall clock was unavailable; the reported 323.3 seconds is approximate. [Recovery and budget](research/results/final/reproducibility.md)
 
----
+## Next Steps
 
-## 🧠 **Model Development**
+Independent human grading validation remains outstanding. The existing blinded packets and agreement tool are ready for an authorized review. Staged controls and one repetition per task-condition limit causal claims and repeatability estimates. Test task-specific checks, compact verified state, and repeated-read detection prospectively with frozen tasks and independent evaluation. [Grading limitations](research/results/final/limitations.md)
 
-**You might consider describing the following (as applicable):**
+## License
 
-* Model(s) used (e.g., CNN with transfer learning, regression models)
-* Feature selection and Hyperparameter tuning strategies
-* Training setup (e.g., % of data for training/validation, evaluation metric, baseline performance)
+Repository licensing is pending team and Challenge Advisor approval. Upstream benchmark terms and third-party source-file restrictions apply independently. Downloaded source materials and private run evidence remain local.
 
+## References
 
----
+- [TerminalBench 2.0](https://github.com/harbor-framework/terminal-bench-2) and [Harbor](https://github.com/harbor-framework/harbor)
+- [JobBench dataset](https://huggingface.co/datasets/JobBench/job-bench) and [benchmark paper](https://arxiv.org/abs/2605.26329)
+- [AA-Briefcase-Lite](https://huggingface.co/datasets/ArtificialAnalysis/AA-Briefcase-Lite)
+- [OpenAI Responses API](https://developers.openai.com/api/reference/resources/responses) and [Gemini API documentation](https://ai.google.dev/gemini-api/docs)
+- [Pinned Python dependencies](research/requirements.txt)
 
-## 📈 **Results & Key Findings**
+## Acknowledgements
 
-**You might consider describing the following (as applicable):**
-
-* Performance metrics (e.g., Accuracy, F1 score, RMSE)
-* How your model performed
-* Insights from evaluating model fairness
-
-**Potential visualizations to include:**
-
-* Confusion matrix, precision-recall curve, feature importance plot, prediction distribution, outputs from fairness or explainability tools
-
----
-
-## 🚀 **Next Steps**
-
-**You might consider addressing the following (as applicable):**
-
-* What are some of the limitations of your model?
-* What would you do differently with more time/resources?
-* What additional datasets or techniques would you explore?
-
----
-
-## 📝 **License**
-
-Specify how your project can be used by others. Choose an appropriate license and link it here (e.g., MIT, Apache 2.0). Make sure your Challenge Advisor approves of the selected license type. 
-
-**Example:**
-This project is licensed under the MIT License.
-
----
-
-## 📄 **References** (Optional but encouraged)
-
-Cite relevant papers, articles, or resources that supported your project.
-
----
-
-## 🙏 **Acknowledgements** (Optional but encouraged)
-
-Thank your Challenge Advisor, host company representatives, TA, and others who supported your project.
+This work was completed in the Break Through Tech AI Studio Fall 2026 program with Anote. We thank our Challenge Advisor, Natan Vidra, and our AI Studio Coaches, Haziel Andrade and Bhavya Gopal, for their guidance and support throughout the project.

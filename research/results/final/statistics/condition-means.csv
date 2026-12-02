@@ -1,0 +1,102 @@
+cohort,condition,metric,tasks,mean
+Easy 15 raw-versus-structured,structured,completion,15,0.9333333333333333
+Easy 15 raw-versus-structured,structured,weighted,15,0.5947502634913019
+Easy 15 raw-versus-structured,structured,unweighted,15,0.5941664795608151
+Easy 15 raw-versus-structured,structured,request_attempts,15,15.4
+Easy 15 raw-versus-structured,structured,input_tokens,15,90004.33333333333
+Easy 15 raw-versus-structured,structured,output_tokens,15,5285.266666666666
+Easy 15 raw-versus-structured,structured,active_seconds,15,112.0641138
+Easy 15 raw-versus-structured,raw,completion,15,1
+Easy 15 raw-versus-structured,raw,weighted,15,0.6075643463055661
+Easy 15 raw-versus-structured,raw,unweighted,15,0.6056265800876365
+Easy 15 raw-versus-structured,raw,request_attempts,15,15.2
+Easy 15 raw-versus-structured,raw,input_tokens,15,74120.13333333333
+Easy 15 raw-versus-structured,raw,output_tokens,15,5435.0
+Easy 15 raw-versus-structured,raw,active_seconds,15,96.1977242
+Easy native-complete sensitivity,structured,weighted,14,0.620465154880855
+Easy native-complete sensitivity,structured,unweighted,14,0.6207339265135718
+Easy native-complete sensitivity,raw,weighted,14,0.6107203509209537
+Easy native-complete sensitivity,raw,unweighted,14,0.6052348278716739
+Gemini Main,structured,completion,3,0.6666666666666666
+Gemini Main,structured,weighted,3,0.0
+Gemini Main,structured,unweighted,3,0.0
+Gemini Main,structured,request_attempts,3,32.666666666666664
+Gemini Main,structured,input_tokens,3,271856.3333333333
+Gemini Main,structured,output_tokens,3,10923.333333333334
+Gemini Main,structured,active_seconds,3,309.614905
+Gemini Main,raw,completion,3,0.6666666666666666
+Gemini Main,raw,weighted,3,0.0
+Gemini Main,raw,unweighted,3,0.0
+Gemini Main,raw,request_attempts,3,32.666666666666664
+Gemini Main,raw,input_tokens,3,280158.6666666667
+Gemini Main,raw,output_tokens,3,13406.0
+Gemini Main,raw,active_seconds,3,325.37701833333335
+Gemini Workplace feasibility,structured,completion,1,1
+Gemini Workplace feasibility,structured,weighted,1,0.8257575757575758
+Gemini Workplace feasibility,structured,unweighted,1,0.8
+Gemini Workplace feasibility,structured,request_attempts,1,14.0
+Gemini Workplace feasibility,structured,input_tokens,1,55051.0
+Gemini Workplace feasibility,structured,output_tokens,1,6212.0
+Gemini Workplace feasibility,structured,active_seconds,1,61.886693
+Gemini Workplace feasibility,raw,completion,1,1
+Gemini Workplace feasibility,raw,weighted,1,0.75
+Gemini Workplace feasibility,raw,unweighted,1,0.725
+Gemini Workplace feasibility,raw,request_attempts,1,12.0
+Gemini Workplace feasibility,raw,input_tokens,1,52209.0
+Gemini Workplace feasibility,raw,output_tokens,1,6042.0
+Gemini Workplace feasibility,raw,active_seconds,1,51.516909
+Easy 15 four-condition staged,structured,completion,15,0.9333333333333333
+Easy 15 four-condition staged,structured,weighted,15,0.5947502634913019
+Easy 15 four-condition staged,structured,unweighted,15,0.5941664795608151
+Easy 15 four-condition staged,structured,request_attempts,15,15.4
+Easy 15 four-condition staged,structured,input_tokens,15,90004.33333333333
+Easy 15 four-condition staged,structured,output_tokens,15,5285.266666666666
+Easy 15 four-condition staged,structured,active_seconds,15,112.0641138
+Easy 15 four-condition staged,raw,completion,15,1
+Easy 15 four-condition staged,raw,weighted,15,0.6075643463055661
+Easy 15 four-condition staged,raw,unweighted,15,0.6056265800876365
+Easy 15 four-condition staged,raw,request_attempts,15,15.2
+Easy 15 four-condition staged,raw,input_tokens,15,74120.13333333333
+Easy 15 four-condition staged,raw,output_tokens,15,5435.0
+Easy 15 four-condition staged,raw,active_seconds,15,96.1977242
+Easy 15 four-condition staged,persona,completion,15,0.8
+Easy 15 four-condition staged,persona,weighted,15,0.5246615672316907
+Easy 15 four-condition staged,persona,unweighted,15,0.5227121970600699
+Easy 15 four-condition staged,persona,request_attempts,15,18.466666666666665
+Easy 15 four-condition staged,persona,input_tokens,15,107280.93333333333
+Easy 15 four-condition staged,persona,output_tokens,15,5867.866666666667
+Easy 15 four-condition staged,persona,active_seconds,15,133.24491501022894
+Easy 15 four-condition staged,length_matched,completion,15,0.8666666666666667
+Easy 15 four-condition staged,length_matched,weighted,15,0.5669986788934028
+Easy 15 four-condition staged,length_matched,unweighted,15,0.567753907272228
+Easy 15 four-condition staged,length_matched,request_attempts,15,16.333333333333332
+Easy 15 four-condition staged,length_matched,input_tokens,15,91416.53333333334
+Easy 15 four-condition staged,length_matched,output_tokens,15,4668.533333333334
+Easy 15 four-condition staged,length_matched,active_seconds,15,113.18999911999951
+Sol 10 raw-versus-structured,structured,completion,10,0.6
+Sol 10 raw-versus-structured,structured,submission,10,0.7
+Sol 10 raw-versus-structured,structured,actions,10,14.6
+Sol 10 raw-versus-structured,raw,completion,10,0.6
+Sol 10 raw-versus-structured,raw,submission,10,0.8
+Sol 10 raw-versus-structured,raw,actions,10,15.4
+Sol 10 four-condition staged,structured,completion,10,0.6
+Sol 10 four-condition staged,structured,submission,10,0.7
+Sol 10 four-condition staged,structured,actions,10,14.6
+Sol 10 four-condition staged,raw,completion,10,0.6
+Sol 10 four-condition staged,raw,submission,10,0.8
+Sol 10 four-condition staged,raw,actions,10,15.4
+Sol 10 four-condition staged,persona,completion,10,0.8
+Sol 10 four-condition staged,persona,submission,10,0.9
+Sol 10 four-condition staged,persona,actions,10,11.8
+Sol 10 four-condition staged,length_matched,completion,10,0.6
+Sol 10 four-condition staged,length_matched,submission,10,0.7
+Sol 10 four-condition staged,length_matched,actions,10,15.3
+Sol five enhanced exploratory,enhanced,completion,5,0.4
+Sol five enhanced exploratory,enhanced,submission,5,0.6
+Sol five enhanced exploratory,enhanced,actions,5,12.8
+Sol five enhanced exploratory,enhanced_length_matched,completion,5,0.4
+Sol five enhanced exploratory,enhanced_length_matched,submission,5,0.6
+Sol five enhanced exploratory,enhanced_length_matched,actions,5,14.6
+Sol five enhanced exploratory,structured,completion,5,0.4
+Sol five enhanced exploratory,structured,submission,5,0.8
+Sol five enhanced exploratory,structured,actions,5,11

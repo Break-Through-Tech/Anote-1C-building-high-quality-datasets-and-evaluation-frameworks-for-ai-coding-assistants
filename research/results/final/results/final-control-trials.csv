@@ -1,0 +1,21 @@
+task_id,condition,completion,score_weighted,score_unweighted,criteria_passed,criteria_total,request_attempts,actions,input_tokens,output_tokens,active_seconds,runtime_basis,shell_errors,rejected_actions,termination,files_passed,files_required
+computer_user_support_specialists__task1,length_matched,True,0.591111111111,0.592592592593,16,27,10,10,28593,3009,42.61882260000857,recorded active wall time,0,1,submitted,2,2
+computer_user_support_specialists__task1,persona,True,0.724444444444,0.740740740741,20,27,13,13,35770,3564,91.33123920000799,recorded active wall time,2,1,submitted,2,2
+customer_service_representatives__task2,length_matched,True,0.495305164319,0.518518518519,14,27,11,11,44765,1930,44.55310119999922,recorded active wall time,0,0,submitted,2,2
+customer_service_representatives__task2,persona,True,0.495305164319,0.518518518519,14,27,7,7,15625,1825,43.2928380999947,recorded active wall time,0,0,submitted,2,2
+civil_engineers__task1,persona,True,0.174305555556,0.171428571429,6,35,7,7,20469,1749,27.20194719999563,recorded active wall time,1,0,submitted,2,2
+civil_engineers__task1,length_matched,True,0.174305555556,0.171428571429,6,35,7,7,25052,1600,35.16480149999552,recorded active wall time,0,0,submitted,2,2
+mechanical_engineers__task2,length_matched,True,0.654914529915,0.657142857143,23,35,24,24,144990,7106,168.78724330000114,recorded active wall time,5,1,submitted,2,2
+mechanical_engineers__task2,persona,True,0.179487179487,0.2,7,35,24,24,239178,4346,241.0022830999951,recorded active wall time,6,1,submitted,2,2
+secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,length_matched,False,0.0,0.0,0,38,40,40,375236,7519,478.16725079999014,recorded active wall time,10,0,action_limit,0,2
+secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,persona,False,0.0,0.0,0,38,40,40,271928,9864,375.87630499999796,recorded active wall time,19,0,action_limit,0,2
+online_merchants__task1,persona,True,0.71875,0.75,21,28,9,9,21846,2257,48.27491609999561,recorded active wall time,0,0,submitted,1,1
+online_merchants__task1,length_matched,True,0.901041666667,0.892857142857,25,28,10,10,23978,2821,44.92056020000018,recorded active wall time,0,0,submitted,1,1
+mechanical_engineers__task3,length_matched,True,0.584459459459,0.612903225806,19,31,10,10,28802,4071,46.3396475000045,recorded active wall time,0,0,submitted,2,2
+mechanical_engineers__task3,persona,True,0.530405405405,0.548387096774,17,31,14,14,36974,2954,59.46781650000776,recorded active wall time,1,0,submitted,2,2
+online_merchants__task3,length_matched,True,0.481927710843,0.5,33,66,12,12,31437,3002,48.87757499999134,recorded active wall time,0,0,submitted,3,3
+online_merchants__task3,persona,True,0.449799196787,0.469696969697,31,66,33,33,185205,7351,228.13582779999706,recorded active wall time,7,0,submitted,3,3
+mechanical_engineers__task1,length_matched,True,0.52027027027,0.5,20,40,12,12,37896,4585,52.16692930000136,recorded active wall time,1,0,submitted,2,2
+mechanical_engineers__task1,persona,True,0.39527027027,0.35,14,40,14,14,50799,3435,63.093631799987634,recorded active wall time,0,0,submitted,2,2
+statisticians__task1,persona,False,0.354460093897,0.333333333333,12,36,40,40,288592,28582,323.2676763534546,"approximate, first request file to last collected artifact mtime",2,4,submitted,1,2
+statisticians__task1,length_matched,False,0.178403755869,0.166666666667,6,36,41,40,300491,11864,344.85573640000075,recorded active wall time,1,3,action_limit,1,2

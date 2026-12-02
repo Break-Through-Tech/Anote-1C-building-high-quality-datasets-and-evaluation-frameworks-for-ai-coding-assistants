@@ -1,0 +1,17 @@
+evidence_scope,benchmark,condition,completion,rubric_passed,rubric_observed,rubric_total,rubric_basis,generation_runtime_sec
+paid_original_checkpoint,terminal-bench-2,length_matched,True,,,,,21.332
+paid_original_checkpoint,terminal-bench-2,persona,False,,,,,38.243
+paid_original_checkpoint,terminal-bench-2,structured,True,,,,,9.88
+paid_original_checkpoint,terminal-bench-2,raw,False,,,,,40.373
+paid_original_checkpoint,aa-briefcase-lite,length_matched,True,1,10,22,blinded_api_judge,143.018
+paid_original_checkpoint,aa-briefcase-lite,persona,True,0,20,22,blinded_api_judge,132.157
+paid_original_checkpoint,aa-briefcase-lite,structured,,0,0,22,infrastructure_interrupted,
+paid_original_checkpoint,aa-briefcase-lite,raw,True,0,15,22,blinded_api_judge,147.075
+paid_original_checkpoint,job-bench,length_matched,False,0,44,44,missing_artifact_default,272.453
+paid_original_checkpoint,job-bench,persona,False,0,44,44,missing_artifact_default,269.245
+paid_original_checkpoint,job-bench,structured,False,0,44,44,missing_artifact_default,258.901
+paid_original_checkpoint,job-bench,raw,False,0,44,44,missing_artifact_default,260.105
+paid_amended_feasibility_3_actions,job-bench,length_matched,False,0,27,27,missing_artifact_default,12.203
+paid_amended_feasibility_3_actions,job-bench,persona,False,0,27,27,missing_artifact_default,11.106
+paid_amended_feasibility_3_actions,job-bench,structured,False,0,27,27,missing_artifact_default,15.784
+paid_amended_feasibility_3_actions,job-bench,raw,False,0,27,27,missing_artifact_default,15.165

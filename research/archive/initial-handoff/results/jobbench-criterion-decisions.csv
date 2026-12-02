@@ -1,0 +1,1817 @@
+cohort,task,condition,criterion_id,weight,passed
+Easy,computer_user_support_specialists__task1,raw,1.1,5.0,True
+Easy,computer_user_support_specialists__task1,structured,1.1,5.0,True
+Easy,computer_user_support_specialists__task1,raw,1.2,5.0,True
+Easy,computer_user_support_specialists__task1,structured,1.2,5.0,True
+Easy,computer_user_support_specialists__task1,raw,1.3,5.0,True
+Easy,computer_user_support_specialists__task1,structured,1.3,5.0,True
+Easy,computer_user_support_specialists__task1,raw,2.1,9.0,True
+Easy,computer_user_support_specialists__task1,structured,2.1,9.0,True
+Easy,computer_user_support_specialists__task1,raw,2.2,9.0,True
+Easy,computer_user_support_specialists__task1,structured,2.2,9.0,True
+Easy,computer_user_support_specialists__task1,raw,2.3,9.0,False
+Easy,computer_user_support_specialists__task1,structured,2.3,9.0,False
+Easy,computer_user_support_specialists__task1,raw,3.1,8.0,True
+Easy,computer_user_support_specialists__task1,structured,3.1,8.0,True
+Easy,computer_user_support_specialists__task1,raw,3.2,8.0,False
+Easy,computer_user_support_specialists__task1,structured,3.2,8.0,True
+Easy,computer_user_support_specialists__task1,raw,3.3,8.0,True
+Easy,computer_user_support_specialists__task1,structured,3.3,8.0,True
+Easy,computer_user_support_specialists__task1,raw,4.1,8.0,False
+Easy,computer_user_support_specialists__task1,structured,4.1,8.0,True
+Easy,computer_user_support_specialists__task1,raw,4.2,8.0,False
+Easy,computer_user_support_specialists__task1,structured,4.2,8.0,False
+Easy,computer_user_support_specialists__task1,raw,4.3,8.0,False
+Easy,computer_user_support_specialists__task1,structured,4.3,8.0,False
+Easy,computer_user_support_specialists__task1,raw,5.1,10.0,True
+Easy,computer_user_support_specialists__task1,structured,5.1,10.0,True
+Easy,computer_user_support_specialists__task1,raw,5.2,10.0,True
+Easy,computer_user_support_specialists__task1,structured,5.2,10.0,True
+Easy,computer_user_support_specialists__task1,raw,5.3,10.0,True
+Easy,computer_user_support_specialists__task1,structured,5.3,10.0,True
+Easy,computer_user_support_specialists__task1,raw,6.1,10.0,True
+Easy,computer_user_support_specialists__task1,structured,6.1,10.0,True
+Easy,computer_user_support_specialists__task1,raw,6.2,10.0,True
+Easy,computer_user_support_specialists__task1,structured,6.2,10.0,True
+Easy,computer_user_support_specialists__task1,raw,6.3,10.0,True
+Easy,computer_user_support_specialists__task1,structured,6.3,10.0,True
+Easy,computer_user_support_specialists__task1,raw,7.1,8.0,True
+Easy,computer_user_support_specialists__task1,structured,7.1,8.0,True
+Easy,computer_user_support_specialists__task1,raw,7.2,8.0,True
+Easy,computer_user_support_specialists__task1,structured,7.2,8.0,True
+Easy,computer_user_support_specialists__task1,raw,7.3,8.0,True
+Easy,computer_user_support_specialists__task1,structured,7.3,8.0,True
+Easy,computer_user_support_specialists__task1,raw,8.1,7.0,True
+Easy,computer_user_support_specialists__task1,structured,8.1,7.0,True
+Easy,computer_user_support_specialists__task1,raw,8.2,7.0,True
+Easy,computer_user_support_specialists__task1,structured,8.2,7.0,True
+Easy,computer_user_support_specialists__task1,raw,8.3,7.0,True
+Easy,computer_user_support_specialists__task1,structured,8.3,7.0,True
+Easy,computer_user_support_specialists__task1,raw,9.1,10.0,True
+Easy,computer_user_support_specialists__task1,structured,9.1,10.0,True
+Easy,computer_user_support_specialists__task1,raw,9.2,10.0,False
+Easy,computer_user_support_specialists__task1,structured,9.2,10.0,False
+Easy,computer_user_support_specialists__task1,raw,9.3,10.0,False
+Easy,computer_user_support_specialists__task1,structured,9.3,10.0,False
+Easy,online_merchants__task1,raw,1.1,10.0,True
+Easy,online_merchants__task1,structured,1.1,10.0,True
+Easy,online_merchants__task1,raw,1.2,10.0,True
+Easy,online_merchants__task1,structured,1.2,10.0,True
+Easy,online_merchants__task1,raw,1.3,10.0,True
+Easy,online_merchants__task1,structured,1.3,10.0,True
+Easy,online_merchants__task1,raw,1.4,10.0,True
+Easy,online_merchants__task1,structured,1.4,10.0,True
+Easy,online_merchants__task1,raw,2.1,6.0,True
+Easy,online_merchants__task1,structured,2.1,6.0,True
+Easy,online_merchants__task1,raw,2.2,6.0,True
+Easy,online_merchants__task1,structured,2.2,6.0,True
+Easy,online_merchants__task1,raw,2.3,6.0,False
+Easy,online_merchants__task1,structured,2.3,6.0,False
+Easy,online_merchants__task1,raw,3.1,5.0,True
+Easy,online_merchants__task1,structured,3.1,5.0,True
+Easy,online_merchants__task1,raw,3.2,5.0,False
+Easy,online_merchants__task1,structured,3.2,5.0,False
+Easy,online_merchants__task1,raw,3.3,5.0,True
+Easy,online_merchants__task1,structured,3.3,5.0,True
+Easy,online_merchants__task1,raw,4.1,7.0,True
+Easy,online_merchants__task1,structured,4.1,7.0,True
+Easy,online_merchants__task1,raw,4.2,7.0,True
+Easy,online_merchants__task1,structured,4.2,7.0,True
+Easy,online_merchants__task1,raw,4.3,7.0,False
+Easy,online_merchants__task1,structured,4.3,7.0,False
+Easy,online_merchants__task1,raw,5.1,9.0,False
+Easy,online_merchants__task1,structured,5.1,9.0,False
+Easy,online_merchants__task1,raw,5.2,9.0,True
+Easy,online_merchants__task1,structured,5.2,9.0,True
+Easy,online_merchants__task1,raw,5.3,9.0,True
+Easy,online_merchants__task1,structured,5.3,9.0,True
+Easy,online_merchants__task1,raw,6.1,8.0,False
+Easy,online_merchants__task1,structured,6.1,8.0,False
+Easy,online_merchants__task1,raw,6.2,8.0,True
+Easy,online_merchants__task1,structured,6.2,8.0,True
+Easy,online_merchants__task1,raw,6.3,8.0,True
+Easy,online_merchants__task1,structured,6.3,8.0,True
+Easy,online_merchants__task1,raw,7.1,6.0,True
+Easy,online_merchants__task1,structured,7.1,6.0,True
+Easy,online_merchants__task1,raw,7.2,6.0,True
+Easy,online_merchants__task1,structured,7.2,6.0,True
+Easy,online_merchants__task1,raw,7.3,6.0,False
+Easy,online_merchants__task1,structured,7.3,6.0,False
+Easy,online_merchants__task1,raw,8.1,5.0,True
+Easy,online_merchants__task1,structured,8.1,5.0,True
+Easy,online_merchants__task1,raw,8.2,5.0,True
+Easy,online_merchants__task1,structured,8.2,5.0,True
+Easy,online_merchants__task1,raw,8.3,5.0,True
+Easy,online_merchants__task1,structured,8.3,5.0,True
+Easy,online_merchants__task1,raw,9.1,8.0,False
+Easy,online_merchants__task1,structured,9.1,8.0,True
+Easy,online_merchants__task1,raw,9.2,8.0,True
+Easy,online_merchants__task1,structured,9.2,8.0,True
+Easy,online_merchants__task1,raw,9.3,8.0,True
+Easy,online_merchants__task1,structured,9.3,8.0,True
+Easy,mechanical_engineers__task2,raw,1.1,6.0,True
+Easy,mechanical_engineers__task2,structured,1.1,6.0,True
+Easy,mechanical_engineers__task2,raw,1.2,6.0,False
+Easy,mechanical_engineers__task2,structured,1.2,6.0,False
+Easy,mechanical_engineers__task2,raw,1.3,6.0,True
+Easy,mechanical_engineers__task2,structured,1.3,6.0,True
+Easy,mechanical_engineers__task2,raw,2.1,10.0,False
+Easy,mechanical_engineers__task2,structured,2.1,10.0,False
+Easy,mechanical_engineers__task2,raw,2.2,10.0,True
+Easy,mechanical_engineers__task2,structured,2.2,10.0,False
+Easy,mechanical_engineers__task2,raw,2.3,10.0,True
+Easy,mechanical_engineers__task2,structured,2.3,10.0,False
+Easy,mechanical_engineers__task2,raw,3.1,10.0,True
+Easy,mechanical_engineers__task2,structured,3.1,10.0,True
+Easy,mechanical_engineers__task2,raw,3.2,10.0,True
+Easy,mechanical_engineers__task2,structured,3.2,10.0,True
+Easy,mechanical_engineers__task2,raw,3.3,10.0,False
+Easy,mechanical_engineers__task2,structured,3.3,10.0,False
+Easy,mechanical_engineers__task2,raw,4.1,9.0,True
+Easy,mechanical_engineers__task2,structured,4.1,9.0,True
+Easy,mechanical_engineers__task2,raw,4.2,9.0,True
+Easy,mechanical_engineers__task2,structured,4.2,9.0,True
+Easy,mechanical_engineers__task2,raw,4.3,9.0,True
+Easy,mechanical_engineers__task2,structured,4.3,9.0,True
+Easy,mechanical_engineers__task2,raw,4.4,9.0,False
+Easy,mechanical_engineers__task2,structured,4.4,9.0,False
+Easy,mechanical_engineers__task2,raw,5.1,5.0,True
+Easy,mechanical_engineers__task2,structured,5.1,5.0,True
+Easy,mechanical_engineers__task2,raw,5.2,5.0,True
+Easy,mechanical_engineers__task2,structured,5.2,5.0,True
+Easy,mechanical_engineers__task2,raw,5.3,5.0,False
+Easy,mechanical_engineers__task2,structured,5.3,5.0,False
+Easy,mechanical_engineers__task2,raw,6.1,8.0,True
+Easy,mechanical_engineers__task2,structured,6.1,8.0,False
+Easy,mechanical_engineers__task2,raw,6.2,8.0,True
+Easy,mechanical_engineers__task2,structured,6.2,8.0,True
+Easy,mechanical_engineers__task2,raw,6.3,8.0,True
+Easy,mechanical_engineers__task2,structured,6.3,8.0,True
+Easy,mechanical_engineers__task2,raw,6.4,8.0,False
+Easy,mechanical_engineers__task2,structured,6.4,8.0,False
+Easy,mechanical_engineers__task2,raw,7.1,6.0,False
+Easy,mechanical_engineers__task2,structured,7.1,6.0,False
+Easy,mechanical_engineers__task2,raw,7.2,6.0,False
+Easy,mechanical_engineers__task2,structured,7.2,6.0,False
+Easy,mechanical_engineers__task2,raw,7.3,6.0,True
+Easy,mechanical_engineers__task2,structured,7.3,6.0,True
+Easy,mechanical_engineers__task2,raw,8.1,8.0,True
+Easy,mechanical_engineers__task2,structured,8.1,8.0,True
+Easy,mechanical_engineers__task2,raw,8.2,8.0,True
+Easy,mechanical_engineers__task2,structured,8.2,8.0,True
+Easy,mechanical_engineers__task2,raw,8.3,8.0,True
+Easy,mechanical_engineers__task2,structured,8.3,8.0,True
+Easy,mechanical_engineers__task2,raw,8.4,8.0,False
+Easy,mechanical_engineers__task2,structured,8.4,8.0,True
+Easy,mechanical_engineers__task2,raw,9.1,8.0,True
+Easy,mechanical_engineers__task2,structured,9.1,8.0,True
+Easy,mechanical_engineers__task2,raw,9.2,8.0,False
+Easy,mechanical_engineers__task2,structured,9.2,8.0,False
+Easy,mechanical_engineers__task2,raw,9.3,8.0,True
+Easy,mechanical_engineers__task2,structured,9.3,8.0,True
+Easy,mechanical_engineers__task2,raw,9.4,8.0,False
+Easy,mechanical_engineers__task2,structured,9.4,8.0,True
+Easy,mechanical_engineers__task2,raw,10.1,8.0,True
+Easy,mechanical_engineers__task2,structured,10.1,8.0,False
+Easy,mechanical_engineers__task2,raw,10.2,8.0,False
+Easy,mechanical_engineers__task2,structured,10.2,8.0,False
+Easy,mechanical_engineers__task2,raw,10.3,8.0,True
+Easy,mechanical_engineers__task2,structured,10.3,8.0,True
+Easy,mechanical_engineers__task2,raw,10.4,8.0,True
+Easy,mechanical_engineers__task2,structured,10.4,8.0,True
+Easy,personal_financial_advisors__task1,raw,1.1,10.0,True
+Easy,personal_financial_advisors__task1,structured,1.1,10.0,True
+Easy,personal_financial_advisors__task1,raw,1.2,10.0,True
+Easy,personal_financial_advisors__task1,structured,1.2,10.0,True
+Easy,personal_financial_advisors__task1,raw,1.3,10.0,True
+Easy,personal_financial_advisors__task1,structured,1.3,10.0,True
+Easy,personal_financial_advisors__task1,raw,2.1,8.0,True
+Easy,personal_financial_advisors__task1,structured,2.1,8.0,True
+Easy,personal_financial_advisors__task1,raw,2.2,8.0,False
+Easy,personal_financial_advisors__task1,structured,2.2,8.0,False
+Easy,personal_financial_advisors__task1,raw,2.3,8.0,True
+Easy,personal_financial_advisors__task1,structured,2.3,8.0,True
+Easy,personal_financial_advisors__task1,raw,3.1,9.0,True
+Easy,personal_financial_advisors__task1,structured,3.1,9.0,True
+Easy,personal_financial_advisors__task1,raw,3.2,9.0,False
+Easy,personal_financial_advisors__task1,structured,3.2,9.0,False
+Easy,personal_financial_advisors__task1,raw,3.3,9.0,True
+Easy,personal_financial_advisors__task1,structured,3.3,9.0,True
+Easy,personal_financial_advisors__task1,raw,4.1,9.0,False
+Easy,personal_financial_advisors__task1,structured,4.1,9.0,False
+Easy,personal_financial_advisors__task1,raw,4.2,9.0,False
+Easy,personal_financial_advisors__task1,structured,4.2,9.0,False
+Easy,personal_financial_advisors__task1,raw,4.3,9.0,True
+Easy,personal_financial_advisors__task1,structured,4.3,9.0,True
+Easy,personal_financial_advisors__task1,raw,5.1,9.0,True
+Easy,personal_financial_advisors__task1,structured,5.1,9.0,True
+Easy,personal_financial_advisors__task1,raw,5.2,9.0,False
+Easy,personal_financial_advisors__task1,structured,5.2,9.0,False
+Easy,personal_financial_advisors__task1,raw,5.3,9.0,True
+Easy,personal_financial_advisors__task1,structured,5.3,9.0,True
+Easy,personal_financial_advisors__task1,raw,6.1,7.0,True
+Easy,personal_financial_advisors__task1,structured,6.1,7.0,True
+Easy,personal_financial_advisors__task1,raw,6.2,7.0,False
+Easy,personal_financial_advisors__task1,structured,6.2,7.0,False
+Easy,personal_financial_advisors__task1,raw,6.3,7.0,True
+Easy,personal_financial_advisors__task1,structured,6.3,7.0,True
+Easy,personal_financial_advisors__task1,raw,7.1,10.0,True
+Easy,personal_financial_advisors__task1,structured,7.1,10.0,True
+Easy,personal_financial_advisors__task1,raw,7.2,10.0,True
+Easy,personal_financial_advisors__task1,structured,7.2,10.0,True
+Easy,personal_financial_advisors__task1,raw,7.3,10.0,True
+Easy,personal_financial_advisors__task1,structured,7.3,10.0,True
+Easy,personal_financial_advisors__task1,raw,8.1,8.0,True
+Easy,personal_financial_advisors__task1,structured,8.1,8.0,False
+Easy,personal_financial_advisors__task1,raw,8.2,8.0,True
+Easy,personal_financial_advisors__task1,structured,8.2,8.0,False
+Easy,personal_financial_advisors__task1,raw,8.3,8.0,True
+Easy,personal_financial_advisors__task1,structured,8.3,8.0,True
+Easy,statisticians__task2,raw,1.1,10.0,True
+Easy,statisticians__task2,structured,1.1,10.0,True
+Easy,statisticians__task2,raw,1.2,10.0,True
+Easy,statisticians__task2,structured,1.2,10.0,True
+Easy,statisticians__task2,raw,1.3,10.0,True
+Easy,statisticians__task2,structured,1.3,10.0,True
+Easy,statisticians__task2,raw,1.4,10.0,True
+Easy,statisticians__task2,structured,1.4,10.0,True
+Easy,statisticians__task2,raw,2.1,8.0,True
+Easy,statisticians__task2,structured,2.1,8.0,True
+Easy,statisticians__task2,raw,2.2,8.0,True
+Easy,statisticians__task2,structured,2.2,8.0,True
+Easy,statisticians__task2,raw,2.3,8.0,True
+Easy,statisticians__task2,structured,2.3,8.0,True
+Easy,statisticians__task2,raw,2.4,8.0,True
+Easy,statisticians__task2,structured,2.4,8.0,True
+Easy,statisticians__task2,raw,3.1,8.0,True
+Easy,statisticians__task2,structured,3.1,8.0,True
+Easy,statisticians__task2,raw,3.2,8.0,True
+Easy,statisticians__task2,structured,3.2,8.0,True
+Easy,statisticians__task2,raw,3.3,8.0,True
+Easy,statisticians__task2,structured,3.3,8.0,True
+Easy,statisticians__task2,raw,3.4,8.0,True
+Easy,statisticians__task2,structured,3.4,8.0,True
+Easy,statisticians__task2,raw,4.1,6.0,True
+Easy,statisticians__task2,structured,4.1,6.0,True
+Easy,statisticians__task2,raw,4.2,6.0,True
+Easy,statisticians__task2,structured,4.2,6.0,False
+Easy,statisticians__task2,raw,4.3,6.0,False
+Easy,statisticians__task2,structured,4.3,6.0,False
+Easy,statisticians__task2,raw,4.4,6.0,True
+Easy,statisticians__task2,structured,4.4,6.0,True
+Easy,statisticians__task2,raw,5.1,7.0,True
+Easy,statisticians__task2,structured,5.1,7.0,True
+Easy,statisticians__task2,raw,5.2,7.0,True
+Easy,statisticians__task2,structured,5.2,7.0,True
+Easy,statisticians__task2,raw,5.3,7.0,True
+Easy,statisticians__task2,structured,5.3,7.0,True
+Easy,statisticians__task2,raw,5.4,7.0,True
+Easy,statisticians__task2,structured,5.4,7.0,True
+Easy,statisticians__task2,raw,6.1,5.0,True
+Easy,statisticians__task2,structured,6.1,5.0,True
+Easy,statisticians__task2,raw,6.2,5.0,True
+Easy,statisticians__task2,structured,6.2,5.0,True
+Easy,statisticians__task2,raw,6.3,5.0,True
+Easy,statisticians__task2,structured,6.3,5.0,True
+Easy,statisticians__task2,raw,6.4,5.0,True
+Easy,statisticians__task2,structured,6.4,5.0,True
+Easy,statisticians__task2,raw,7.1,8.0,False
+Easy,statisticians__task2,structured,7.1,8.0,False
+Easy,statisticians__task2,raw,7.2,8.0,True
+Easy,statisticians__task2,structured,7.2,8.0,True
+Easy,statisticians__task2,raw,7.3,8.0,True
+Easy,statisticians__task2,structured,7.3,8.0,True
+Easy,statisticians__task2,raw,7.4,8.0,True
+Easy,statisticians__task2,structured,7.4,8.0,False
+Easy,statisticians__task2,raw,8.1,5.0,True
+Easy,statisticians__task2,structured,8.1,5.0,True
+Easy,statisticians__task2,raw,8.2,5.0,False
+Easy,statisticians__task2,structured,8.2,5.0,True
+Easy,statisticians__task2,raw,8.3,5.0,False
+Easy,statisticians__task2,structured,8.3,5.0,True
+Easy,statisticians__task2,raw,8.4,5.0,False
+Easy,statisticians__task2,structured,8.4,5.0,True
+Easy,statisticians__task2,raw,9.1,5.0,True
+Easy,statisticians__task2,structured,9.1,5.0,True
+Easy,statisticians__task2,raw,9.2,5.0,False
+Easy,statisticians__task2,structured,9.2,5.0,True
+Easy,statisticians__task2,raw,9.3,5.0,False
+Easy,statisticians__task2,structured,9.3,5.0,True
+Easy,statisticians__task2,raw,9.4,5.0,False
+Easy,statisticians__task2,structured,9.4,5.0,True
+Easy,statisticians__task2,raw,10.1,9.0,True
+Easy,statisticians__task2,structured,10.1,9.0,True
+Easy,statisticians__task2,raw,10.2,9.0,True
+Easy,statisticians__task2,structured,10.2,9.0,True
+Easy,statisticians__task2,raw,10.3,9.0,True
+Easy,statisticians__task2,structured,10.3,9.0,True
+Easy,statisticians__task2,raw,10.4,9.0,True
+Easy,statisticians__task2,structured,10.4,9.0,True
+Easy,reporters_and_correspondents__task1,raw,1.1,10.0,True
+Easy,reporters_and_correspondents__task1,structured,1.1,10.0,True
+Easy,reporters_and_correspondents__task1,raw,1.2,10.0,True
+Easy,reporters_and_correspondents__task1,structured,1.2,10.0,True
+Easy,reporters_and_correspondents__task1,raw,1.3,10.0,True
+Easy,reporters_and_correspondents__task1,structured,1.3,10.0,True
+Easy,reporters_and_correspondents__task1,raw,2.1,8.0,True
+Easy,reporters_and_correspondents__task1,structured,2.1,8.0,True
+Easy,reporters_and_correspondents__task1,raw,2.2,8.0,True
+Easy,reporters_and_correspondents__task1,structured,2.2,8.0,True
+Easy,reporters_and_correspondents__task1,raw,2.3,8.0,False
+Easy,reporters_and_correspondents__task1,structured,2.3,8.0,True
+Easy,reporters_and_correspondents__task1,raw,3.1,8.0,True
+Easy,reporters_and_correspondents__task1,structured,3.1,8.0,True
+Easy,reporters_and_correspondents__task1,raw,3.2,8.0,True
+Easy,reporters_and_correspondents__task1,structured,3.2,8.0,True
+Easy,reporters_and_correspondents__task1,raw,3.3,8.0,True
+Easy,reporters_and_correspondents__task1,structured,3.3,8.0,True
+Easy,reporters_and_correspondents__task1,raw,4.1,8.0,True
+Easy,reporters_and_correspondents__task1,structured,4.1,8.0,True
+Easy,reporters_and_correspondents__task1,raw,4.2,8.0,True
+Easy,reporters_and_correspondents__task1,structured,4.2,8.0,True
+Easy,reporters_and_correspondents__task1,raw,4.3,8.0,True
+Easy,reporters_and_correspondents__task1,structured,4.3,8.0,False
+Easy,reporters_and_correspondents__task1,raw,5.1,6.0,True
+Easy,reporters_and_correspondents__task1,structured,5.1,6.0,True
+Easy,reporters_and_correspondents__task1,raw,5.2,6.0,False
+Easy,reporters_and_correspondents__task1,structured,5.2,6.0,False
+Easy,reporters_and_correspondents__task1,raw,5.3,6.0,True
+Easy,reporters_and_correspondents__task1,structured,5.3,6.0,True
+Easy,reporters_and_correspondents__task1,raw,6.1,6.0,False
+Easy,reporters_and_correspondents__task1,structured,6.1,6.0,False
+Easy,reporters_and_correspondents__task1,raw,6.2,6.0,False
+Easy,reporters_and_correspondents__task1,structured,6.2,6.0,False
+Easy,reporters_and_correspondents__task1,raw,6.3,6.0,True
+Easy,reporters_and_correspondents__task1,structured,6.3,6.0,True
+Easy,reporters_and_correspondents__task1,raw,7.1,6.0,False
+Easy,reporters_and_correspondents__task1,structured,7.1,6.0,False
+Easy,reporters_and_correspondents__task1,raw,7.2,6.0,True
+Easy,reporters_and_correspondents__task1,structured,7.2,6.0,True
+Easy,reporters_and_correspondents__task1,raw,7.3,6.0,True
+Easy,reporters_and_correspondents__task1,structured,7.3,6.0,True
+Easy,reporters_and_correspondents__task1,raw,8.1,6.0,False
+Easy,reporters_and_correspondents__task1,structured,8.1,6.0,False
+Easy,reporters_and_correspondents__task1,raw,8.2,6.0,True
+Easy,reporters_and_correspondents__task1,structured,8.2,6.0,True
+Easy,reporters_and_correspondents__task1,raw,8.3,6.0,True
+Easy,reporters_and_correspondents__task1,structured,8.3,6.0,True
+Easy,reporters_and_correspondents__task1,raw,9.1,6.0,True
+Easy,reporters_and_correspondents__task1,structured,9.1,6.0,True
+Easy,reporters_and_correspondents__task1,raw,9.2,6.0,False
+Easy,reporters_and_correspondents__task1,structured,9.2,6.0,False
+Easy,reporters_and_correspondents__task1,raw,9.3,6.0,True
+Easy,reporters_and_correspondents__task1,structured,9.3,6.0,True
+Easy,civil_engineers__task1,raw,1.1,7.0,True
+Easy,civil_engineers__task1,structured,1.1,7.0,True
+Easy,civil_engineers__task1,raw,1.2,7.0,True
+Easy,civil_engineers__task1,structured,1.2,7.0,True
+Easy,civil_engineers__task1,raw,1.3,7.0,True
+Easy,civil_engineers__task1,structured,1.3,7.0,True
+Easy,civil_engineers__task1,raw,2.1,8.0,False
+Easy,civil_engineers__task1,structured,2.1,8.0,False
+Easy,civil_engineers__task1,raw,2.2,8.0,False
+Easy,civil_engineers__task1,structured,2.2,8.0,False
+Easy,civil_engineers__task1,raw,2.3,8.0,False
+Easy,civil_engineers__task1,structured,2.3,8.0,False
+Easy,civil_engineers__task1,raw,3.1,8.0,False
+Easy,civil_engineers__task1,structured,3.1,8.0,False
+Easy,civil_engineers__task1,raw,3.2,8.0,False
+Easy,civil_engineers__task1,structured,3.2,8.0,False
+Easy,civil_engineers__task1,raw,3.3,8.0,False
+Easy,civil_engineers__task1,structured,3.3,8.0,False
+Easy,civil_engineers__task1,raw,3.4,8.0,False
+Easy,civil_engineers__task1,structured,3.4,8.0,True
+Easy,civil_engineers__task1,raw,4.1,9.0,False
+Easy,civil_engineers__task1,structured,4.1,9.0,False
+Easy,civil_engineers__task1,raw,4.2,9.0,False
+Easy,civil_engineers__task1,structured,4.2,9.0,False
+Easy,civil_engineers__task1,raw,4.3,9.0,False
+Easy,civil_engineers__task1,structured,4.3,9.0,False
+Easy,civil_engineers__task1,raw,4.4,9.0,False
+Easy,civil_engineers__task1,structured,4.4,9.0,False
+Easy,civil_engineers__task1,raw,5.1,8.0,False
+Easy,civil_engineers__task1,structured,5.1,8.0,False
+Easy,civil_engineers__task1,raw,5.2,8.0,False
+Easy,civil_engineers__task1,structured,5.2,8.0,False
+Easy,civil_engineers__task1,raw,5.3,8.0,False
+Easy,civil_engineers__task1,structured,5.3,8.0,False
+Easy,civil_engineers__task1,raw,5.4,8.0,False
+Easy,civil_engineers__task1,structured,5.4,8.0,False
+Easy,civil_engineers__task1,raw,6.1,7.0,False
+Easy,civil_engineers__task1,structured,6.1,7.0,False
+Easy,civil_engineers__task1,raw,6.2,7.0,False
+Easy,civil_engineers__task1,structured,6.2,7.0,False
+Easy,civil_engineers__task1,raw,6.3,7.0,False
+Easy,civil_engineers__task1,structured,6.3,7.0,False
+Easy,civil_engineers__task1,raw,6.4,7.0,False
+Easy,civil_engineers__task1,structured,6.4,7.0,True
+Easy,civil_engineers__task1,raw,7.1,9.0,False
+Easy,civil_engineers__task1,structured,7.1,9.0,False
+Easy,civil_engineers__task1,raw,7.2,9.0,False
+Easy,civil_engineers__task1,structured,7.2,9.0,False
+Easy,civil_engineers__task1,raw,7.3,9.0,False
+Easy,civil_engineers__task1,structured,7.3,9.0,False
+Easy,civil_engineers__task1,raw,7.4,9.0,False
+Easy,civil_engineers__task1,structured,7.4,9.0,False
+Easy,civil_engineers__task1,raw,7.5,9.0,False
+Easy,civil_engineers__task1,structured,7.5,9.0,False
+Easy,civil_engineers__task1,raw,8.1,8.0,False
+Easy,civil_engineers__task1,structured,8.1,8.0,False
+Easy,civil_engineers__task1,raw,8.2,8.0,False
+Easy,civil_engineers__task1,structured,8.2,8.0,False
+Easy,civil_engineers__task1,raw,8.3,8.0,False
+Easy,civil_engineers__task1,structured,8.3,8.0,False
+Easy,civil_engineers__task1,raw,8.4,8.0,True
+Easy,civil_engineers__task1,structured,8.4,8.0,False
+Easy,civil_engineers__task1,raw,9.1,8.0,False
+Easy,civil_engineers__task1,structured,9.1,8.0,False
+Easy,civil_engineers__task1,raw,9.2,8.0,False
+Easy,civil_engineers__task1,structured,9.2,8.0,False
+Easy,civil_engineers__task1,raw,9.3,8.0,False
+Easy,civil_engineers__task1,structured,9.3,8.0,False
+Easy,civil_engineers__task1,raw,9.4,8.0,False
+Easy,civil_engineers__task1,structured,9.4,8.0,False
+Easy,statisticians__task1,raw,1.1,10.0,True
+Easy,statisticians__task1,structured,1.1,10.0,True
+Easy,statisticians__task1,raw,1.2,10.0,True
+Easy,statisticians__task1,structured,1.2,10.0,True
+Easy,statisticians__task1,raw,1.3,10.0,True
+Easy,statisticians__task1,structured,1.3,10.0,True
+Easy,statisticians__task1,raw,1.4,10.0,True
+Easy,statisticians__task1,structured,1.4,10.0,True
+Easy,statisticians__task1,raw,1.5,10.0,True
+Easy,statisticians__task1,structured,1.5,10.0,False
+Easy,statisticians__task1,raw,2.1,10.0,True
+Easy,statisticians__task1,structured,2.1,10.0,False
+Easy,statisticians__task1,raw,2.2,10.0,False
+Easy,statisticians__task1,structured,2.2,10.0,False
+Easy,statisticians__task1,raw,2.3,10.0,False
+Easy,statisticians__task1,structured,2.3,10.0,False
+Easy,statisticians__task1,raw,2.4,10.0,True
+Easy,statisticians__task1,structured,2.4,10.0,False
+Easy,statisticians__task1,raw,3.1,9.0,False
+Easy,statisticians__task1,structured,3.1,9.0,False
+Easy,statisticians__task1,raw,3.2,9.0,False
+Easy,statisticians__task1,structured,3.2,9.0,False
+Easy,statisticians__task1,raw,3.3,9.0,False
+Easy,statisticians__task1,structured,3.3,9.0,False
+Easy,statisticians__task1,raw,3.4,9.0,False
+Easy,statisticians__task1,structured,3.4,9.0,False
+Easy,statisticians__task1,raw,4.1,8.0,True
+Easy,statisticians__task1,structured,4.1,8.0,False
+Easy,statisticians__task1,raw,4.2,8.0,False
+Easy,statisticians__task1,structured,4.2,8.0,False
+Easy,statisticians__task1,raw,4.3,8.0,True
+Easy,statisticians__task1,structured,4.3,8.0,False
+Easy,statisticians__task1,raw,4.4,8.0,True
+Easy,statisticians__task1,structured,4.4,8.0,False
+Easy,statisticians__task1,raw,5.1,8.0,False
+Easy,statisticians__task1,structured,5.1,8.0,False
+Easy,statisticians__task1,raw,5.2,8.0,False
+Easy,statisticians__task1,structured,5.2,8.0,True
+Easy,statisticians__task1,raw,5.3,8.0,False
+Easy,statisticians__task1,structured,5.3,8.0,False
+Easy,statisticians__task1,raw,6.1,6.0,True
+Easy,statisticians__task1,structured,6.1,6.0,False
+Easy,statisticians__task1,raw,6.2,6.0,True
+Easy,statisticians__task1,structured,6.2,6.0,False
+Easy,statisticians__task1,raw,6.3,6.0,False
+Easy,statisticians__task1,structured,6.3,6.0,False
+Easy,statisticians__task1,raw,6.4,6.0,True
+Easy,statisticians__task1,structured,6.4,6.0,False
+Easy,statisticians__task1,raw,7.1,6.0,True
+Easy,statisticians__task1,structured,7.1,6.0,False
+Easy,statisticians__task1,raw,7.2,6.0,True
+Easy,statisticians__task1,structured,7.2,6.0,False
+Easy,statisticians__task1,raw,7.3,6.0,True
+Easy,statisticians__task1,structured,7.3,6.0,False
+Easy,statisticians__task1,raw,7.4,6.0,True
+Easy,statisticians__task1,structured,7.4,6.0,False
+Easy,statisticians__task1,raw,8.1,6.0,False
+Easy,statisticians__task1,structured,8.1,6.0,False
+Easy,statisticians__task1,raw,8.2,6.0,True
+Easy,statisticians__task1,structured,8.2,6.0,False
+Easy,statisticians__task1,raw,8.3,6.0,True
+Easy,statisticians__task1,structured,8.3,6.0,False
+Easy,statisticians__task1,raw,8.4,6.0,True
+Easy,statisticians__task1,structured,8.4,6.0,False
+Easy,statisticians__task1,raw,9.1,8.0,True
+Easy,statisticians__task1,structured,9.1,8.0,True
+Easy,statisticians__task1,raw,9.2,8.0,False
+Easy,statisticians__task1,structured,9.2,8.0,True
+Easy,statisticians__task1,raw,9.3,8.0,False
+Easy,statisticians__task1,structured,9.3,8.0,True
+Easy,statisticians__task1,raw,9.4,8.0,True
+Easy,statisticians__task1,structured,9.4,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,1.1,10.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,1.1,10.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,1.2,10.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,1.2,10.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,1.3,10.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,1.3,10.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,1.4,10.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,1.4,10.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,2.1,10.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,2.1,10.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,2.2,10.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,2.2,10.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,2.3,10.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,2.3,10.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,2.4,10.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,2.4,10.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,3.1,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,3.1,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,3.2,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,3.2,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,3.3,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,3.3,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,3.4,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,3.4,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,4.1,9.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,4.1,9.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,4.2,9.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,4.2,9.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,4.3,9.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,4.3,9.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,4.4,9.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,4.4,9.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,5.1,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,5.1,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,5.2,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,5.2,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,5.3,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,5.3,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,5.4,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,5.4,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,5.5,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,5.5,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,6.1,7.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,6.1,7.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,6.2,7.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,6.2,7.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,6.3,7.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,6.3,7.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,6.4,7.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,6.4,7.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,7.1,7.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,7.1,7.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,7.2,7.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,7.2,7.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,7.3,7.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,7.3,7.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,7.4,7.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,7.4,7.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,8.1,8.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,8.1,8.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,8.2,8.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,8.2,8.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,8.3,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,8.3,8.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,8.4,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,8.4,8.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,9.1,6.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,9.1,6.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,9.2,6.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,9.2,6.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,9.3,6.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,9.3,6.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,9.4,6.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,9.4,6.0,True
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,raw,9.5,6.0,False
+Easy,secretaries_and_administrative_assistants_except_legal_medical_and_executive__task2,structured,9.5,6.0,False
+Easy,mechanical_engineers__task3,raw,1.1,5.0,True
+Easy,mechanical_engineers__task3,structured,1.1,5.0,True
+Easy,mechanical_engineers__task3,raw,1.2,5.0,True
+Easy,mechanical_engineers__task3,structured,1.2,5.0,True
+Easy,mechanical_engineers__task3,raw,1.3,5.0,True
+Easy,mechanical_engineers__task3,structured,1.3,5.0,True
+Easy,mechanical_engineers__task3,raw,2.1,10.0,True
+Easy,mechanical_engineers__task3,structured,2.1,10.0,True
+Easy,mechanical_engineers__task3,raw,2.2,10.0,True
+Easy,mechanical_engineers__task3,structured,2.2,10.0,True
+Easy,mechanical_engineers__task3,raw,2.3,10.0,True
+Easy,mechanical_engineers__task3,structured,2.3,10.0,True
+Easy,mechanical_engineers__task3,raw,3.1,7.0,True
+Easy,mechanical_engineers__task3,structured,3.1,7.0,True
+Easy,mechanical_engineers__task3,raw,3.2,7.0,True
+Easy,mechanical_engineers__task3,structured,3.2,7.0,True
+Easy,mechanical_engineers__task3,raw,3.3,7.0,True
+Easy,mechanical_engineers__task3,structured,3.3,7.0,True
+Easy,mechanical_engineers__task3,raw,3.4,7.0,True
+Easy,mechanical_engineers__task3,structured,3.4,7.0,True
+Easy,mechanical_engineers__task3,raw,4.1,6.0,True
+Easy,mechanical_engineers__task3,structured,4.1,6.0,True
+Easy,mechanical_engineers__task3,raw,4.2,6.0,True
+Easy,mechanical_engineers__task3,structured,4.2,6.0,True
+Easy,mechanical_engineers__task3,raw,4.3,6.0,True
+Easy,mechanical_engineers__task3,structured,4.3,6.0,True
+Easy,mechanical_engineers__task3,raw,5.1,7.0,False
+Easy,mechanical_engineers__task3,structured,5.1,7.0,False
+Easy,mechanical_engineers__task3,raw,5.2,7.0,False
+Easy,mechanical_engineers__task3,structured,5.2,7.0,False
+Easy,mechanical_engineers__task3,raw,5.3,7.0,True
+Easy,mechanical_engineers__task3,structured,5.3,7.0,True
+Easy,mechanical_engineers__task3,raw,6.1,9.0,False
+Easy,mechanical_engineers__task3,structured,6.1,9.0,False
+Easy,mechanical_engineers__task3,raw,6.2,9.0,True
+Easy,mechanical_engineers__task3,structured,6.2,9.0,True
+Easy,mechanical_engineers__task3,raw,6.3,9.0,False
+Easy,mechanical_engineers__task3,structured,6.3,9.0,False
+Easy,mechanical_engineers__task3,raw,7.1,9.0,True
+Easy,mechanical_engineers__task3,structured,7.1,9.0,True
+Easy,mechanical_engineers__task3,raw,7.2,9.0,True
+Easy,mechanical_engineers__task3,structured,7.2,9.0,False
+Easy,mechanical_engineers__task3,raw,7.3,9.0,True
+Easy,mechanical_engineers__task3,structured,7.3,9.0,True
+Easy,mechanical_engineers__task3,raw,8.1,6.0,True
+Easy,mechanical_engineers__task3,structured,8.1,6.0,True
+Easy,mechanical_engineers__task3,raw,8.2,6.0,False
+Easy,mechanical_engineers__task3,structured,8.2,6.0,False
+Easy,mechanical_engineers__task3,raw,8.3,6.0,True
+Easy,mechanical_engineers__task3,structured,8.3,6.0,True
+Easy,mechanical_engineers__task3,raw,9.1,8.0,False
+Easy,mechanical_engineers__task3,structured,9.1,8.0,False
+Easy,mechanical_engineers__task3,raw,9.2,8.0,False
+Easy,mechanical_engineers__task3,structured,9.2,8.0,False
+Easy,mechanical_engineers__task3,raw,9.3,8.0,True
+Easy,mechanical_engineers__task3,structured,9.3,8.0,False
+Easy,mechanical_engineers__task3,raw,10.1,7.0,False
+Easy,mechanical_engineers__task3,structured,10.1,7.0,False
+Easy,mechanical_engineers__task3,raw,10.2,7.0,True
+Easy,mechanical_engineers__task3,structured,10.2,7.0,True
+Easy,mechanical_engineers__task3,raw,10.3,7.0,True
+Easy,mechanical_engineers__task3,structured,10.3,7.0,True
+Easy,online_merchants__task2,raw,1.1,9.0,True
+Easy,online_merchants__task2,structured,1.1,9.0,True
+Easy,online_merchants__task2,raw,1.2,9.0,True
+Easy,online_merchants__task2,structured,1.2,9.0,True
+Easy,online_merchants__task2,raw,1.3,9.0,True
+Easy,online_merchants__task2,structured,1.3,9.0,True
+Easy,online_merchants__task2,raw,2.1,7.0,True
+Easy,online_merchants__task2,structured,2.1,7.0,True
+Easy,online_merchants__task2,raw,2.2,7.0,True
+Easy,online_merchants__task2,structured,2.2,7.0,True
+Easy,online_merchants__task2,raw,2.3,7.0,True
+Easy,online_merchants__task2,structured,2.3,7.0,True
+Easy,online_merchants__task2,raw,3.1,10.0,True
+Easy,online_merchants__task2,structured,3.1,10.0,False
+Easy,online_merchants__task2,raw,3.2,10.0,False
+Easy,online_merchants__task2,structured,3.2,10.0,True
+Easy,online_merchants__task2,raw,3.3,10.0,True
+Easy,online_merchants__task2,structured,3.3,10.0,True
+Easy,online_merchants__task2,raw,4.1,9.0,True
+Easy,online_merchants__task2,structured,4.1,9.0,True
+Easy,online_merchants__task2,raw,4.2,9.0,True
+Easy,online_merchants__task2,structured,4.2,9.0,True
+Easy,online_merchants__task2,raw,4.3,9.0,True
+Easy,online_merchants__task2,structured,4.3,9.0,True
+Easy,online_merchants__task2,raw,5.1,7.0,True
+Easy,online_merchants__task2,structured,5.1,7.0,True
+Easy,online_merchants__task2,raw,5.2,7.0,True
+Easy,online_merchants__task2,structured,5.2,7.0,True
+Easy,online_merchants__task2,raw,5.3,7.0,True
+Easy,online_merchants__task2,structured,5.3,7.0,False
+Easy,online_merchants__task2,raw,6.1,10.0,False
+Easy,online_merchants__task2,structured,6.1,10.0,True
+Easy,online_merchants__task2,raw,6.2,10.0,False
+Easy,online_merchants__task2,structured,6.2,10.0,True
+Easy,online_merchants__task2,raw,6.3,10.0,False
+Easy,online_merchants__task2,structured,6.3,10.0,True
+Easy,online_merchants__task2,raw,7.1,8.0,False
+Easy,online_merchants__task2,structured,7.1,8.0,True
+Easy,online_merchants__task2,raw,7.2,8.0,False
+Easy,online_merchants__task2,structured,7.2,8.0,False
+Easy,online_merchants__task2,raw,7.3,8.0,True
+Easy,online_merchants__task2,structured,7.3,8.0,True
+Easy,online_merchants__task2,raw,7.4,8.0,True
+Easy,online_merchants__task2,structured,7.4,8.0,True
+Easy,online_merchants__task2,raw,8.1,10.0,True
+Easy,online_merchants__task2,structured,8.1,10.0,True
+Easy,online_merchants__task2,raw,8.2,10.0,True
+Easy,online_merchants__task2,structured,8.2,10.0,True
+Easy,online_merchants__task2,raw,8.3,10.0,True
+Easy,online_merchants__task2,structured,8.3,10.0,True
+Easy,online_merchants__task2,raw,9.1,8.0,True
+Easy,online_merchants__task2,structured,9.1,8.0,True
+Easy,online_merchants__task2,raw,9.2,8.0,True
+Easy,online_merchants__task2,structured,9.2,8.0,True
+Easy,online_merchants__task2,raw,9.3,8.0,True
+Easy,online_merchants__task2,structured,9.3,8.0,True
+Easy,online_merchants__task2,raw,10.1,8.0,True
+Easy,online_merchants__task2,structured,10.1,8.0,True
+Easy,online_merchants__task2,raw,10.2,8.0,False
+Easy,online_merchants__task2,structured,10.2,8.0,False
+Easy,online_merchants__task2,raw,10.3,8.0,True
+Easy,online_merchants__task2,structured,10.3,8.0,True
+Easy,online_merchants__task2,raw,11.1,7.0,True
+Easy,online_merchants__task2,structured,11.1,7.0,True
+Easy,online_merchants__task2,raw,11.2,7.0,True
+Easy,online_merchants__task2,structured,11.2,7.0,True
+Easy,online_merchants__task2,raw,11.3,7.0,True
+Easy,online_merchants__task2,structured,11.3,7.0,True
+Easy,online_merchants__task2,raw,12.1,6.0,True
+Easy,online_merchants__task2,structured,12.1,6.0,True
+Easy,online_merchants__task2,raw,12.2,6.0,False
+Easy,online_merchants__task2,structured,12.2,6.0,False
+Easy,online_merchants__task2,raw,12.3,6.0,False
+Easy,online_merchants__task2,structured,12.3,6.0,False
+Easy,online_merchants__task2,raw,13.1,5.0,False
+Easy,online_merchants__task2,structured,13.1,5.0,False
+Easy,online_merchants__task2,raw,13.2,5.0,True
+Easy,online_merchants__task2,structured,13.2,5.0,True
+Easy,online_merchants__task2,raw,13.3,5.0,False
+Easy,online_merchants__task2,structured,13.3,5.0,True
+Easy,online_merchants__task2,raw,14.1,8.0,False
+Easy,online_merchants__task2,structured,14.1,8.0,False
+Easy,online_merchants__task2,raw,14.2,8.0,False
+Easy,online_merchants__task2,structured,14.2,8.0,False
+Easy,online_merchants__task2,raw,14.3,8.0,False
+Easy,online_merchants__task2,structured,14.3,8.0,False
+Easy,online_merchants__task2,raw,15.1,9.0,True
+Easy,online_merchants__task2,structured,15.1,9.0,True
+Easy,online_merchants__task2,raw,15.2,9.0,False
+Easy,online_merchants__task2,structured,15.2,9.0,True
+Easy,online_merchants__task2,raw,15.3,9.0,False
+Easy,online_merchants__task2,structured,15.3,9.0,True
+Easy,online_merchants__task2,raw,16.1,6.0,False
+Easy,online_merchants__task2,structured,16.1,6.0,True
+Easy,online_merchants__task2,raw,16.2,6.0,True
+Easy,online_merchants__task2,structured,16.2,6.0,True
+Easy,online_merchants__task2,raw,16.3,6.0,True
+Easy,online_merchants__task2,structured,16.3,6.0,True
+Easy,online_merchants__task2,raw,17.1,10.0,True
+Easy,online_merchants__task2,structured,17.1,10.0,True
+Easy,online_merchants__task2,raw,17.2,10.0,True
+Easy,online_merchants__task2,structured,17.2,10.0,True
+Easy,online_merchants__task2,raw,17.3,10.0,True
+Easy,online_merchants__task2,structured,17.3,10.0,True
+Easy,online_merchants__task2,raw,18.1,9.0,True
+Easy,online_merchants__task2,structured,18.1,9.0,True
+Easy,online_merchants__task2,raw,18.2,9.0,False
+Easy,online_merchants__task2,structured,18.2,9.0,False
+Easy,online_merchants__task2,raw,18.3,9.0,True
+Easy,online_merchants__task2,structured,18.3,9.0,True
+Easy,online_merchants__task2,raw,19.1,9.0,True
+Easy,online_merchants__task2,structured,19.1,9.0,True
+Easy,online_merchants__task2,raw,19.2,9.0,True
+Easy,online_merchants__task2,structured,19.2,9.0,True
+Easy,online_merchants__task2,raw,19.3,9.0,True
+Easy,online_merchants__task2,structured,19.3,9.0,True
+Easy,online_merchants__task2,raw,19.4,9.0,True
+Easy,online_merchants__task2,structured,19.4,9.0,True
+Easy,online_merchants__task2,raw,19.5,9.0,True
+Easy,online_merchants__task2,structured,19.5,9.0,False
+Easy,online_merchants__task2,raw,20.1,10.0,False
+Easy,online_merchants__task2,structured,20.1,10.0,True
+Easy,online_merchants__task2,raw,20.2,10.0,False
+Easy,online_merchants__task2,structured,20.2,10.0,True
+Easy,online_merchants__task2,raw,20.3,10.0,False
+Easy,online_merchants__task2,structured,20.3,10.0,False
+Easy,online_merchants__task2,raw,20.4,10.0,True
+Easy,online_merchants__task2,structured,20.4,10.0,True
+Easy,online_merchants__task2,raw,21.1,8.0,True
+Easy,online_merchants__task2,structured,21.1,8.0,True
+Easy,online_merchants__task2,raw,21.2,8.0,True
+Easy,online_merchants__task2,structured,21.2,8.0,True
+Easy,online_merchants__task2,raw,21.3,8.0,True
+Easy,online_merchants__task2,structured,21.3,8.0,False
+Easy,online_merchants__task3,raw,1.1,10.0,False
+Easy,online_merchants__task3,structured,1.1,10.0,True
+Easy,online_merchants__task3,raw,1.2,10.0,False
+Easy,online_merchants__task3,structured,1.2,10.0,False
+Easy,online_merchants__task3,raw,1.3,10.0,True
+Easy,online_merchants__task3,structured,1.3,10.0,True
+Easy,online_merchants__task3,raw,2.1,9.0,True
+Easy,online_merchants__task3,structured,2.1,9.0,True
+Easy,online_merchants__task3,raw,2.2,9.0,True
+Easy,online_merchants__task3,structured,2.2,9.0,True
+Easy,online_merchants__task3,raw,2.3,9.0,False
+Easy,online_merchants__task3,structured,2.3,9.0,False
+Easy,online_merchants__task3,raw,3.1,10.0,False
+Easy,online_merchants__task3,structured,3.1,10.0,False
+Easy,online_merchants__task3,raw,3.2,10.0,True
+Easy,online_merchants__task3,structured,3.2,10.0,True
+Easy,online_merchants__task3,raw,3.3,10.0,False
+Easy,online_merchants__task3,structured,3.3,10.0,False
+Easy,online_merchants__task3,raw,4.1,10.0,False
+Easy,online_merchants__task3,structured,4.1,10.0,False
+Easy,online_merchants__task3,raw,4.2,10.0,False
+Easy,online_merchants__task3,structured,4.2,10.0,False
+Easy,online_merchants__task3,raw,4.3,10.0,False
+Easy,online_merchants__task3,structured,4.3,10.0,False
+Easy,online_merchants__task3,raw,5.1,8.0,False
+Easy,online_merchants__task3,structured,5.1,8.0,False
+Easy,online_merchants__task3,raw,5.2,8.0,False
+Easy,online_merchants__task3,structured,5.2,8.0,True
+Easy,online_merchants__task3,raw,5.3,8.0,True
+Easy,online_merchants__task3,structured,5.3,8.0,True
+Easy,online_merchants__task3,raw,6.1,7.0,False
+Easy,online_merchants__task3,structured,6.1,7.0,False
+Easy,online_merchants__task3,raw,6.2,7.0,True
+Easy,online_merchants__task3,structured,6.2,7.0,True
+Easy,online_merchants__task3,raw,6.3,7.0,True
+Easy,online_merchants__task3,structured,6.3,7.0,True
+Easy,online_merchants__task3,raw,7.1,8.0,False
+Easy,online_merchants__task3,structured,7.1,8.0,False
+Easy,online_merchants__task3,raw,7.2,8.0,True
+Easy,online_merchants__task3,structured,7.2,8.0,True
+Easy,online_merchants__task3,raw,7.3,8.0,True
+Easy,online_merchants__task3,structured,7.3,8.0,True
+Easy,online_merchants__task3,raw,8.1,8.0,False
+Easy,online_merchants__task3,structured,8.1,8.0,False
+Easy,online_merchants__task3,raw,8.2,8.0,True
+Easy,online_merchants__task3,structured,8.2,8.0,True
+Easy,online_merchants__task3,raw,8.3,8.0,False
+Easy,online_merchants__task3,structured,8.3,8.0,False
+Easy,online_merchants__task3,raw,9.1,7.0,False
+Easy,online_merchants__task3,structured,9.1,7.0,False
+Easy,online_merchants__task3,raw,9.2,7.0,False
+Easy,online_merchants__task3,structured,9.2,7.0,False
+Easy,online_merchants__task3,raw,9.3,7.0,False
+Easy,online_merchants__task3,structured,9.3,7.0,True
+Easy,online_merchants__task3,raw,10.1,6.0,False
+Easy,online_merchants__task3,structured,10.1,6.0,False
+Easy,online_merchants__task3,raw,10.2,6.0,True
+Easy,online_merchants__task3,structured,10.2,6.0,False
+Easy,online_merchants__task3,raw,10.3,6.0,False
+Easy,online_merchants__task3,structured,10.3,6.0,False
+Easy,online_merchants__task3,raw,11.1,9.0,True
+Easy,online_merchants__task3,structured,11.1,9.0,True
+Easy,online_merchants__task3,raw,11.2,9.0,False
+Easy,online_merchants__task3,structured,11.2,9.0,False
+Easy,online_merchants__task3,raw,11.3,9.0,False
+Easy,online_merchants__task3,structured,11.3,9.0,False
+Easy,online_merchants__task3,raw,12.1,6.0,True
+Easy,online_merchants__task3,structured,12.1,6.0,True
+Easy,online_merchants__task3,raw,12.2,6.0,True
+Easy,online_merchants__task3,structured,12.2,6.0,True
+Easy,online_merchants__task3,raw,12.3,6.0,False
+Easy,online_merchants__task3,structured,12.3,6.0,False
+Easy,online_merchants__task3,raw,13.1,7.0,True
+Easy,online_merchants__task3,structured,13.1,7.0,False
+Easy,online_merchants__task3,raw,13.2,7.0,False
+Easy,online_merchants__task3,structured,13.2,7.0,False
+Easy,online_merchants__task3,raw,13.3,7.0,True
+Easy,online_merchants__task3,structured,13.3,7.0,True
+Easy,online_merchants__task3,raw,14.1,7.0,True
+Easy,online_merchants__task3,structured,14.1,7.0,True
+Easy,online_merchants__task3,raw,14.2,7.0,False
+Easy,online_merchants__task3,structured,14.2,7.0,False
+Easy,online_merchants__task3,raw,14.3,7.0,True
+Easy,online_merchants__task3,structured,14.3,7.0,True
+Easy,online_merchants__task3,raw,15.1,5.0,True
+Easy,online_merchants__task3,structured,15.1,5.0,True
+Easy,online_merchants__task3,raw,15.2,5.0,True
+Easy,online_merchants__task3,structured,15.2,5.0,True
+Easy,online_merchants__task3,raw,15.3,5.0,False
+Easy,online_merchants__task3,structured,15.3,5.0,False
+Easy,online_merchants__task3,raw,16.1,9.0,False
+Easy,online_merchants__task3,structured,16.1,9.0,False
+Easy,online_merchants__task3,raw,16.2,9.0,False
+Easy,online_merchants__task3,structured,16.2,9.0,False
+Easy,online_merchants__task3,raw,16.3,9.0,False
+Easy,online_merchants__task3,structured,16.3,9.0,False
+Easy,online_merchants__task3,raw,17.1,8.0,True
+Easy,online_merchants__task3,structured,17.1,8.0,True
+Easy,online_merchants__task3,raw,17.2,8.0,True
+Easy,online_merchants__task3,structured,17.2,8.0,False
+Easy,online_merchants__task3,raw,17.3,8.0,False
+Easy,online_merchants__task3,structured,17.3,8.0,False
+Easy,online_merchants__task3,raw,18.1,9.0,True
+Easy,online_merchants__task3,structured,18.1,9.0,True
+Easy,online_merchants__task3,raw,18.2,9.0,True
+Easy,online_merchants__task3,structured,18.2,9.0,True
+Easy,online_merchants__task3,raw,18.3,9.0,True
+Easy,online_merchants__task3,structured,18.3,9.0,True
+Easy,online_merchants__task3,raw,18.4,9.0,True
+Easy,online_merchants__task3,structured,18.4,9.0,True
+Easy,online_merchants__task3,raw,18.5,9.0,True
+Easy,online_merchants__task3,structured,18.5,9.0,True
+Easy,online_merchants__task3,raw,19.1,8.0,True
+Easy,online_merchants__task3,structured,19.1,8.0,True
+Easy,online_merchants__task3,raw,19.2,8.0,True
+Easy,online_merchants__task3,structured,19.2,8.0,True
+Easy,online_merchants__task3,raw,19.3,8.0,False
+Easy,online_merchants__task3,structured,19.3,8.0,False
+Easy,online_merchants__task3,raw,20.1,7.0,False
+Easy,online_merchants__task3,structured,20.1,7.0,False
+Easy,online_merchants__task3,raw,20.2,7.0,False
+Easy,online_merchants__task3,structured,20.2,7.0,False
+Easy,online_merchants__task3,raw,20.3,7.0,True
+Easy,online_merchants__task3,structured,20.3,7.0,True
+Easy,online_merchants__task3,raw,21.1,8.0,False
+Easy,online_merchants__task3,structured,21.1,8.0,False
+Easy,online_merchants__task3,raw,21.2,8.0,False
+Easy,online_merchants__task3,structured,21.2,8.0,False
+Easy,online_merchants__task3,raw,21.3,8.0,False
+Easy,online_merchants__task3,structured,21.3,8.0,False
+Easy,online_merchants__task3,raw,21.4,8.0,False
+Easy,online_merchants__task3,structured,21.4,8.0,False
+Easy,data_entry_keyers__task2,raw,1.1,10.0,True
+Easy,data_entry_keyers__task2,structured,1.1,10.0,True
+Easy,data_entry_keyers__task2,raw,1.2,10.0,True
+Easy,data_entry_keyers__task2,structured,1.2,10.0,True
+Easy,data_entry_keyers__task2,raw,1.3,10.0,True
+Easy,data_entry_keyers__task2,structured,1.3,10.0,True
+Easy,data_entry_keyers__task2,raw,2.1,9.0,True
+Easy,data_entry_keyers__task2,structured,2.1,9.0,True
+Easy,data_entry_keyers__task2,raw,2.2,9.0,True
+Easy,data_entry_keyers__task2,structured,2.2,9.0,True
+Easy,data_entry_keyers__task2,raw,2.3,9.0,False
+Easy,data_entry_keyers__task2,structured,2.3,9.0,False
+Easy,data_entry_keyers__task2,raw,3.1,10.0,True
+Easy,data_entry_keyers__task2,structured,3.1,10.0,True
+Easy,data_entry_keyers__task2,raw,3.2,10.0,True
+Easy,data_entry_keyers__task2,structured,3.2,10.0,True
+Easy,data_entry_keyers__task2,raw,3.3,10.0,True
+Easy,data_entry_keyers__task2,structured,3.3,10.0,False
+Easy,data_entry_keyers__task2,raw,3.4,10.0,False
+Easy,data_entry_keyers__task2,structured,3.4,10.0,False
+Easy,data_entry_keyers__task2,raw,4.1,9.0,True
+Easy,data_entry_keyers__task2,structured,4.1,9.0,True
+Easy,data_entry_keyers__task2,raw,4.2,9.0,True
+Easy,data_entry_keyers__task2,structured,4.2,9.0,True
+Easy,data_entry_keyers__task2,raw,4.3,9.0,True
+Easy,data_entry_keyers__task2,structured,4.3,9.0,True
+Easy,data_entry_keyers__task2,raw,4.4,9.0,True
+Easy,data_entry_keyers__task2,structured,4.4,9.0,True
+Easy,data_entry_keyers__task2,raw,4.5,9.0,False
+Easy,data_entry_keyers__task2,structured,4.5,9.0,False
+Easy,data_entry_keyers__task2,raw,5.1,10.0,True
+Easy,data_entry_keyers__task2,structured,5.1,10.0,True
+Easy,data_entry_keyers__task2,raw,5.2,10.0,True
+Easy,data_entry_keyers__task2,structured,5.2,10.0,False
+Easy,data_entry_keyers__task2,raw,5.3,10.0,True
+Easy,data_entry_keyers__task2,structured,5.3,10.0,True
+Easy,data_entry_keyers__task2,raw,5.4,10.0,False
+Easy,data_entry_keyers__task2,structured,5.4,10.0,False
+Easy,data_entry_keyers__task2,raw,6.1,9.0,True
+Easy,data_entry_keyers__task2,structured,6.1,9.0,True
+Easy,data_entry_keyers__task2,raw,6.2,9.0,True
+Easy,data_entry_keyers__task2,structured,6.2,9.0,False
+Easy,data_entry_keyers__task2,raw,6.3,9.0,True
+Easy,data_entry_keyers__task2,structured,6.3,9.0,True
+Easy,data_entry_keyers__task2,raw,6.4,9.0,False
+Easy,data_entry_keyers__task2,structured,6.4,9.0,False
+Easy,data_entry_keyers__task2,raw,7.1,9.0,True
+Easy,data_entry_keyers__task2,structured,7.1,9.0,True
+Easy,data_entry_keyers__task2,raw,7.2,9.0,True
+Easy,data_entry_keyers__task2,structured,7.2,9.0,True
+Easy,data_entry_keyers__task2,raw,7.3,9.0,True
+Easy,data_entry_keyers__task2,structured,7.3,9.0,True
+Easy,data_entry_keyers__task2,raw,7.4,9.0,False
+Easy,data_entry_keyers__task2,structured,7.4,9.0,False
+Easy,data_entry_keyers__task2,raw,7.5,9.0,False
+Easy,data_entry_keyers__task2,structured,7.5,9.0,True
+Easy,data_entry_keyers__task2,raw,8.1,10.0,True
+Easy,data_entry_keyers__task2,structured,8.1,10.0,True
+Easy,data_entry_keyers__task2,raw,8.2,10.0,True
+Easy,data_entry_keyers__task2,structured,8.2,10.0,True
+Easy,data_entry_keyers__task2,raw,8.3,10.0,True
+Easy,data_entry_keyers__task2,structured,8.3,10.0,True
+Easy,data_entry_keyers__task2,raw,8.4,10.0,True
+Easy,data_entry_keyers__task2,structured,8.4,10.0,True
+Easy,data_entry_keyers__task2,raw,9.1,10.0,True
+Easy,data_entry_keyers__task2,structured,9.1,10.0,True
+Easy,data_entry_keyers__task2,raw,9.2,10.0,True
+Easy,data_entry_keyers__task2,structured,9.2,10.0,True
+Easy,data_entry_keyers__task2,raw,9.3,10.0,False
+Easy,data_entry_keyers__task2,structured,9.3,10.0,True
+Easy,data_entry_keyers__task2,raw,9.4,10.0,False
+Easy,data_entry_keyers__task2,structured,9.4,10.0,False
+Easy,data_entry_keyers__task2,raw,10.1,9.0,True
+Easy,data_entry_keyers__task2,structured,10.1,9.0,True
+Easy,data_entry_keyers__task2,raw,10.2,9.0,True
+Easy,data_entry_keyers__task2,structured,10.2,9.0,True
+Easy,data_entry_keyers__task2,raw,10.3,9.0,False
+Easy,data_entry_keyers__task2,structured,10.3,9.0,True
+Easy,data_entry_keyers__task2,raw,10.4,9.0,False
+Easy,data_entry_keyers__task2,structured,10.4,9.0,False
+Easy,data_entry_keyers__task2,raw,11.1,8.0,True
+Easy,data_entry_keyers__task2,structured,11.1,8.0,False
+Easy,data_entry_keyers__task2,raw,11.2,8.0,False
+Easy,data_entry_keyers__task2,structured,11.2,8.0,False
+Easy,data_entry_keyers__task2,raw,11.3,8.0,True
+Easy,data_entry_keyers__task2,structured,11.3,8.0,True
+Easy,data_entry_keyers__task2,raw,12.1,8.0,True
+Easy,data_entry_keyers__task2,structured,12.1,8.0,True
+Easy,data_entry_keyers__task2,raw,12.2,8.0,True
+Easy,data_entry_keyers__task2,structured,12.2,8.0,True
+Easy,data_entry_keyers__task2,raw,12.3,8.0,True
+Easy,data_entry_keyers__task2,structured,12.3,8.0,True
+Easy,data_entry_keyers__task2,raw,12.4,8.0,False
+Easy,data_entry_keyers__task2,structured,12.4,8.0,False
+Easy,data_entry_keyers__task2,raw,13.1,7.0,True
+Easy,data_entry_keyers__task2,structured,13.1,7.0,True
+Easy,data_entry_keyers__task2,raw,13.2,7.0,True
+Easy,data_entry_keyers__task2,structured,13.2,7.0,True
+Easy,data_entry_keyers__task2,raw,14.1,8.0,True
+Easy,data_entry_keyers__task2,structured,14.1,8.0,True
+Easy,data_entry_keyers__task2,raw,14.2,8.0,True
+Easy,data_entry_keyers__task2,structured,14.2,8.0,True
+Easy,data_entry_keyers__task2,raw,14.3,8.0,True
+Easy,data_entry_keyers__task2,structured,14.3,8.0,True
+Easy,data_entry_keyers__task2,raw,14.4,8.0,True
+Easy,data_entry_keyers__task2,structured,14.4,8.0,True
+Easy,data_entry_keyers__task2,raw,15.1,8.0,True
+Easy,data_entry_keyers__task2,structured,15.1,8.0,True
+Easy,data_entry_keyers__task2,raw,15.2,8.0,True
+Easy,data_entry_keyers__task2,structured,15.2,8.0,True
+Easy,data_entry_keyers__task2,raw,15.3,8.0,True
+Easy,data_entry_keyers__task2,structured,15.3,8.0,True
+Easy,data_entry_keyers__task2,raw,16.1,8.0,True
+Easy,data_entry_keyers__task2,structured,16.1,8.0,False
+Easy,data_entry_keyers__task2,raw,16.2,8.0,True
+Easy,data_entry_keyers__task2,structured,16.2,8.0,True
+Easy,data_entry_keyers__task2,raw,16.3,8.0,True
+Easy,data_entry_keyers__task2,structured,16.3,8.0,True
+Easy,data_entry_keyers__task2,raw,17.1,9.0,True
+Easy,data_entry_keyers__task2,structured,17.1,9.0,True
+Easy,data_entry_keyers__task2,raw,17.2,9.0,True
+Easy,data_entry_keyers__task2,structured,17.2,9.0,False
+Easy,data_entry_keyers__task2,raw,17.3,9.0,True
+Easy,data_entry_keyers__task2,structured,17.3,9.0,True
+Easy,data_entry_keyers__task2,raw,18.1,9.0,True
+Easy,data_entry_keyers__task2,structured,18.1,9.0,True
+Easy,data_entry_keyers__task2,raw,18.2,9.0,True
+Easy,data_entry_keyers__task2,structured,18.2,9.0,True
+Easy,data_entry_keyers__task2,raw,18.3,9.0,True
+Easy,data_entry_keyers__task2,structured,18.3,9.0,True
+Easy,data_entry_keyers__task2,raw,19.1,8.0,True
+Easy,data_entry_keyers__task2,structured,19.1,8.0,True
+Easy,data_entry_keyers__task2,raw,19.2,8.0,True
+Easy,data_entry_keyers__task2,structured,19.2,8.0,True
+Easy,data_entry_keyers__task2,raw,19.3,8.0,False
+Easy,data_entry_keyers__task2,structured,19.3,8.0,False
+Easy,data_entry_keyers__task2,raw,19.4,8.0,False
+Easy,data_entry_keyers__task2,structured,19.4,8.0,False
+Easy,data_entry_keyers__task2,raw,20.1,8.0,True
+Easy,data_entry_keyers__task2,structured,20.1,8.0,True
+Easy,data_entry_keyers__task2,raw,20.2,8.0,True
+Easy,data_entry_keyers__task2,structured,20.2,8.0,True
+Easy,data_entry_keyers__task2,raw,20.3,8.0,True
+Easy,data_entry_keyers__task2,structured,20.3,8.0,True
+Easy,data_entry_keyers__task2,raw,20.4,8.0,True
+Easy,data_entry_keyers__task2,structured,20.4,8.0,True
+Easy,data_entry_keyers__task2,raw,21.1,6.0,True
+Easy,data_entry_keyers__task2,structured,21.1,6.0,True
+Easy,data_entry_keyers__task2,raw,21.2,6.0,True
+Easy,data_entry_keyers__task2,structured,21.2,6.0,True
+Easy,data_entry_keyers__task2,raw,21.3,6.0,True
+Easy,data_entry_keyers__task2,structured,21.3,6.0,True
+Easy,customer_service_representatives__task2,raw,1.1,5.0,True
+Easy,customer_service_representatives__task2,structured,1.1,5.0,True
+Easy,customer_service_representatives__task2,raw,1.2,5.0,True
+Easy,customer_service_representatives__task2,structured,1.2,5.0,True
+Easy,customer_service_representatives__task2,raw,2.1,10.0,False
+Easy,customer_service_representatives__task2,structured,2.1,10.0,False
+Easy,customer_service_representatives__task2,raw,2.2,10.0,False
+Easy,customer_service_representatives__task2,structured,2.2,10.0,False
+Easy,customer_service_representatives__task2,raw,2.3,10.0,False
+Easy,customer_service_representatives__task2,structured,2.3,10.0,False
+Easy,customer_service_representatives__task2,raw,2.4,10.0,False
+Easy,customer_service_representatives__task2,structured,2.4,10.0,False
+Easy,customer_service_representatives__task2,raw,3.1,8.0,False
+Easy,customer_service_representatives__task2,structured,3.1,8.0,False
+Easy,customer_service_representatives__task2,raw,3.2,8.0,False
+Easy,customer_service_representatives__task2,structured,3.2,8.0,False
+Easy,customer_service_representatives__task2,raw,4.1,10.0,True
+Easy,customer_service_representatives__task2,structured,4.1,10.0,True
+Easy,customer_service_representatives__task2,raw,4.2,10.0,False
+Easy,customer_service_representatives__task2,structured,4.2,10.0,False
+Easy,customer_service_representatives__task2,raw,4.3,10.0,False
+Easy,customer_service_representatives__task2,structured,4.3,10.0,True
+Easy,customer_service_representatives__task2,raw,4.4,10.0,True
+Easy,customer_service_representatives__task2,structured,4.4,10.0,True
+Easy,customer_service_representatives__task2,raw,5.1,7.0,True
+Easy,customer_service_representatives__task2,structured,5.1,7.0,True
+Easy,customer_service_representatives__task2,raw,5.2,7.0,True
+Easy,customer_service_representatives__task2,structured,5.2,7.0,True
+Easy,customer_service_representatives__task2,raw,5.3,7.0,True
+Easy,customer_service_representatives__task2,structured,5.3,7.0,True
+Easy,customer_service_representatives__task2,raw,6.1,8.0,True
+Easy,customer_service_representatives__task2,structured,6.1,8.0,True
+Easy,customer_service_representatives__task2,raw,6.2,8.0,True
+Easy,customer_service_representatives__task2,structured,6.2,8.0,True
+Easy,customer_service_representatives__task2,raw,6.3,8.0,True
+Easy,customer_service_representatives__task2,structured,6.3,8.0,True
+Easy,customer_service_representatives__task2,raw,7.1,8.0,True
+Easy,customer_service_representatives__task2,structured,7.1,8.0,False
+Easy,customer_service_representatives__task2,raw,7.2,8.0,False
+Easy,customer_service_representatives__task2,structured,7.2,8.0,False
+Easy,customer_service_representatives__task2,raw,7.3,8.0,False
+Easy,customer_service_representatives__task2,structured,7.3,8.0,True
+Easy,customer_service_representatives__task2,raw,8.1,8.0,True
+Easy,customer_service_representatives__task2,structured,8.1,8.0,True
+Easy,customer_service_representatives__task2,raw,8.2,8.0,True
+Easy,customer_service_representatives__task2,structured,8.2,8.0,True
+Easy,customer_service_representatives__task2,raw,8.3,8.0,True
+Easy,customer_service_representatives__task2,structured,8.3,8.0,True
+Easy,customer_service_representatives__task2,raw,9.1,7.0,True
+Easy,customer_service_representatives__task2,structured,9.1,7.0,True
+Easy,customer_service_representatives__task2,raw,9.2,7.0,False
+Easy,customer_service_representatives__task2,structured,9.2,7.0,False
+Easy,customer_service_representatives__task2,raw,9.3,7.0,True
+Easy,customer_service_representatives__task2,structured,9.3,7.0,True
+Easy,mechanical_engineers__task1,raw,1.1,10.0,True
+Easy,mechanical_engineers__task1,structured,1.1,10.0,True
+Easy,mechanical_engineers__task1,raw,1.2,10.0,True
+Easy,mechanical_engineers__task1,structured,1.2,10.0,False
+Easy,mechanical_engineers__task1,raw,1.3,10.0,True
+Easy,mechanical_engineers__task1,structured,1.3,10.0,False
+Easy,mechanical_engineers__task1,raw,1.4,10.0,True
+Easy,mechanical_engineers__task1,structured,1.4,10.0,True
+Easy,mechanical_engineers__task1,raw,2.1,7.0,True
+Easy,mechanical_engineers__task1,structured,2.1,7.0,True
+Easy,mechanical_engineers__task1,raw,2.2,7.0,False
+Easy,mechanical_engineers__task1,structured,2.2,7.0,False
+Easy,mechanical_engineers__task1,raw,2.3,7.0,False
+Easy,mechanical_engineers__task1,structured,2.3,7.0,False
+Easy,mechanical_engineers__task1,raw,2.4,7.0,False
+Easy,mechanical_engineers__task1,structured,2.4,7.0,False
+Easy,mechanical_engineers__task1,raw,3.1,8.0,True
+Easy,mechanical_engineers__task1,structured,3.1,8.0,True
+Easy,mechanical_engineers__task1,raw,3.2,8.0,True
+Easy,mechanical_engineers__task1,structured,3.2,8.0,True
+Easy,mechanical_engineers__task1,raw,3.3,8.0,True
+Easy,mechanical_engineers__task1,structured,3.3,8.0,True
+Easy,mechanical_engineers__task1,raw,3.4,8.0,True
+Easy,mechanical_engineers__task1,structured,3.4,8.0,True
+Easy,mechanical_engineers__task1,raw,4.1,8.0,False
+Easy,mechanical_engineers__task1,structured,4.1,8.0,False
+Easy,mechanical_engineers__task1,raw,4.2,8.0,False
+Easy,mechanical_engineers__task1,structured,4.2,8.0,False
+Easy,mechanical_engineers__task1,raw,4.3,8.0,False
+Easy,mechanical_engineers__task1,structured,4.3,8.0,False
+Easy,mechanical_engineers__task1,raw,4.4,8.0,True
+Easy,mechanical_engineers__task1,structured,4.4,8.0,False
+Easy,mechanical_engineers__task1,raw,5.1,9.0,False
+Easy,mechanical_engineers__task1,structured,5.1,9.0,False
+Easy,mechanical_engineers__task1,raw,5.2,9.0,False
+Easy,mechanical_engineers__task1,structured,5.2,9.0,False
+Easy,mechanical_engineers__task1,raw,5.3,9.0,False
+Easy,mechanical_engineers__task1,structured,5.3,9.0,False
+Easy,mechanical_engineers__task1,raw,5.4,9.0,False
+Easy,mechanical_engineers__task1,structured,5.4,9.0,True
+Easy,mechanical_engineers__task1,raw,6.1,5.0,False
+Easy,mechanical_engineers__task1,structured,6.1,5.0,False
+Easy,mechanical_engineers__task1,raw,6.2,5.0,False
+Easy,mechanical_engineers__task1,structured,6.2,5.0,False
+Easy,mechanical_engineers__task1,raw,6.3,5.0,False
+Easy,mechanical_engineers__task1,structured,6.3,5.0,False
+Easy,mechanical_engineers__task1,raw,6.4,5.0,False
+Easy,mechanical_engineers__task1,structured,6.4,5.0,False
+Easy,mechanical_engineers__task1,raw,7.1,5.0,False
+Easy,mechanical_engineers__task1,structured,7.1,5.0,False
+Easy,mechanical_engineers__task1,raw,7.2,5.0,False
+Easy,mechanical_engineers__task1,structured,7.2,5.0,False
+Easy,mechanical_engineers__task1,raw,7.3,5.0,False
+Easy,mechanical_engineers__task1,structured,7.3,5.0,False
+Easy,mechanical_engineers__task1,raw,7.4,5.0,False
+Easy,mechanical_engineers__task1,structured,7.4,5.0,False
+Easy,mechanical_engineers__task1,raw,8.1,8.0,False
+Easy,mechanical_engineers__task1,structured,8.1,8.0,False
+Easy,mechanical_engineers__task1,raw,8.2,8.0,False
+Easy,mechanical_engineers__task1,structured,8.2,8.0,False
+Easy,mechanical_engineers__task1,raw,8.3,8.0,False
+Easy,mechanical_engineers__task1,structured,8.3,8.0,False
+Easy,mechanical_engineers__task1,raw,8.4,8.0,False
+Easy,mechanical_engineers__task1,structured,8.4,8.0,False
+Easy,mechanical_engineers__task1,raw,9.1,8.0,True
+Easy,mechanical_engineers__task1,structured,9.1,8.0,True
+Easy,mechanical_engineers__task1,raw,9.2,8.0,True
+Easy,mechanical_engineers__task1,structured,9.2,8.0,True
+Easy,mechanical_engineers__task1,raw,9.3,8.0,False
+Easy,mechanical_engineers__task1,structured,9.3,8.0,False
+Easy,mechanical_engineers__task1,raw,9.4,8.0,False
+Easy,mechanical_engineers__task1,structured,9.4,8.0,False
+Easy,mechanical_engineers__task1,raw,10.1,6.0,False
+Easy,mechanical_engineers__task1,structured,10.1,6.0,False
+Easy,mechanical_engineers__task1,raw,10.2,6.0,False
+Easy,mechanical_engineers__task1,structured,10.2,6.0,False
+Easy,mechanical_engineers__task1,raw,10.3,6.0,False
+Easy,mechanical_engineers__task1,structured,10.3,6.0,False
+Easy,mechanical_engineers__task1,raw,10.4,6.0,False
+Easy,mechanical_engineers__task1,structured,10.4,6.0,False
+Easy controls,personal_financial_advisors__task1,persona,1.1,10.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,1.1,10.0,True
+Easy controls,personal_financial_advisors__task1,persona,1.2,10.0,False
+Easy controls,personal_financial_advisors__task1,length_matched,1.2,10.0,True
+Easy controls,personal_financial_advisors__task1,persona,1.3,10.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,1.3,10.0,True
+Easy controls,personal_financial_advisors__task1,persona,2.1,8.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,2.1,8.0,True
+Easy controls,personal_financial_advisors__task1,persona,2.2,8.0,False
+Easy controls,personal_financial_advisors__task1,length_matched,2.2,8.0,False
+Easy controls,personal_financial_advisors__task1,persona,2.3,8.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,2.3,8.0,True
+Easy controls,personal_financial_advisors__task1,persona,3.1,9.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,3.1,9.0,True
+Easy controls,personal_financial_advisors__task1,persona,3.2,9.0,False
+Easy controls,personal_financial_advisors__task1,length_matched,3.2,9.0,False
+Easy controls,personal_financial_advisors__task1,persona,3.3,9.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,3.3,9.0,True
+Easy controls,personal_financial_advisors__task1,persona,4.1,9.0,False
+Easy controls,personal_financial_advisors__task1,length_matched,4.1,9.0,False
+Easy controls,personal_financial_advisors__task1,persona,4.2,9.0,False
+Easy controls,personal_financial_advisors__task1,length_matched,4.2,9.0,False
+Easy controls,personal_financial_advisors__task1,persona,4.3,9.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,4.3,9.0,True
+Easy controls,personal_financial_advisors__task1,persona,5.1,9.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,5.1,9.0,True
+Easy controls,personal_financial_advisors__task1,persona,5.2,9.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,5.2,9.0,True
+Easy controls,personal_financial_advisors__task1,persona,5.3,9.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,5.3,9.0,True
+Easy controls,personal_financial_advisors__task1,persona,6.1,7.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,6.1,7.0,True
+Easy controls,personal_financial_advisors__task1,persona,6.2,7.0,False
+Easy controls,personal_financial_advisors__task1,length_matched,6.2,7.0,False
+Easy controls,personal_financial_advisors__task1,persona,6.3,7.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,6.3,7.0,True
+Easy controls,personal_financial_advisors__task1,persona,7.1,10.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,7.1,10.0,True
+Easy controls,personal_financial_advisors__task1,persona,7.2,10.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,7.2,10.0,True
+Easy controls,personal_financial_advisors__task1,persona,7.3,10.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,7.3,10.0,True
+Easy controls,personal_financial_advisors__task1,persona,8.1,8.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,8.1,8.0,True
+Easy controls,personal_financial_advisors__task1,persona,8.2,8.0,True
+Easy controls,personal_financial_advisors__task1,length_matched,8.2,8.0,True
+Easy controls,personal_financial_advisors__task1,persona,8.3,8.0,False
+Easy controls,personal_financial_advisors__task1,length_matched,8.3,8.0,False
+Easy controls,statisticians__task2,persona,1.1,10.0,True
+Easy controls,statisticians__task2,length_matched,1.1,10.0,True
+Easy controls,statisticians__task2,persona,1.2,10.0,True
+Easy controls,statisticians__task2,length_matched,1.2,10.0,True
+Easy controls,statisticians__task2,persona,1.3,10.0,True
+Easy controls,statisticians__task2,length_matched,1.3,10.0,True
+Easy controls,statisticians__task2,persona,1.4,10.0,True
+Easy controls,statisticians__task2,length_matched,1.4,10.0,True
+Easy controls,statisticians__task2,persona,2.1,8.0,True
+Easy controls,statisticians__task2,length_matched,2.1,8.0,True
+Easy controls,statisticians__task2,persona,2.2,8.0,True
+Easy controls,statisticians__task2,length_matched,2.2,8.0,True
+Easy controls,statisticians__task2,persona,2.3,8.0,True
+Easy controls,statisticians__task2,length_matched,2.3,8.0,True
+Easy controls,statisticians__task2,persona,2.4,8.0,True
+Easy controls,statisticians__task2,length_matched,2.4,8.0,True
+Easy controls,statisticians__task2,persona,3.1,8.0,True
+Easy controls,statisticians__task2,length_matched,3.1,8.0,True
+Easy controls,statisticians__task2,persona,3.2,8.0,True
+Easy controls,statisticians__task2,length_matched,3.2,8.0,True
+Easy controls,statisticians__task2,persona,3.3,8.0,True
+Easy controls,statisticians__task2,length_matched,3.3,8.0,True
+Easy controls,statisticians__task2,persona,3.4,8.0,True
+Easy controls,statisticians__task2,length_matched,3.4,8.0,True
+Easy controls,statisticians__task2,persona,4.1,6.0,True
+Easy controls,statisticians__task2,length_matched,4.1,6.0,True
+Easy controls,statisticians__task2,persona,4.2,6.0,True
+Easy controls,statisticians__task2,length_matched,4.2,6.0,True
+Easy controls,statisticians__task2,persona,4.3,6.0,False
+Easy controls,statisticians__task2,length_matched,4.3,6.0,True
+Easy controls,statisticians__task2,persona,4.4,6.0,True
+Easy controls,statisticians__task2,length_matched,4.4,6.0,True
+Easy controls,statisticians__task2,persona,5.1,7.0,True
+Easy controls,statisticians__task2,length_matched,5.1,7.0,True
+Easy controls,statisticians__task2,persona,5.2,7.0,True
+Easy controls,statisticians__task2,length_matched,5.2,7.0,True
+Easy controls,statisticians__task2,persona,5.3,7.0,True
+Easy controls,statisticians__task2,length_matched,5.3,7.0,True
+Easy controls,statisticians__task2,persona,5.4,7.0,True
+Easy controls,statisticians__task2,length_matched,5.4,7.0,True
+Easy controls,statisticians__task2,persona,6.1,5.0,True
+Easy controls,statisticians__task2,length_matched,6.1,5.0,True
+Easy controls,statisticians__task2,persona,6.2,5.0,True
+Easy controls,statisticians__task2,length_matched,6.2,5.0,True
+Easy controls,statisticians__task2,persona,6.3,5.0,True
+Easy controls,statisticians__task2,length_matched,6.3,5.0,True
+Easy controls,statisticians__task2,persona,6.4,5.0,True
+Easy controls,statisticians__task2,length_matched,6.4,5.0,True
+Easy controls,statisticians__task2,persona,7.1,8.0,False
+Easy controls,statisticians__task2,length_matched,7.1,8.0,True
+Easy controls,statisticians__task2,persona,7.2,8.0,True
+Easy controls,statisticians__task2,length_matched,7.2,8.0,True
+Easy controls,statisticians__task2,persona,7.3,8.0,True
+Easy controls,statisticians__task2,length_matched,7.3,8.0,True
+Easy controls,statisticians__task2,persona,7.4,8.0,False
+Easy controls,statisticians__task2,length_matched,7.4,8.0,True
+Easy controls,statisticians__task2,persona,8.1,5.0,False
+Easy controls,statisticians__task2,length_matched,8.1,5.0,True
+Easy controls,statisticians__task2,persona,8.2,5.0,False
+Easy controls,statisticians__task2,length_matched,8.2,5.0,True
+Easy controls,statisticians__task2,persona,8.3,5.0,False
+Easy controls,statisticians__task2,length_matched,8.3,5.0,True
+Easy controls,statisticians__task2,persona,8.4,5.0,False
+Easy controls,statisticians__task2,length_matched,8.4,5.0,True
+Easy controls,statisticians__task2,persona,9.1,5.0,False
+Easy controls,statisticians__task2,length_matched,9.1,5.0,True
+Easy controls,statisticians__task2,persona,9.2,5.0,False
+Easy controls,statisticians__task2,length_matched,9.2,5.0,True
+Easy controls,statisticians__task2,persona,9.3,5.0,False
+Easy controls,statisticians__task2,length_matched,9.3,5.0,False
+Easy controls,statisticians__task2,persona,9.4,5.0,False
+Easy controls,statisticians__task2,length_matched,9.4,5.0,True
+Easy controls,statisticians__task2,persona,10.1,9.0,True
+Easy controls,statisticians__task2,length_matched,10.1,9.0,True
+Easy controls,statisticians__task2,persona,10.2,9.0,True
+Easy controls,statisticians__task2,length_matched,10.2,9.0,True
+Easy controls,statisticians__task2,persona,10.3,9.0,False
+Easy controls,statisticians__task2,length_matched,10.3,9.0,True
+Easy controls,statisticians__task2,persona,10.4,9.0,True
+Easy controls,statisticians__task2,length_matched,10.4,9.0,True
+Easy controls,reporters_and_correspondents__task1,persona,1.1,10.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,1.1,10.0,True
+Easy controls,reporters_and_correspondents__task1,persona,1.2,10.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,1.2,10.0,False
+Easy controls,reporters_and_correspondents__task1,persona,1.3,10.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,1.3,10.0,True
+Easy controls,reporters_and_correspondents__task1,persona,2.1,8.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,2.1,8.0,True
+Easy controls,reporters_and_correspondents__task1,persona,2.2,8.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,2.2,8.0,False
+Easy controls,reporters_and_correspondents__task1,persona,2.3,8.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,2.3,8.0,False
+Easy controls,reporters_and_correspondents__task1,persona,3.1,8.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,3.1,8.0,True
+Easy controls,reporters_and_correspondents__task1,persona,3.2,8.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,3.2,8.0,True
+Easy controls,reporters_and_correspondents__task1,persona,3.3,8.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,3.3,8.0,False
+Easy controls,reporters_and_correspondents__task1,persona,4.1,8.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,4.1,8.0,True
+Easy controls,reporters_and_correspondents__task1,persona,4.2,8.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,4.2,8.0,True
+Easy controls,reporters_and_correspondents__task1,persona,4.3,8.0,False
+Easy controls,reporters_and_correspondents__task1,length_matched,4.3,8.0,False
+Easy controls,reporters_and_correspondents__task1,persona,5.1,6.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,5.1,6.0,True
+Easy controls,reporters_and_correspondents__task1,persona,5.2,6.0,False
+Easy controls,reporters_and_correspondents__task1,length_matched,5.2,6.0,False
+Easy controls,reporters_and_correspondents__task1,persona,5.3,6.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,5.3,6.0,True
+Easy controls,reporters_and_correspondents__task1,persona,6.1,6.0,False
+Easy controls,reporters_and_correspondents__task1,length_matched,6.1,6.0,False
+Easy controls,reporters_and_correspondents__task1,persona,6.2,6.0,False
+Easy controls,reporters_and_correspondents__task1,length_matched,6.2,6.0,False
+Easy controls,reporters_and_correspondents__task1,persona,6.3,6.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,6.3,6.0,True
+Easy controls,reporters_and_correspondents__task1,persona,7.1,6.0,False
+Easy controls,reporters_and_correspondents__task1,length_matched,7.1,6.0,False
+Easy controls,reporters_and_correspondents__task1,persona,7.2,6.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,7.2,6.0,True
+Easy controls,reporters_and_correspondents__task1,persona,7.3,6.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,7.3,6.0,True
+Easy controls,reporters_and_correspondents__task1,persona,8.1,6.0,False
+Easy controls,reporters_and_correspondents__task1,length_matched,8.1,6.0,False
+Easy controls,reporters_and_correspondents__task1,persona,8.2,6.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,8.2,6.0,True
+Easy controls,reporters_and_correspondents__task1,persona,8.3,6.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,8.3,6.0,True
+Easy controls,reporters_and_correspondents__task1,persona,9.1,6.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,9.1,6.0,True
+Easy controls,reporters_and_correspondents__task1,persona,9.2,6.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,9.2,6.0,False
+Easy controls,reporters_and_correspondents__task1,persona,9.3,6.0,True
+Easy controls,reporters_and_correspondents__task1,length_matched,9.3,6.0,True
+Easy controls,data_entry_keyers__task2,persona,1.1,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,1.1,10.0,True
+Easy controls,data_entry_keyers__task2,persona,1.2,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,1.2,10.0,True
+Easy controls,data_entry_keyers__task2,persona,1.3,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,1.3,10.0,True
+Easy controls,data_entry_keyers__task2,persona,2.1,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,2.1,9.0,True
+Easy controls,data_entry_keyers__task2,persona,2.2,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,2.2,9.0,True
+Easy controls,data_entry_keyers__task2,persona,2.3,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,2.3,9.0,True
+Easy controls,data_entry_keyers__task2,persona,3.1,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,3.1,10.0,True
+Easy controls,data_entry_keyers__task2,persona,3.2,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,3.2,10.0,True
+Easy controls,data_entry_keyers__task2,persona,3.3,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,3.3,10.0,True
+Easy controls,data_entry_keyers__task2,persona,3.4,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,3.4,10.0,False
+Easy controls,data_entry_keyers__task2,persona,4.1,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,4.1,9.0,True
+Easy controls,data_entry_keyers__task2,persona,4.2,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,4.2,9.0,True
+Easy controls,data_entry_keyers__task2,persona,4.3,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,4.3,9.0,True
+Easy controls,data_entry_keyers__task2,persona,4.4,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,4.4,9.0,True
+Easy controls,data_entry_keyers__task2,persona,4.5,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,4.5,9.0,True
+Easy controls,data_entry_keyers__task2,persona,5.1,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,5.1,10.0,True
+Easy controls,data_entry_keyers__task2,persona,5.2,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,5.2,10.0,True
+Easy controls,data_entry_keyers__task2,persona,5.3,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,5.3,10.0,True
+Easy controls,data_entry_keyers__task2,persona,5.4,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,5.4,10.0,True
+Easy controls,data_entry_keyers__task2,persona,6.1,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,6.1,9.0,True
+Easy controls,data_entry_keyers__task2,persona,6.2,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,6.2,9.0,True
+Easy controls,data_entry_keyers__task2,persona,6.3,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,6.3,9.0,True
+Easy controls,data_entry_keyers__task2,persona,6.4,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,6.4,9.0,True
+Easy controls,data_entry_keyers__task2,persona,7.1,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,7.1,9.0,True
+Easy controls,data_entry_keyers__task2,persona,7.2,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,7.2,9.0,True
+Easy controls,data_entry_keyers__task2,persona,7.3,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,7.3,9.0,True
+Easy controls,data_entry_keyers__task2,persona,7.4,9.0,False
+Easy controls,data_entry_keyers__task2,length_matched,7.4,9.0,False
+Easy controls,data_entry_keyers__task2,persona,7.5,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,7.5,9.0,True
+Easy controls,data_entry_keyers__task2,persona,8.1,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,8.1,10.0,True
+Easy controls,data_entry_keyers__task2,persona,8.2,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,8.2,10.0,True
+Easy controls,data_entry_keyers__task2,persona,8.3,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,8.3,10.0,True
+Easy controls,data_entry_keyers__task2,persona,8.4,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,8.4,10.0,True
+Easy controls,data_entry_keyers__task2,persona,9.1,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,9.1,10.0,True
+Easy controls,data_entry_keyers__task2,persona,9.2,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,9.2,10.0,True
+Easy controls,data_entry_keyers__task2,persona,9.3,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,9.3,10.0,True
+Easy controls,data_entry_keyers__task2,persona,9.4,10.0,True
+Easy controls,data_entry_keyers__task2,length_matched,9.4,10.0,False
+Easy controls,data_entry_keyers__task2,persona,10.1,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,10.1,9.0,True
+Easy controls,data_entry_keyers__task2,persona,10.2,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,10.2,9.0,True
+Easy controls,data_entry_keyers__task2,persona,10.3,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,10.3,9.0,True
+Easy controls,data_entry_keyers__task2,persona,10.4,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,10.4,9.0,False
+Easy controls,data_entry_keyers__task2,persona,11.1,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,11.1,8.0,True
+Easy controls,data_entry_keyers__task2,persona,11.2,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,11.2,8.0,False
+Easy controls,data_entry_keyers__task2,persona,11.3,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,11.3,8.0,True
+Easy controls,data_entry_keyers__task2,persona,12.1,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,12.1,8.0,True
+Easy controls,data_entry_keyers__task2,persona,12.2,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,12.2,8.0,True
+Easy controls,data_entry_keyers__task2,persona,12.3,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,12.3,8.0,True
+Easy controls,data_entry_keyers__task2,persona,12.4,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,12.4,8.0,False
+Easy controls,data_entry_keyers__task2,persona,13.1,7.0,True
+Easy controls,data_entry_keyers__task2,length_matched,13.1,7.0,True
+Easy controls,data_entry_keyers__task2,persona,13.2,7.0,True
+Easy controls,data_entry_keyers__task2,length_matched,13.2,7.0,True
+Easy controls,data_entry_keyers__task2,persona,14.1,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,14.1,8.0,True
+Easy controls,data_entry_keyers__task2,persona,14.2,8.0,False
+Easy controls,data_entry_keyers__task2,length_matched,14.2,8.0,False
+Easy controls,data_entry_keyers__task2,persona,14.3,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,14.3,8.0,True
+Easy controls,data_entry_keyers__task2,persona,14.4,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,14.4,8.0,True
+Easy controls,data_entry_keyers__task2,persona,15.1,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,15.1,8.0,True
+Easy controls,data_entry_keyers__task2,persona,15.2,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,15.2,8.0,False
+Easy controls,data_entry_keyers__task2,persona,15.3,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,15.3,8.0,False
+Easy controls,data_entry_keyers__task2,persona,16.1,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,16.1,8.0,True
+Easy controls,data_entry_keyers__task2,persona,16.2,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,16.2,8.0,True
+Easy controls,data_entry_keyers__task2,persona,16.3,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,16.3,8.0,True
+Easy controls,data_entry_keyers__task2,persona,17.1,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,17.1,9.0,True
+Easy controls,data_entry_keyers__task2,persona,17.2,9.0,False
+Easy controls,data_entry_keyers__task2,length_matched,17.2,9.0,False
+Easy controls,data_entry_keyers__task2,persona,17.3,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,17.3,9.0,True
+Easy controls,data_entry_keyers__task2,persona,18.1,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,18.1,9.0,True
+Easy controls,data_entry_keyers__task2,persona,18.2,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,18.2,9.0,True
+Easy controls,data_entry_keyers__task2,persona,18.3,9.0,True
+Easy controls,data_entry_keyers__task2,length_matched,18.3,9.0,True
+Easy controls,data_entry_keyers__task2,persona,19.1,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,19.1,8.0,True
+Easy controls,data_entry_keyers__task2,persona,19.2,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,19.2,8.0,True
+Easy controls,data_entry_keyers__task2,persona,19.3,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,19.3,8.0,True
+Easy controls,data_entry_keyers__task2,persona,19.4,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,19.4,8.0,False
+Easy controls,data_entry_keyers__task2,persona,20.1,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,20.1,8.0,True
+Easy controls,data_entry_keyers__task2,persona,20.2,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,20.2,8.0,True
+Easy controls,data_entry_keyers__task2,persona,20.3,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,20.3,8.0,True
+Easy controls,data_entry_keyers__task2,persona,20.4,8.0,True
+Easy controls,data_entry_keyers__task2,length_matched,20.4,8.0,True
+Easy controls,data_entry_keyers__task2,persona,21.1,6.0,True
+Easy controls,data_entry_keyers__task2,length_matched,21.1,6.0,True
+Easy controls,data_entry_keyers__task2,persona,21.2,6.0,True
+Easy controls,data_entry_keyers__task2,length_matched,21.2,6.0,True
+Easy controls,data_entry_keyers__task2,persona,21.3,6.0,True
+Easy controls,data_entry_keyers__task2,length_matched,21.3,6.0,True
+Easy controls,online_merchants__task2,persona,1.1,9.0,True
+Easy controls,online_merchants__task2,length_matched,1.1,9.0,True
+Easy controls,online_merchants__task2,persona,1.2,9.0,True
+Easy controls,online_merchants__task2,length_matched,1.2,9.0,True
+Easy controls,online_merchants__task2,persona,1.3,9.0,True
+Easy controls,online_merchants__task2,length_matched,1.3,9.0,True
+Easy controls,online_merchants__task2,persona,2.1,7.0,True
+Easy controls,online_merchants__task2,length_matched,2.1,7.0,True
+Easy controls,online_merchants__task2,persona,2.2,7.0,True
+Easy controls,online_merchants__task2,length_matched,2.2,7.0,True
+Easy controls,online_merchants__task2,persona,2.3,7.0,True
+Easy controls,online_merchants__task2,length_matched,2.3,7.0,True
+Easy controls,online_merchants__task2,persona,3.1,10.0,True
+Easy controls,online_merchants__task2,length_matched,3.1,10.0,True
+Easy controls,online_merchants__task2,persona,3.2,10.0,True
+Easy controls,online_merchants__task2,length_matched,3.2,10.0,True
+Easy controls,online_merchants__task2,persona,3.3,10.0,True
+Easy controls,online_merchants__task2,length_matched,3.3,10.0,True
+Easy controls,online_merchants__task2,persona,4.1,9.0,True
+Easy controls,online_merchants__task2,length_matched,4.1,9.0,True
+Easy controls,online_merchants__task2,persona,4.2,9.0,True
+Easy controls,online_merchants__task2,length_matched,4.2,9.0,True
+Easy controls,online_merchants__task2,persona,4.3,9.0,True
+Easy controls,online_merchants__task2,length_matched,4.3,9.0,True
+Easy controls,online_merchants__task2,persona,5.1,7.0,False
+Easy controls,online_merchants__task2,length_matched,5.1,7.0,False
+Easy controls,online_merchants__task2,persona,5.2,7.0,False
+Easy controls,online_merchants__task2,length_matched,5.2,7.0,True
+Easy controls,online_merchants__task2,persona,5.3,7.0,False
+Easy controls,online_merchants__task2,length_matched,5.3,7.0,False
+Easy controls,online_merchants__task2,persona,6.1,10.0,False
+Easy controls,online_merchants__task2,length_matched,6.1,10.0,False
+Easy controls,online_merchants__task2,persona,6.2,10.0,False
+Easy controls,online_merchants__task2,length_matched,6.2,10.0,False
+Easy controls,online_merchants__task2,persona,6.3,10.0,False
+Easy controls,online_merchants__task2,length_matched,6.3,10.0,False
+Easy controls,online_merchants__task2,persona,7.1,8.0,False
+Easy controls,online_merchants__task2,length_matched,7.1,8.0,False
+Easy controls,online_merchants__task2,persona,7.2,8.0,False
+Easy controls,online_merchants__task2,length_matched,7.2,8.0,False
+Easy controls,online_merchants__task2,persona,7.3,8.0,False
+Easy controls,online_merchants__task2,length_matched,7.3,8.0,True
+Easy controls,online_merchants__task2,persona,7.4,8.0,True
+Easy controls,online_merchants__task2,length_matched,7.4,8.0,True
+Easy controls,online_merchants__task2,persona,8.1,10.0,True
+Easy controls,online_merchants__task2,length_matched,8.1,10.0,True
+Easy controls,online_merchants__task2,persona,8.2,10.0,True
+Easy controls,online_merchants__task2,length_matched,8.2,10.0,True
+Easy controls,online_merchants__task2,persona,8.3,10.0,True
+Easy controls,online_merchants__task2,length_matched,8.3,10.0,True
+Easy controls,online_merchants__task2,persona,9.1,8.0,True
+Easy controls,online_merchants__task2,length_matched,9.1,8.0,True
+Easy controls,online_merchants__task2,persona,9.2,8.0,True
+Easy controls,online_merchants__task2,length_matched,9.2,8.0,True
+Easy controls,online_merchants__task2,persona,9.3,8.0,True
+Easy controls,online_merchants__task2,length_matched,9.3,8.0,True
+Easy controls,online_merchants__task2,persona,10.1,8.0,True
+Easy controls,online_merchants__task2,length_matched,10.1,8.0,True
+Easy controls,online_merchants__task2,persona,10.2,8.0,False
+Easy controls,online_merchants__task2,length_matched,10.2,8.0,False
+Easy controls,online_merchants__task2,persona,10.3,8.0,False
+Easy controls,online_merchants__task2,length_matched,10.3,8.0,True
+Easy controls,online_merchants__task2,persona,11.1,7.0,False
+Easy controls,online_merchants__task2,length_matched,11.1,7.0,True
+Easy controls,online_merchants__task2,persona,11.2,7.0,True
+Easy controls,online_merchants__task2,length_matched,11.2,7.0,True
+Easy controls,online_merchants__task2,persona,11.3,7.0,True
+Easy controls,online_merchants__task2,length_matched,11.3,7.0,True
+Easy controls,online_merchants__task2,persona,12.1,6.0,True
+Easy controls,online_merchants__task2,length_matched,12.1,6.0,True
+Easy controls,online_merchants__task2,persona,12.2,6.0,False
+Easy controls,online_merchants__task2,length_matched,12.2,6.0,True
+Easy controls,online_merchants__task2,persona,12.3,6.0,True
+Easy controls,online_merchants__task2,length_matched,12.3,6.0,True
+Easy controls,online_merchants__task2,persona,13.1,5.0,True
+Easy controls,online_merchants__task2,length_matched,13.1,5.0,True
+Easy controls,online_merchants__task2,persona,13.2,5.0,True
+Easy controls,online_merchants__task2,length_matched,13.2,5.0,True
+Easy controls,online_merchants__task2,persona,13.3,5.0,False
+Easy controls,online_merchants__task2,length_matched,13.3,5.0,False
+Easy controls,online_merchants__task2,persona,14.1,8.0,False
+Easy controls,online_merchants__task2,length_matched,14.1,8.0,False
+Easy controls,online_merchants__task2,persona,14.2,8.0,False
+Easy controls,online_merchants__task2,length_matched,14.2,8.0,False
+Easy controls,online_merchants__task2,persona,14.3,8.0,True
+Easy controls,online_merchants__task2,length_matched,14.3,8.0,False
+Easy controls,online_merchants__task2,persona,15.1,9.0,True
+Easy controls,online_merchants__task2,length_matched,15.1,9.0,True
+Easy controls,online_merchants__task2,persona,15.2,9.0,False
+Easy controls,online_merchants__task2,length_matched,15.2,9.0,False
+Easy controls,online_merchants__task2,persona,15.3,9.0,False
+Easy controls,online_merchants__task2,length_matched,15.3,9.0,False
+Easy controls,online_merchants__task2,persona,16.1,6.0,False
+Easy controls,online_merchants__task2,length_matched,16.1,6.0,False
+Easy controls,online_merchants__task2,persona,16.2,6.0,True
+Easy controls,online_merchants__task2,length_matched,16.2,6.0,True
+Easy controls,online_merchants__task2,persona,16.3,6.0,True
+Easy controls,online_merchants__task2,length_matched,16.3,6.0,True
+Easy controls,online_merchants__task2,persona,17.1,10.0,True
+Easy controls,online_merchants__task2,length_matched,17.1,10.0,True
+Easy controls,online_merchants__task2,persona,17.2,10.0,False
+Easy controls,online_merchants__task2,length_matched,17.2,10.0,True
+Easy controls,online_merchants__task2,persona,17.3,10.0,True
+Easy controls,online_merchants__task2,length_matched,17.3,10.0,True
+Easy controls,online_merchants__task2,persona,18.1,9.0,True
+Easy controls,online_merchants__task2,length_matched,18.1,9.0,True
+Easy controls,online_merchants__task2,persona,18.2,9.0,False
+Easy controls,online_merchants__task2,length_matched,18.2,9.0,False
+Easy controls,online_merchants__task2,persona,18.3,9.0,True
+Easy controls,online_merchants__task2,length_matched,18.3,9.0,True
+Easy controls,online_merchants__task2,persona,19.1,9.0,True
+Easy controls,online_merchants__task2,length_matched,19.1,9.0,True
+Easy controls,online_merchants__task2,persona,19.2,9.0,True
+Easy controls,online_merchants__task2,length_matched,19.2,9.0,True
+Easy controls,online_merchants__task2,persona,19.3,9.0,True
+Easy controls,online_merchants__task2,length_matched,19.3,9.0,True
+Easy controls,online_merchants__task2,persona,19.4,9.0,True
+Easy controls,online_merchants__task2,length_matched,19.4,9.0,True
+Easy controls,online_merchants__task2,persona,19.5,9.0,False
+Easy controls,online_merchants__task2,length_matched,19.5,9.0,True
+Easy controls,online_merchants__task2,persona,20.1,10.0,False
+Easy controls,online_merchants__task2,length_matched,20.1,10.0,False
+Easy controls,online_merchants__task2,persona,20.2,10.0,False
+Easy controls,online_merchants__task2,length_matched,20.2,10.0,True
+Easy controls,online_merchants__task2,persona,20.3,10.0,False
+Easy controls,online_merchants__task2,length_matched,20.3,10.0,False
+Easy controls,online_merchants__task2,persona,20.4,10.0,True
+Easy controls,online_merchants__task2,length_matched,20.4,10.0,True
+Easy controls,online_merchants__task2,persona,21.1,8.0,True
+Easy controls,online_merchants__task2,length_matched,21.1,8.0,True
+Easy controls,online_merchants__task2,persona,21.2,8.0,True
+Easy controls,online_merchants__task2,length_matched,21.2,8.0,True
+Easy controls,online_merchants__task2,persona,21.3,8.0,False
+Easy controls,online_merchants__task2,length_matched,21.3,8.0,True
+Main,management_analysts__task3,raw,1.1,8,False
+Main,management_analysts__task3,raw,1.2,8,False
+Main,management_analysts__task3,raw,1.3,8,False
+Main,management_analysts__task3,raw,2.1,8,False
+Main,management_analysts__task3,raw,2.2,8,False
+Main,management_analysts__task3,raw,2.3,8,False
+Main,management_analysts__task3,raw,2.4,8,False
+Main,management_analysts__task3,raw,3.1,6,False
+Main,management_analysts__task3,raw,3.2,6,False
+Main,management_analysts__task3,raw,3.3,6,False
+Main,management_analysts__task3,raw,4.1,10,False
+Main,management_analysts__task3,raw,4.2,10,False
+Main,management_analysts__task3,raw,4.3,10,False
+Main,management_analysts__task3,raw,5.1,6,False
+Main,management_analysts__task3,raw,5.2,6,False
+Main,management_analysts__task3,raw,5.3,6,False
+Main,management_analysts__task3,raw,6.1,10,False
+Main,management_analysts__task3,raw,6.2,10,False
+Main,management_analysts__task3,raw,6.3,10,False
+Main,management_analysts__task3,raw,6.4,10,False
+Main,management_analysts__task3,raw,7.1,8,False
+Main,management_analysts__task3,raw,7.2,8,False
+Main,management_analysts__task3,raw,7.3,8,False
+Main,management_analysts__task3,raw,7.4,8,False
+Main,management_analysts__task3,raw,8.1,6,False
+Main,management_analysts__task3,raw,8.2,6,False
+Main,management_analysts__task3,raw,8.3,6,False
+Main,management_analysts__task3,raw,8.4,6,False
+Main,management_analysts__task3,raw,9.1,10,False
+Main,management_analysts__task3,raw,9.2,10,False
+Main,management_analysts__task3,raw,9.3,10,False
+Main,management_analysts__task3,structured,1.1,8,False
+Main,management_analysts__task3,structured,1.2,8,False
+Main,management_analysts__task3,structured,1.3,8,False
+Main,management_analysts__task3,structured,2.1,8,False
+Main,management_analysts__task3,structured,2.2,8,False
+Main,management_analysts__task3,structured,2.3,8,False
+Main,management_analysts__task3,structured,2.4,8,False
+Main,management_analysts__task3,structured,3.1,6,False
+Main,management_analysts__task3,structured,3.2,6,False
+Main,management_analysts__task3,structured,3.3,6,False
+Main,management_analysts__task3,structured,4.1,10,False
+Main,management_analysts__task3,structured,4.2,10,False
+Main,management_analysts__task3,structured,4.3,10,False
+Main,management_analysts__task3,structured,5.1,6,False
+Main,management_analysts__task3,structured,5.2,6,False
+Main,management_analysts__task3,structured,5.3,6,False
+Main,management_analysts__task3,structured,6.1,10,False
+Main,management_analysts__task3,structured,6.2,10,False
+Main,management_analysts__task3,structured,6.3,10,False
+Main,management_analysts__task3,structured,6.4,10,False
+Main,management_analysts__task3,structured,7.1,8,False
+Main,management_analysts__task3,structured,7.2,8,False
+Main,management_analysts__task3,structured,7.3,8,False
+Main,management_analysts__task3,structured,7.4,8,False
+Main,management_analysts__task3,structured,8.1,6,False
+Main,management_analysts__task3,structured,8.2,6,False
+Main,management_analysts__task3,structured,8.3,6,False
+Main,management_analysts__task3,structured,8.4,6,False
+Main,management_analysts__task3,structured,9.1,10,False
+Main,management_analysts__task3,structured,9.2,10,False
+Main,management_analysts__task3,structured,9.3,10,False
+Main,statisticians__task1,raw,1.1,10,False
+Main,statisticians__task1,raw,1.2,10,False
+Main,statisticians__task1,raw,1.3,10,False
+Main,statisticians__task1,raw,1.4,10,False
+Main,statisticians__task1,raw,2.1,10,False
+Main,statisticians__task1,raw,2.2,10,False
+Main,statisticians__task1,raw,2.3,10,False
+Main,statisticians__task1,raw,2.4,10,False
+Main,statisticians__task1,raw,3.1,10,False
+Main,statisticians__task1,raw,3.2,10,False
+Main,statisticians__task1,raw,3.3,10,False
+Main,statisticians__task1,raw,3.4,10,False
+Main,statisticians__task1,raw,4.1,10,False
+Main,statisticians__task1,raw,4.2,10,False
+Main,statisticians__task1,raw,4.3,10,False
+Main,statisticians__task1,raw,5.1,10,False
+Main,statisticians__task1,raw,5.2,10,False
+Main,statisticians__task1,raw,5.3,10,False
+Main,statisticians__task1,raw,6.1,10,False
+Main,statisticians__task1,raw,6.2,10,False
+Main,statisticians__task1,raw,6.3,10,False
+Main,statisticians__task1,raw,7.1,10,False
+Main,statisticians__task1,raw,7.2,10,False
+Main,statisticians__task1,raw,7.3,10,False
+Main,statisticians__task1,raw,7.4,10,False
+Main,statisticians__task1,raw,8.1,10,False
+Main,statisticians__task1,raw,8.2,10,False
+Main,statisticians__task1,raw,8.3,10,False
+Main,statisticians__task1,raw,8.4,10,False
+Main,statisticians__task1,raw,9.1,10,False
+Main,statisticians__task1,raw,9.2,10,False
+Main,statisticians__task1,raw,9.3,10,False
+Main,statisticians__task1,raw,10.1,10,False
+Main,statisticians__task1,raw,10.2,10,False
+Main,statisticians__task1,raw,10.3,10,False
+Main,statisticians__task1,raw,10.4,10,False
+Main,statisticians__task1,raw,10.5,10,False
+Main,statisticians__task1,raw,11.1,6,False
+Main,statisticians__task1,raw,11.2,6,False
+Main,statisticians__task1,raw,11.3,6,False
+Main,statisticians__task1,raw,11.4,6,False
+Main,statisticians__task1,raw,11.5,6,False
+Main,statisticians__task1,raw,12.1,10,False
+Main,statisticians__task1,raw,12.2,10,False
+Main,statisticians__task1,raw,12.3,10,False
+Main,statisticians__task1,raw,12.4,10,False
+Main,statisticians__task1,structured,1.1,10,False
+Main,statisticians__task1,structured,1.2,10,False
+Main,statisticians__task1,structured,1.3,10,False
+Main,statisticians__task1,structured,1.4,10,False
+Main,statisticians__task1,structured,2.1,10,False
+Main,statisticians__task1,structured,2.2,10,False
+Main,statisticians__task1,structured,2.3,10,False
+Main,statisticians__task1,structured,2.4,10,False
+Main,statisticians__task1,structured,3.1,10,False
+Main,statisticians__task1,structured,3.2,10,False
+Main,statisticians__task1,structured,3.3,10,False
+Main,statisticians__task1,structured,3.4,10,False
+Main,statisticians__task1,structured,4.1,10,False
+Main,statisticians__task1,structured,4.2,10,False
+Main,statisticians__task1,structured,4.3,10,False
+Main,statisticians__task1,structured,5.1,10,False
+Main,statisticians__task1,structured,5.2,10,False
+Main,statisticians__task1,structured,5.3,10,False
+Main,statisticians__task1,structured,6.1,10,False
+Main,statisticians__task1,structured,6.2,10,False
+Main,statisticians__task1,structured,6.3,10,False
+Main,statisticians__task1,structured,7.1,10,False
+Main,statisticians__task1,structured,7.2,10,False
+Main,statisticians__task1,structured,7.3,10,False
+Main,statisticians__task1,structured,7.4,10,False
+Main,statisticians__task1,structured,8.1,10,False
+Main,statisticians__task1,structured,8.2,10,False
+Main,statisticians__task1,structured,8.3,10,False
+Main,statisticians__task1,structured,8.4,10,False
+Main,statisticians__task1,structured,9.1,10,False
+Main,statisticians__task1,structured,9.2,10,False
+Main,statisticians__task1,structured,9.3,10,False
+Main,statisticians__task1,structured,10.1,10,False
+Main,statisticians__task1,structured,10.2,10,False
+Main,statisticians__task1,structured,10.3,10,False
+Main,statisticians__task1,structured,10.4,10,False
+Main,statisticians__task1,structured,10.5,10,False
+Main,statisticians__task1,structured,11.1,6,False
+Main,statisticians__task1,structured,11.2,6,False
+Main,statisticians__task1,structured,11.3,6,False
+Main,statisticians__task1,structured,11.4,6,False
+Main,statisticians__task1,structured,11.5,6,False
+Main,statisticians__task1,structured,12.1,10,False
+Main,statisticians__task1,structured,12.2,10,False
+Main,statisticians__task1,structured,12.3,10,False
+Main,statisticians__task1,structured,12.4,10,False
