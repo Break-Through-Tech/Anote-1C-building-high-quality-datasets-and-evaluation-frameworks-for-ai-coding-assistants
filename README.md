@@ -4,16 +4,16 @@ Does structured prompting improve completion accuracy and rubric adherence on re
 
 ## Team Members
 
-| Name | GitHub | Documented contributions |
+| Name | GitHub | Contribution areas |
 | --- | --- | --- |
-| Veda Manchana | [@veda-manchana](https://github.com/veda-manchana) | Audited missing values and shared the initial EDA summary statistics. Implemented and ran the final benchmarks, verified evaluation and scoring, analyzed the paired results, and prepared the research handoff. |
-| Mahnur Hossain | — | Co-produced the initial EDA summary statistics and feature exploration. |
-| Jonathan Ross | — | Co-developed the early feature transformations and outlined the evaluation metrics, validation strategy, and baselines. |
-| Fiorella Rodriguez | — | Investigated outliers, standardized categorical variables and normalized numeric features, and compared accuracy and F1 in the early modeling work. |
-| Princess Ahunamba | [@prynncess](https://github.com/prynncess) | Published the three benchmark dataset exports and co-developed the early feature transformations, validation strategy, and baselines. |
-| Bisesh Rana | — | Reworked the benchmark dataset by removing the automation subset and realigning the columns. |
+| Veda Manchana | [@veda-manchana](https://github.com/veda-manchana) | Data preprocessing, benchmarking, experimental evaluation, and results analysis |
+| Mahnur Hossain | — | Exploratory data analysis, feature exploration, and research paper |
+| Jonathan Ross | — | Feature engineering, evaluation methodology, and research paper |
+| Fiorella Rodriguez | — | Data preprocessing, model evaluation, and technical blog |
+| Princess Ahunamba | [@prynncess](https://github.com/prynncess) | Dataset preparation, feature engineering, and evaluation methodology |
+| Bisesh Rana | — | Dataset preparation, data preprocessing, and research paper |
 
-The September milestone records initial benchmark collection and schema review as completed team work. The presentation verifies the roster, and September and October milestone status rows and Git history support the individual credits above. The early notebook also preserves the team’s box-plot visualizations. Individual ownership of those visuals, unlisted GitHub handles, and completion of November assignments still need team confirmation. [Notebook inventory and attribution notes](notebooks/README.md)
+All team members contribute to project discussions, research development, and the final presentation. The table lists contribution areas, including ongoing deliverables. Teammates are welcome to review and supplement their entries.
 
 ## Project Highlights
 
